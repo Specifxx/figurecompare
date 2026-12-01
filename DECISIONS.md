@@ -1545,7 +1545,7 @@ overrides the earlier note that the trend agent skips Pop Mart. It is a pivot of
 - **A focused catalogue, not a copy** (`focus.ts` `LINE_CAPS`): at most 400 Funko Pop and 300 Pop Mart products, ranked by search
   demand, then viewed pages, then the stores stocking it today; yesterday's list stays while it ranks inside cap × 1.25
   (`pages.json` `listed`), so pages do not appear and vanish. Each still needs two stores that can sell it today.
-- **Stores**: the first Funko / Pop Mart probe (`probe/results.json`, round 5, 444 shops) found 165 shops with listings; 49 new ones with
+- **Stores**: the first Funko / Pop Mart probe (round 5, 444 shops, run on this branch and not merged: probe output stays out of pull requests) found 165 shops with listings; 49 new ones with
   10+ listings and 5+ in stock are added (`stores.ts`). The ~110 existing stores discover Funko and Pop Mart collections from
   `/collections.json` with no change. No store is added without the probe having read it.
 - **Money unchanged, no new keys**: eBay stays campaign 5339155912 with the per-site customid, searched by GTIN (a UPC without its
