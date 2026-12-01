@@ -27,6 +27,17 @@ export function normaliseBarcode(raw: string | null | undefined): string | null 
   return null;
 }
 
+/** Collectibles the box prints a UPC or EAN for (Funko, Pop Mart; owner pivot 2026-12-01). Any retail GTIN with a
+ *  correct check digit counts for those lines, outside the ranges no product carries: store-internal codes (02, 04,
+ *  2x), books and music (977-979), coupons and refunds (98, 99). A 12-digit UPC-A is padded to 13 with a leading 0. */
+export function isProductGtin(code: string): boolean {
+  if (!validEan13(code)) return false;
+  return !/^(02|04|2|977|978|979|98|99)/.test(code);
+}
+
+/** Lines whose barcode is a UPC/EAN rather than a Japanese JAN. */
+export const GTIN_LINES: readonly string[] = ["funko-pop", "pop-mart"];
+
 const JAN_IN_TEXT = /(?:JAN|EAN|barcode|UPC)\s*(?:code)?\s*(?:[:：#]|no\.?)?\s*((?:45|49)\d{11})(?!\d)/gi;
 
 /**
@@ -35,7 +46,14 @@ const JAN_IN_TEXT = /(?:JAN|EAN|barcode|UPC)\s*(?:code)?\s*(?:[:：#]|no\.?)?\s*
  * distinct valid Japanese JAN is found: a listing naming two barcodes (a set,
  * a bundle) is skipped.
  */
-export function janOf(input: { barcode?: string | null; sku?: string | null; text?: string | null }): string | null {
+export function janOf(input: { barcode?: string | null; sku?: string | null; text?: string | null; line?: string | null }): string | null {
+  // A Funko or Pop Mart listing is matched on any valid retail GTIN: the variant barcode first, then the SKU.
+  if (input.line && GTIN_LINES.includes(input.line)) {
+    const bc = normaliseBarcode(input.barcode);
+    if (bc && isProductGtin(bc)) return bc;
+    const sku = normaliseBarcode(input.sku);
+    return sku && isProductGtin(sku) ? sku : null;
+  }
   const bc = normaliseBarcode(input.barcode);
   if (bc && isJapaneseJan(bc)) return bc;
   const sku = normaliseBarcode(input.sku);

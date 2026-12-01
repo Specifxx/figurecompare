@@ -6,9 +6,9 @@ export const SITE = {
   name: "FigureCompare",
   domain: "figurecompare.com",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://figurecompare.com").replace(/\/$/, ""),
-  tagline: "Find the cheapest Nendoroid, figma and POP UP PARADE",
+  tagline: "Find the cheapest Funko Pop, Pop Mart and Labubu",
   description:
-    "Compare Nendoroid, figma and POP UP PARADE prices across real anime figure stores in the US, UK, Canada, Australia, New Zealand, Europe and Singapore. Matched by barcode, updated daily.",
+    "Compare Funko Pop, Pop Mart (Labubu, Skullpanda, Crybaby) and anime figure prices across real collectible stores in the US, UK, Canada, Australia, New Zealand, Europe and Singapore. Matched by barcode, updated daily.",
   /** A figure gets a page only when this many stores in one region sell it
    *  (comparing one shop is pointless, and it keeps data/ small). */
   /** Every contact address on the site (owner, 2026-10-28: one inbox for the family). */
@@ -60,7 +60,7 @@ export function regionForZone(zone: string | undefined | null): RegionCode {
   return best.code;
 }
 
-export type LineKey = "nendoroid" | "figma" | "pop-up-parade";
+export type LineKey = "funko-pop" | "pop-mart" | "nendoroid" | "figma" | "pop-up-parade";
 
 export interface Line {
   key: LineKey;
@@ -72,6 +72,20 @@ export interface Line {
 }
 
 export const LINES: Line[] = [
+  {
+    key: "funko-pop",
+    name: "Funko Pop!",
+    maker: "Funko",
+    about: "Funko's numbered vinyl figures with the big heads, about 9–10 cm tall, from Marvel, Star Wars, anime, games and music.",
+    emoji: "🧸",
+  },
+  {
+    key: "pop-mart",
+    name: "Pop Mart",
+    maker: "Pop Mart",
+    about: "Pop Mart's blind-box designer toys: Labubu, Skullpanda, Crybaby, Hirono, Dimoo and the rest of its series.",
+    emoji: "🎁",
+  },
   {
     key: "nendoroid",
     name: "Nendoroid",

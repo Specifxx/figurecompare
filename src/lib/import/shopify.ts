@@ -29,6 +29,7 @@ export interface ShopifyProduct {
   updated_at?: string;
   tags: string[] | string;
   product_type?: string;
+  vendor?: string;
   images?: { src: string }[];
   variants: ShopifyVariant[];
 }
@@ -79,8 +80,11 @@ export function sizedImage(src: string | undefined | null, width = 600): string 
 
 /** One store product → zero or one listing (the cheapest orderable variant). */
 export function listingFromProduct(store: Store, p: ShopifyProduct, cachedJan?: string | null): Listing | { refused: string } | { noJan: true } {
-  const info = readTitle(p.title);
+  const info = readTitle(p.title, `${p.vendor ?? ""} ${p.product_type ?? ""}`);
   if ("refused" in info) return { refused: info.refused };
+  // A store that files "Labubu ..." or "Pop! ..." under the vendor only: the listing's title carries the brand, so the
+  // merge reads it as the same line (lib/merge.ts re-reads every title).
+  const title = "refused" in readTitle(p.title) ? `${p.vendor ?? ""} ${p.title}`.trim() : p.title;
   const tags = Array.isArray(p.tags) ? p.tags : String(p.tags || "").split(",");
   const variants = p.variants.filter((v) => Number(v.price) > 0);
   if (!variants.length) return { refused: "no-price" };
@@ -90,14 +94,14 @@ export function listingFromProduct(store: Store, p: ShopifyProduct, cachedJan?: 
   const orderable = clean.filter((v) => v.available);
   const v = (orderable.length ? orderable : clean).slice().sort((a, b) => Number(a.price) - Number(b.price))[0];
   const text = `${p.body_html ?? ""} ${tags.join(" ")}`;
-  const jan = janOf({ barcode: v.barcode, sku: v.sku, text }) ?? cachedJan ?? null;
+  const jan = janOf({ barcode: v.barcode, sku: v.sku, text, line: info.line }) ?? cachedJan ?? null;
   if (!jan) return { noJan: true };
   const preorder = info.preorder || tags.some((t) => PREORDER_TAG.test(t)) || PREORDER_TAG.test(p.product_type ?? "");
   const minor = REGION_BY_CODE[store.region].currency === "JPY" ? 1 : 100;
   return {
     store: store.id,
     region: store.region,
-    title: p.title,
+    title,
     jan,
     cents: Math.round(Number(v.price) * minor),
     st: stockOf(v.available, preorder),
@@ -136,15 +140,15 @@ export async function shopifyCurrency(store: Store): Promise<string | null> {
 
 // Collections worth reading, best first: a line's own collection, then Good
 // Smile / Max Factory, then broad anime-figure ones.
-const LINE_COLLECTION = /nendoroid|figma|pop-?up-?parade|good-?smile|max-?factory/i;
+const LINE_COLLECTION = /nendoroid|figma|pop-?up-?parade|good-?smile|max-?factory|funko|pop-?vinyl|pop-?mart|popmart|labubu|skullpanda|crybaby|hirono|dimoo|hacipupu|blind-?box/i;
 const ANIME_COLLECTION = /anime[-_]?(figur|action|statue)|figur[a-z]*[-_]anime|non-scale/i;
-const NOT_FIGURES = /doll|more|plush|parts|stand|keychain|funko|pop-vinyl|vinyl/i;
+const NOT_FIGURES = /doll|more|plush|parts|stand|keychain|apparel|clothing|shirt|hoodie|bag|wallet|accessor|protector|case|pins?$|pocket-?pop|bitty/i;
 
 /** Pick the collections to read from a store's /collections.json handles. */
 export function pickCollections(handles: string[], fallback: string[] = []): string[] {
   const line = handles.filter((h) => LINE_COLLECTION.test(h) && !NOT_FIGURES.test(h.replace(/pop-?up-?parade/i, "")));
   const anime = handles.filter((h) => ANIME_COLLECTION.test(h) && !line.includes(h));
-  const picked = [...line, ...anime].slice(0, 6);
+  const picked = [...line, ...anime].slice(0, 8);
   return picked.length ? picked : fallback;
 }
 
@@ -207,7 +211,8 @@ export async function readShopify(store: Store, cache: BarcodeCache, budget: { l
 async function productJsonJan(store: Store, p: ShopifyProduct): Promise<string | null> {
   const d = await fetchJson<{ product: ShopifyProduct }>(`${store.base}/products/${p.handle}.json`, {}, 2);
   for (const v of d.product.variants) {
-    const jan = janOf({ barcode: v.barcode, sku: v.sku });
+    const info = readTitle(p.title, `${p.vendor ?? ""} ${p.product_type ?? ""}`);
+    const jan = janOf({ barcode: v.barcode, sku: v.sku, line: "line" in info ? info.line : null });
     if (jan) return jan;
   }
   return null;
