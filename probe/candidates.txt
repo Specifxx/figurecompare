@@ -1,31 +1,4 @@
-# Round 6 (2026-12-01): Pop Mart own shops and Pop Mart specialists
-au.popmart.com
-uk.popmart.com
-sg.popmart.com
-nz.popmart.com
-eu.popmart.com
-de.popmart.com
-fr.popmart.com
-ca.popmart.com
-us.popmart.com
-www.popmart.com
-www.kickscrew.com
-www.hypebeast.com
-mrtoyshop.com.au
-popmartaustralia.com.au
-labubu.com.au
-www.thepopmartshop.com
-toysrus.com.au
-mightyape.co.nz
-www.bigbadtoystore.com
-www.entertainmentearth.com
-www.hottopic.com
-www.urbanoutfitters.com
-www.kidrobot.com
-www.vinylfigures.com
-www.designerconcept.com
-playforfun.com.au
-www.toyqube.com
-www.hobbyexpress.com.au
-www.popwarehouse.ca
-www.pandahobby.ca
+# Round 4c (2026-11-07): read 15 product pages from Mangatori, Anime Import and Archonia the way the import does
+www.mangatori.fr
+animeimport.it
+www.archonia.com
