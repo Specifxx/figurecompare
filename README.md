@@ -1,6 +1,6 @@
 # FigureCompare ✧
 
-Compare Nendoroid, figma and POP UP PARADE prices across real anime figure stores in the US, UK, Canada,
+Compare Funko Pop, Pop Mart (Labubu, Skullpanda, Crybaby), Nendoroid, figma and POP UP PARADE prices across real collectible stores in the US, UK, Canada,
 Australia, New Zealand, Europe and Singapore. Matched by the barcode on the box, checked every day.
 Live at **figurecompare.com**. A Compare Empire site.
 

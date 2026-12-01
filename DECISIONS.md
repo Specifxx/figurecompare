@@ -1526,3 +1526,32 @@ Lunar New Year (published dates in `LUNAR_NEW_YEAR`), Valentine's Day (9 to 14 F
 chip and the TCGplayer card's headline follow it; the words still claim only TCGplayer's standing offer. A sale whose dates its
 organiser announces each year (Prime Day, Click Frenzy, EOFY, a partner's own promotion) is never guessed: a standing weekly
 watch adds it as a site's OfferEvent or a new BF_MODE once it is published.
+
+## 2026-12-01 — FigureCompare pivots to Funko Pop and Pop Mart (owner)
+
+Bill (2026-12-01): "we can pivot figurecompare into the most popular funko pop and pop mart and all that sort of products". This
+overrides the earlier note that the trend agent skips Pop Mart. It is a pivot of an existing site, so the "no new site before
+18 January" rule holds; the host (figurecompare.com) does not change.
+
+- **Two new lines**, `funko-pop` and `pop-mart` (`site.ts` `LINES`, first in the menus). Nendoroid, figma and POP UP PARADE stay
+  live and unchanged: public URLs are frozen, so nothing is redirected or removed.
+- **Matching is still the barcode or nothing**, but for these two lines the barcode is any retail UPC-A or EAN-13 with a correct check
+  digit (`isProductGtin`: not a store's own 02/04/2x code, a book, a coupon). A 12-digit UPC is stored padded to 13, as before. The
+  figure lines still take only a Japanese JAN; a Chinese EAN on a "Nendoroid" is no match. The page shows "UPC", "EAN" or "JAN" by line
+  (`barcodeLabel`). A Funko or Pop Mart product is a line by its title or its Shopify vendor (`readTitle(title, hint)`); a title with
+  the brand only in the vendor gets the vendor prefixed on the listing so the merge reads it the same way.
+- **Refusals**: pins, tees, keychains, Pocket and Bitty Pop, protectors, plush, bags, charms, apparel; pre-owned, loose, damaged; store
+  bundles, "whole set", lucky and grab bags. A blind box IS the Pop Mart product, so "blind box" and "random" are not refused there.
+- **A focused catalogue, not a copy** (`focus.ts` `LINE_CAPS`): at most 400 Funko Pop and 300 Pop Mart products, ranked by search
+  demand, then viewed pages, then the stores stocking it today; yesterday's list stays while it ranks inside cap × 1.25
+  (`pages.json` `listed`), so pages do not appear and vanish. Each still needs two stores that can sell it today.
+- **Stores**: the first Funko / Pop Mart probe (`probe/results.json`, round 5, 444 shops) found 165 shops with listings; 49 new ones with
+  10+ listings and 5+ in stock are added (`stores.ts`). The ~110 existing stores discover Funko and Pop Mart collections from
+  `/collections.json` with no change. No store is added without the probe having read it.
+- **Money unchanged, no new keys**: eBay stays campaign 5339155912 with the per-site customid, searched by GTIN (a UPC without its
+  padding zero) inside the existing 2,500-call share; no eBay price is estimated beyond the family's labelled estimate. Amazon stays
+  API-price-only on its row (`barcodeMatches` already reads UPCs). No ad or spend added.
+- **Sitemap core** 300 → 500 pages so the new lines can enter; the ranking still favours widely stocked pages and thin pages stay noindex.
+- **Page copy**: home title "Funko Pop, Pop Mart & Labubu: Cheapest Price | FigureCompare"; the home, footer, search, about and
+  list-your-store copy name the new lines and the UPC/EAN rule.
+- First import runs from the daily workflow; counts and the store list are reported then.
