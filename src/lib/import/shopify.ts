@@ -59,6 +59,9 @@ const MAX_PAGES = 80;
 /** Barcode lookups per run, across every store (≈ 40 minutes at one a second
  *  per worker). New products wait for the next run once it is spent. */
 export const PRODUCT_LOOKUPS_PER_RUN = 2400;
+/** Pop Mart's own pool, on top of the shared one (2026-12-01): its stores rarely print a barcode in the list feed, and Funko's
+ *  thousands of unbarcoded Pops used up the shared budget before a blind box was reached. */
+export const POP_MART_LOOKUPS_PER_RUN = 1200;
 export const PACE_MS = 1000;
 const PREORDER_TAG = /pre-?order|preorder|coming[\s-]?soon/i;
 
@@ -174,7 +177,7 @@ export async function productPaths(store: Store): Promise<string[]> {
   return collections.map((c) => `/collections/${c}/products.json`);
 }
 
-export async function readShopify(store: Store, cache: BarcodeCache, budget: { lookups: number }): Promise<ReadResult> {
+export async function readShopify(store: Store, cache: BarcodeCache, budget: { lookups: number; popMart?: number }): Promise<ReadResult> {
   const country = REGION_BY_CODE[store.region].shopifyCountry;
   const res: ReadResult = { listings: [], seen: 0, refused: {}, noJan: 0 };
   const seen = new Set<number>();
@@ -189,8 +192,10 @@ export async function readShopify(store: Store, cache: BarcodeCache, budget: { l
         const key = `${store.id}:${p.id}`;
         const hit = cachedJan(cache[key]);
         let r = listingFromProduct(store, p, hit);
-        if ("noJan" in r && hit === undefined && budget.lookups > 0) {
-          budget.lookups--;
+        const own = "noJan" in r && hit === undefined && (budget.popMart ?? 0) > 0 && (() => { const i = readTitle(p.title, `${p.vendor ?? ""} ${p.product_type ?? ""}`); return "line" in i && i.line === "pop-mart"; })();
+        if ("noJan" in r && hit === undefined && (own || budget.lookups > 0)) {
+          if (own) budget.popMart!--;
+          else budget.lookups--;
           const jan = await productJsonJan(store, p).catch(() => undefined);
           // A failed lookup is not cached: it is tried again next run.
           if (jan !== undefined) cache[key] = { at: new Date().toISOString().slice(0, 10), jan };

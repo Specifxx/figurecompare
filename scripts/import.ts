@@ -9,7 +9,7 @@ import { STORES, type Store } from "@/content/stores";
 import { REGION_BY_CODE } from "@/site";
 import { dropMirrors, mergeListings, type MergeState } from "@/lib/merge";
 import { recordHistory } from "@/lib/history";
-import { readShopify, shopifyCurrency, shopifyOwnCurrency, PRODUCT_LOOKUPS_PER_RUN, type BarcodeCache, type ReadResult } from "@/lib/import/shopify";
+import { readShopify, shopifyCurrency, shopifyOwnCurrency, PRODUCT_LOOKUPS_PER_RUN, POP_MART_LOOKUPS_PER_RUN, type BarcodeCache, type ReadResult } from "@/lib/import/shopify";
 import { readWoo } from "@/lib/import/woo";
 import { indexByNumber, readBbts, BBTS_PAGES_PER_RUN } from "@/lib/import/bbts";
 import { readHlj } from "@/lib/import/hlj";
@@ -36,7 +36,7 @@ const write = (p: string, v: unknown, pretty = false) => {
   fs.writeFileSync(path.join(DATA, p), JSON.stringify(v, null, pretty ? 1 : 0) + "\n");
 };
 
-const budget = { lookups: PRODUCT_LOOKUPS_PER_RUN };
+const budget = { lookups: PRODUCT_LOOKUPS_PER_RUN, popMart: POP_MART_LOOKUPS_PER_RUN };
 /** What each sitemap store's product pages said last time (lib/import/sitemap-store.ts). */
 const pageCache = read<PageCache>("state/page-cache.json", {});
 
@@ -185,7 +185,7 @@ async function main() {
   write("state/page-cache.json", pageCache);
   write("state/slugs.json", state.slugs, true);
   write("state/first-seen.json", state.first, true);
-  console.log(`\n${figures.length} figures from ${listings.length} listings (${Object.values(runs).filter((r) => !r.ok).length} store(s) failed, ${PRODUCT_LOOKUPS_PER_RUN - budget.lookups} barcode lookups).`);
+  console.log(`\n${figures.length} figures from ${listings.length} listings (${Object.values(runs).filter((r) => !r.ok).length} store(s) failed, ${PRODUCT_LOOKUPS_PER_RUN - budget.lookups} barcode lookups, ${POP_MART_LOOKUPS_PER_RUN - budget.popMart} Pop Mart).`);
 }
 
 main().catch((e) => {
