@@ -1,31 +1,231 @@
 [
  {
-  "host": "animeimport.it",
-  "base": "https://animeimport.it",
+  "host": "au.popmart.com",
+  "base": "https://www.popmart.com",
   "platform": null
  },
  {
-  "host": "www.archonia.com",
-  "base": "https://www.archonia.com",
-  "platform": null
+  "host": "ca.popmart.com",
+  "error": "home: fetch failed"
  },
  {
-  "host": "www.mangatori.fr",
-  "base": "https://www.mangatori.fr",
-  "name": "Mangatori",
+  "host": "de.popmart.com",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "eu.popmart.com",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "fr.popmart.com",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "labubu.com.au",
+  "base": "https://labubu.com.au",
+  "platform": "shopify",
+  "name": "Sydney Labubu",
+  "currency": "AUD",
   "regions": [
+   "AU",
    "EU"
   ],
   "perRegion": {
-   "EU": {
-    "listings": 4,
-    "noJan": 10,
-    "seen": 15,
-    "inStock": 4,
+   "AU": {
+    "listings": 0,
+    "noJan": 127,
+    "seen": 290,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "mightyape.co.nz",
+  "base": "https://www.mightyape.co.nz",
+  "platform": null
+ },
+ {
+  "host": "mrtoyshop.com.au",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "nz.popmart.com",
+  "base": "https://nz.popmart.com",
+  "platform": null
+ },
+ {
+  "host": "playforfun.com.au",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "popmartaustralia.com.au",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "sg.popmart.com",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "toysrus.com.au",
+  "base": "https://toysrus.com.au",
+  "platform": "shopify",
+  "name": "Toys\"R\"Us Australia",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 15,
+    "noJan": 325,
+    "seen": 422,
+    "inStock": 15,
     "lines": {
-     "nendoroid": 4
+     "funko-pop": 15
     }
    }
   }
+ },
+ {
+  "host": "uk.popmart.com",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "us.popmart.com",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "www.bigbadtoystore.com",
+  "base": "https://www.bigbadtoystore.com",
+  "platform": null
+ },
+ {
+  "host": "www.designerconcept.com",
+  "base": "https://www.designerconcept.com",
+  "platform": null
+ },
+ {
+  "host": "www.entertainmentearth.com",
+  "base": "https://www.entertainmentearth.com",
+  "platform": null
+ },
+ {
+  "host": "www.hobbyexpress.com.au",
+  "base": "https://www.hobbyexpress.com.au",
+  "platform": null
+ },
+ {
+  "host": "www.hottopic.com",
+  "base": "https://www.hottopic.com",
+  "platform": null
+ },
+ {
+  "host": "www.hypebeast.com",
+  "base": "https://hypebeast.com",
+  "platform": null
+ },
+ {
+  "host": "www.kickscrew.com",
+  "base": "https://www.kickscrew.com",
+  "platform": null
+ },
+ {
+  "host": "www.kidrobot.com",
+  "base": "https://www.kidrobot.com",
+  "platform": "shopify",
+  "name": "Kidrobot",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 40,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.pandahobby.ca",
+  "base": "https://pandahobby.ca",
+  "platform": "shopify",
+  "name": "Panda Hobby",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 18,
+    "noJan": 540,
+    "seen": 1974,
+    "inStock": 16,
+    "lines": {
+     "figma": 3,
+     "nendoroid": 10,
+     "pop-up-parade": 5
+    }
+   }
+  }
+ },
+ {
+  "host": "www.popmart.com",
+  "base": "https://www.popmart.com",
+  "platform": null
+ },
+ {
+  "host": "www.popwarehouse.ca",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "www.thepopmartshop.com",
+  "error": "home: fetch failed"
+ },
+ {
+  "host": "www.toyqube.com",
+  "base": "https://toyqube.com",
+  "platform": "shopify",
+  "name": "TOYQUBE.COM",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 2,
+    "noJan": 0,
+    "seen": 579,
+    "inStock": 0,
+    "lines": {
+     "pop-mart": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "www.urbanoutfitters.com",
+  "base": "https://www.urbanoutfitters.com",
+  "platform": null
+ },
+ {
+  "host": "www.vinylfigures.com",
+  "base": "https://www.ebay.com",
+  "platform": null
  }
 ]
