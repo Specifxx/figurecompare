@@ -144,7 +144,14 @@ async function main() {
   }
   // The low-traction cull (lib/focus.ts): only figures two stores can sell today, or that people find through search.
   const demand = readDemand();
-  const figures = focusCatalog(merged, demand);
+  // Funko and Pop Mart are capped (lib/focus.ts LINE_CAPS): ranked by demand, then by stores stocking them, with yesterday's list sticky.
+  const prevPagesFocus = read<{ listed?: string[] }>("public/pages.json", {});
+  const viewed = new Set(
+    Object.entries(read<{ views?: Record<string, number[]> }>("demand.json", {}).views ?? {})
+      .filter(([p, v]) => p.startsWith("/figure/") && (v?.[0] ?? 0) > 0)
+      .map(([p]) => decodeURIComponent(p.slice("/figure/".length))),
+  );
+  const figures = focusCatalog(merged, demand, new Set(prevPagesFocus.listed ?? []), viewed);
   console.log(`focus: ${figures.length} of ${merged.length} figures listed`);
   // History keeps every merged figure, so one that is listed again returns with its chart.
   const history = recordHistory(read<History>("public/history.json", {}), merged, today);
@@ -161,6 +168,8 @@ async function main() {
   const prevPages = read<{ core?: string[]; series?: string[] }>("public/pages.json", {});
   const wasLive = new Set(prevPages.series ?? []);
   const pages = {
+    /** The capped lines' listed products (JANs), so tomorrow's cap keeps today's list steady. */
+    listed: figures.filter((f) => f.line === "funko-pop" || f.line === "pop-mart").map((f) => f.jan).sort(),
     core: nextCore(prevPages.core ?? [], figures),
     series: SERIES.filter((s) => seriesIsLive(figures.filter((f) => s.re.test(f.name)).length, wasLive.has(s.slug))).map((s) => s.slug),
   };

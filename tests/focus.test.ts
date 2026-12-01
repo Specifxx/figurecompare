@@ -20,6 +20,18 @@ test("search demand keeps a figure; the import applies the rule and keeps histor
   assert.deepEqual([...demandSlugs({ "/figure/a": [1, 1, 1], "/figure/b": [0, 12, 1], "/nendoroid": [3, 99, 1] })].sort(), ["a", "b"]);
   const imp = fs.readFileSync("scripts/import.ts", "utf8");
   assert.match(imp, /const demand = readDemand\(\);/);
-  assert.match(imp, /focusCatalog\(merged, demand\)/);
+  assert.match(imp, /focusCatalog\(merged, demand, /);
   assert.match(imp, /\}\), merged, today\);/);
+});
+
+test("a capped line keeps its best-stocked products and yesterday's list stays steady", () => {
+  const f = (slug: string, jan: string, n: number) => ({ slug, jan, line: "funko-pop" as const, offers: { US: Array.from({ length: n }, (_, i) => o(`s${i}`)) } });
+  const list = [f("a", "1", 2), f("b", "2", 5), f("c", "3", 4), f("d", "4", 3), { slug: "z", jan: "9", line: "nendoroid" as const, offers: { US: [o("x"), o("y")] } }];
+  const caps = { "funko-pop": 2 } as const;
+  assert.deepEqual(focusCatalog(list, new Set(), new Set(), new Set(), caps).map((x) => x.slug), ["b", "c", "z"], "top two by stores; other lines untouched");
+  // d was listed yesterday and still ranks inside cap x 1.25 (floor 2): it stays, filling the open place first
+  assert.deepEqual(focusCatalog(list, new Set(), new Set(["4"]), new Set(), { "funko-pop": 3 }).map((x) => x.slug), ["b", "c", "d", "z"]);
+  // demand outranks stock
+  assert.deepEqual(focusCatalog(list, new Set(["a"]), new Set(), new Set(), caps).map((x) => x.slug), ["a", "b", "z"]);
+  assert.deepEqual(focusCatalog(list, new Set(), new Set(), new Set(["d"]), caps).map((x) => x.slug), ["b", "d", "z"], "a viewed product outranks stock");
 });

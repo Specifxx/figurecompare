@@ -94,12 +94,13 @@ test("only Shopify CDN images are resized", () => {
   assert.equal(sizedImage(null), null);
 });
 
-test("collections: a line's own first, then anime figures; never dolls, parts or Funko", async () => {
+test("collections: a line's own first, then anime figures; never dolls or parts; Funko and Pop Mart are lines now", async () => {
   const { pickCollections } = await import("@/lib/import/shopify");
   assert.deepEqual(
     pickCollections(["funko-pop", "nendoroid", "nendoroid-doll", "nendoroid-more", "figma", "pop-up-parade", "anime-figures", "all"], ["fallback"]),
-    ["nendoroid", "figma", "pop-up-parade", "anime-figures"],
+    ["funko-pop", "nendoroid", "figma", "pop-up-parade", "anime-figures"],
   );
+  assert.deepEqual(pickCollections(["labubu", "pop-mart-blind-boxes", "funko-plush", "funko-apparel", "pop-vinyl"], []), ["labubu", "pop-mart-blind-boxes", "pop-vinyl"]);
   assert.deepEqual(pickCollections(["trading-cards", "all"], ["figures"]), ["figures"]);
   assert.deepEqual(pickCollections([], []), []);
 });

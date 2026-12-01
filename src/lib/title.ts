@@ -27,14 +27,24 @@ const NOT_FIGURE =
 const PRE_OWNED = /\b(pre[-\s]?owned|pre[-\s]?loved|second\s*-?\s*hand|used|loose|opened|open\s*box|no\s*box|unboxed|b-?grade|grade\s*[bc])\b/i;
 const DAMAGED = /\b(damaged?|dented|crushed|box\s*damage|imperfect|defect|as[\s-]is|missing)\b/i;
 const BOOTLEG = /\b(bootleg|replica|knock-?off|unofficial|fake|copy\s*version)\b/i;
-const BUNDLE = /\b(bundle|set\s*of\s*\d|lot\s*of|\d\s*x\s+nendoroid|combo)\b|\s\+\s/i;
+const BUNDLE = /\b(bundle|set\s*of\s*\d|lot\s*of|\d\s*x\s+nendoroid|combo|(whole|full|complete)\s*set|(2|3|4|5|6|10|12)[-\s]*pack\s*bundle)\b|\s\+\s/i;
 const LUCKY = /\b(lucky\s*bag|mystery\s*(box|bag)|blind\s*box|random)\b/i;
+// Funko and Pop Mart products that are not a figure: pins, tees, keychains, pens, plush, bags, Pocket and Bitty Pop, cases and
+// protectors. A bundle or a "whole set" of blind boxes is the BUNDLE rule (store-made groupings never carry one product's barcode).
+const NOT_COLLECTIBLE =
+  /\b(pocket\s*pop|bitty\s*pop|pop!?\s*(pins?|tees?|pens?|pez|stickers?|ornaments?|clothing|apparel)|funko\s*(soda|snaps|pint|pop!?\s*(?:keychain))|(pop|figure)\s*(protector|case|stack|shield)s?|protectors?|hoodie|sweater|backpack|handbag|wallet|lanyard|phone\s*case|earbuds?|charm|pendant|mini\s*bag|puzzle|candle|mug|pajamas?|socks?)\b/i;
+const LUCKY_BAG = /\b(lucky\s*(bag|box)|grab\s*bag|mystery\s*bag|surprise\s*bag|goodie\s*bag)\b/i;
 const PREORDER = /\b(pre-?order|preorder|p\/o|coming\s*soon|reservation|backorder)\b|【予約】|予約/i;
+
+const POP_MART = /\bpop\s*mart\b|\bpopmart\b|\blabubu\b|\bskullpanda\b|\bcrybaby\b|\bhirono\b|\bdimoo\b|\bhacipupu\b|\bbaby\s*three\b|\bthe\s+monsters\b|\bpucky\b|\bnommi\b/i;
 
 /** Which figure line a title is, or null. POP UP PARADE is checked first:
  *  "POP UP PARADE ... (Nendoroid ver.)" style titles exist. */
-export function lineOf(title: string): LineKey | null {
+export function lineOf(title: string, hint = ""): LineKey | null {
   if (/\bpop\s*up\s*parade\b/i.test(title) || /\bPUP\b/.test(title)) return "pop-up-parade";
+  // Pop Mart before Funko: "Pop Mart" must not read as a Funko "Pop". The brand words are specific on purpose.
+  if (POP_MART.test(title) || (/\bpop\s*mart\b/i.test(hint) && !/\bfunko\b/i.test(title))) return "pop-mart";
+  if (/\bfunko\b/i.test(title) || /\bpop!/i.test(title) || (/\bfunko\b/i.test(hint) && /\bpop\b/i.test(title))) return "funko-pop";
   if (/\bnendoroid\b|ねんどろいど/i.test(title)) return "nendoroid";
   if (/\bfigma\b/.test(title) || /\bFIGMA\b/.test(title) || /\bFigma\s*(?:#|No\.?\s*)?\d/.test(title)) return "figma";
   return null;
@@ -52,6 +62,11 @@ export function numberOf(title: string, line: LineKey): string | null {
       title.match(/\s[-–#]\s*(\d{3,4}(?:-?dx)?)\s*$/i);
     return m ? m[1].toUpperCase().replace(/^0+(?=\d)/, "").replace(/^(\d+)([A-Z])/, "$1-$2") : null;
   }
+  // A Funko Pop's own number ("Pop! Animation: Naruto - Naruto Uzumaki #71"); Pop Mart has none.
+  if (line === "funko-pop") {
+    const m = title.match(/#\s*(\d{1,4})\b/);
+    return m ? m[1].replace(/^0+(?=\d)/, "") : null;
+  }
   if (line === "figma") {
     const m = title.match(/figma\s*(?:no\.?|#)?\s*((?:sp-|ex-)?\d{1,3}(?:-?(?:dx|a|b))?)\b/i);
     return m ? m[1].toUpperCase().replace(/^(\d+)([A-Z])/, "$1-$2") : null;
@@ -60,14 +75,16 @@ export function numberOf(title: string, line: LineKey): string | null {
 }
 
 /** Read a store title. Returns a refusal reason or the line and number. */
-export function readTitle(title: string): TitleInfo | { refused: Refusal } {
-  const line = lineOf(title);
+export function readTitle(title: string, hint = ""): TitleInfo | { refused: Refusal } {
+  const line = lineOf(title, hint);
   if (!line) return { refused: "not-a-line" };
-  if (NOT_FIGURE.test(title)) return { refused: "accessory" };
+  const collectible = line === "funko-pop" || line === "pop-mart";
+  if (NOT_FIGURE.test(title) || (collectible && NOT_COLLECTIBLE.test(title))) return { refused: "accessory" };
   if (PRE_OWNED.test(title)) return { refused: "pre-owned" };
   if (DAMAGED.test(title)) return { refused: "damaged" };
   if (BOOTLEG.test(title)) return { refused: "bootleg" };
-  if (LUCKY.test(title)) return { refused: "lucky-bag" };
+  // A blind box IS the Pop Mart product; only a store's own lucky or grab bag is refused there.
+  if ((collectible ? LUCKY_BAG : LUCKY).test(title)) return { refused: "lucky-bag" };
   if (BUNDLE.test(title)) return { refused: "bundle" };
   return { line, number: numberOf(title, line), preorder: PREORDER.test(title) };
 }
@@ -106,8 +123,10 @@ const LINE_TOKEN: Record<LineKey, RegExp> = {
   nendoroid: /\bnendoroid\b/gi,
   figma: /\bfigma\b/gi,
   "pop-up-parade": /\bpop\s*up\s*parade\b/gi,
+  "funko-pop": /\bfunko\b|\bpop!?(?=\s|$)/gi,
+  "pop-mart": /\bpop\s*mart\b|\bpopmart\b/gi,
 };
-const LINE_LABEL: Record<LineKey, string> = { nendoroid: "Nendoroid", figma: "figma", "pop-up-parade": "POP UP PARADE" };
+const LINE_LABEL: Record<LineKey, string> = { nendoroid: "Nendoroid", figma: "figma", "pop-up-parade": "POP UP PARADE", "funko-pop": "Funko Pop!", "pop-mart": "Pop Mart" };
 const SEP = /^[\s\-–—:|,#/]+|[\s\-–—:|,#/]+$/g;
 
 /**

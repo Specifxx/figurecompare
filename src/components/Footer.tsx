@@ -15,7 +15,7 @@ export function Footer({ updated }: { updated?: string | null }) {
             <span className="h-display text-lg">FigureCompare</span>
           </div>
           <p className="mt-2 text-soft">
-            Nendoroid, figma and POP UP PARADE prices from real figure stores, matched by barcode and checked every day.
+            Funko Pop, Pop Mart and anime figure prices from real collectible stores, matched by barcode and checked every day.
           </p>
           {updated && <p className="mt-2 text-xs text-soft">Prices updated {updated}.</p>}
         </div>

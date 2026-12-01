@@ -24,7 +24,7 @@ export function asksToBeIndexed(f: Figure, core: ReadonlySet<string>, demand: Re
 }
 
 /** Figure pages the sitemap lists (SEO audit 2026-11-07, DECISIONS.md "The sitemap lists a lean core"). */
-export const SITEMAP_FIGURES = 300;
+export const SITEMAP_FIGURES = 500;
 
 /** The ranking that fills the core: indexable, the most widely stocked first (stores stock what sells). */
 function ranked(all: Figure[]): Figure[] {

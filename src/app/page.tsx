@@ -19,19 +19,19 @@ import { SiteReviews } from "@/components/site-reviews/SiteReviews";
 
 export const metadata: Metadata = {
   // 60 characters or fewer, keyword first, brand last (SEO audit, 2026-11-03).
-  title: { absolute: `Nendoroid, figma & POP UP PARADE Prices | ${SITE.name}` },
+  title: { absolute: `Funko Pop, Pop Mart & Labubu: Cheapest Price | ${SITE.name}` },
   description: SITE.description,
   alternates: { canonical: "/" },
 };
 
 const FAQ: [string, string][] = [
   [
-    "Where is the cheapest place to buy a Nendoroid or figma?",
-    "It changes from figure to figure: a different store is cheapest for different releases, and pre-order prices move. We compare every real figure store's own price for the same JAN barcode every day and show the cheapest in-stock or pre-order price first for your country.",
+    "Where is the cheapest place to buy a Funko Pop or Labubu?",
+    "It changes from figure to figure: a different store is cheapest for different Pops and blind-box series, and pre-order and restock prices move. We compare every real collectible store's own price for the same barcode every day and show the cheapest in-stock or pre-order price first for your country.",
   ],
   [
-    "How do you avoid bootleg figures?",
-    "We only list specialist figure shops and hobby stores, never open marketplaces where bootlegs hide, and match listings only by the JAN barcode printed on the box. Pre-owned, damaged, bundles and lucky bags are left out.",
+    "How do you avoid fake Labubu and bootleg figures?",
+    "We only list specialist toy, collectible and hobby shops, never open marketplaces where fakes hide, and match listings only by the UPC or EAN barcode printed on the box. Pre-owned, damaged, store-made bundles and lucky bags are left out.",
   ],
   [
     "Do the prices include shipping or import charges?",
@@ -59,13 +59,13 @@ export default function Home() {
           <div className="hidden sm:contents"><CreatorsCornerBadge /></div>
           <ChristmasGuide />
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-pink">
-            フィギュア price check
+            Collectibles price check
           </p>
           <h1 className="h-display max-w-3xl text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">
-            Find the <span className="text-pink">lowest price</span> for any anime figure
+            Find the <span className="text-pink">lowest price</span> for any Funko Pop, Pop Mart or anime figure
           </h1>
           <p className="mt-3 max-w-2xl text-base text-soft sm:mt-4 sm:text-lg">
-            Nendoroid, figma and POP UP PARADE prices from {stores || "real"} figure stores, matched by the barcode on the box and checked every day.
+            Funko Pop, Pop Mart (Labubu, Skullpanda, Crybaby) and anime figure prices from {stores || "real"} collectible stores, matched by the barcode on the box and checked every day.
           </p>
           <div className="hidden sm:block"><RegionChips className="mt-6" /></div>
           <div className="mt-4 hidden max-w-2xl sm:block">
@@ -81,8 +81,8 @@ export default function Home() {
       </section>
 
       <div className="mx-auto max-w-6xl px-4">
-        {/* The three line tiles from sm up (2026-11-19): on a phone the chip row under the header names the same three. */}
-        <section className="mt-10 hidden gap-4 sm:grid sm:grid-cols-3">
+        {/* The line tiles from sm up (2026-11-19): on a phone the chip row under the header names the same lines. */}
+        <section className="mt-10 hidden gap-4 sm:grid sm:grid-cols-3 lg:grid-cols-5">
           {LINES.map((l) => (
             <Link prefetch={false} key={l.key} href={`/${l.key}`} className="sticker tile-hover p-5">
               <h2 className="h-display text-2xl">{l.name}</h2>
@@ -131,7 +131,7 @@ export default function Home() {
 
         {/* The eBay strip sits under the figure shelves, never above them (2026-11-19: on a phone it was the first thing after
             the hero, an ad above the page's own content). */}
-        <EbayStrip className="mt-10" placement="home" queries={SITE_QUERIES} figures={featuredPopular(30)} title="Figures on eBay" />
+        <EbayStrip className="mt-10" placement="home" queries={SITE_QUERIES} figures={featuredPopular(30)} title="Collectibles on eBay" />
 
         {/* "How it works", the browse links and the guide cards from sm up (2026-11-19): on a phone the menu and footer reach
             the same pages without three more screens. */}
@@ -141,8 +141,8 @@ export default function Home() {
           </h2>
           <ol className="grid gap-4 sm:grid-cols-3">
             {[
-              ["Matched by barcode", "Every listing is matched on the JAN barcode printed on the box. No barcode, no match: we never guess from a title."],
-              ["Real stores only", "Specialist figure shops and hobby stores, never open marketplaces where bootlegs hide. eBay and Amazon are shown apart and labelled."],
+              ["Matched by barcode", "Every listing is matched on the UPC or EAN barcode printed on the box (the JAN for Japanese figures). No barcode, no match: we never guess from a title."],
+              ["Real stores only", "Specialist toy, collectible and hobby shops, never open marketplaces where fakes hide. eBay and Amazon are shown apart and labelled."],
               ["Checked every day", "Prices, pre-orders and sold-outs are re-read daily, and each figure keeps its price history."],
             ].map(([t, d], i) => (
               <li key={t} className="sticker p-5">
@@ -155,7 +155,7 @@ export default function Home() {
         </section>
 
         <section className="mt-14 hidden sm:block">
-          <h2 className="h-display mb-4 text-2xl sm:text-3xl">Browse figures</h2>
+          <h2 className="h-display mb-4 text-2xl sm:text-3xl">Browse collectibles</h2>
           <ul className="grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
             {LINES.map((l) => (
               <li key={l.key}>

@@ -26,7 +26,7 @@ function saleLinks(): NavItem[] {
 
 export function navGroups(counts: Record<LineKey, number>, topSeries: { slug: string; name: string }[] = []): NavGroup[] {
   return [
-    { title: "Figure lines", links: LINES.map((l) => ({ href: `/${l.key}`, label: l.name, emoji: l.emoji, count: counts[l.key] })) },
+    { title: "Collectible lines", links: LINES.map((l) => ({ href: `/${l.key}`, label: l.name, emoji: l.emoji, count: counts[l.key] })) },
     {
       // How a collector looks once the line is picked (Bill, 2026-11-09): the franchise, then the character.
       title: "Series & characters",
@@ -70,7 +70,7 @@ export function headerMenus(groups: NavGroup[], f: MenuFacts): HeaderMenu[] {
   const lines: MenuLink[] = (groups[0]?.links ?? []).map((l) => ({ href: l.href, label: l.label, regions: f.lineRegions[key(l.href)] })).filter(live);
   const group = (title: string) => (groups.find((g) => g.title === title)?.links ?? []).map(({ href, label }) => ({ href, label }));
   return [
-    { label: "Figure lines", all: { href: "/new", label: "New arrivals" }, columns: [{ title: "Nendoroid, figma and more", links: lines }] },
+    { label: "Collectible lines", all: { href: "/new", label: "New arrivals" }, columns: [{ title: "Funko Pop, Pop Mart, Nendoroid and more", links: lines }] },
     { label: "Series", all: { href: "/series", label: "All series" }, columns: [{ links: f.series.filter(live) }] },
     { label: "Characters", all: { href: "/characters", label: "All characters" }, columns: [{ links: f.characters.filter(live) }] },
     { label: "Deals & more", all: { href: "/deals", label: "Deals" }, columns: [{ title: "Deals & stock", links: group("Deals & stock") }, { title: "More", links: group("More") }] },
