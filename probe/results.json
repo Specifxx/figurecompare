@@ -1,13 +1,8930 @@
 [
  {
-  "host": "animeimport.it",
-  "base": "https://animeimport.it",
+  "host": "151collectables.com",
+  "base": "https://151collectables.com",
+  "platform": "shopify",
+  "name": "151Collectables",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1999,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "1collectiblestcg.com",
+  "base": "https://1collectiblestcg.com",
+  "platform": "shopify",
+  "name": "1CollectiblesTCG",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "203collectibles.com",
+  "base": "https://203collectibles.com",
+  "platform": "shopify",
+  "name": "203 Collectibles Ltd.",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "4horsemencomics.com",
+  "base": "https://4horsemencomics.com",
+  "platform": "shopify",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 19,
+    "noJan": 213,
+    "seen": 20000,
+    "inStock": 2,
+    "lines": {
+     "funko-pop": 18,
+     "pop-up-parade": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "7thcitycollectables.com",
+  "base": "https://7thcitycollectables.com",
+  "platform": "shopify",
+  "name": "7th City",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "acecollectibles.com.au",
+  "base": "https://www.acecollectibles.com.au",
+  "platform": "shopify",
+  "name": "ACE Collectibles",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 1,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "acgamesonline.com",
+  "base": "https://acgamesonline.com",
+  "platform": "shopify",
+  "name": "A & C Games",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 1314,
+    "noJan": 105,
+    "seen": 2813,
+    "inStock": 1256,
+    "lines": {
+     "funko-pop": 1202,
+     "pop-mart": 112
+    }
+   }
+  }
+ },
+ {
+  "host": "adcardcollectibles.com",
+  "base": "https://adcardcollectibles.com",
+  "platform": "shopify",
+  "name": "AdCard Collectibles",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 678,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "ajtoys.co.uk",
+  "base": "https://www.ajtoys.co.uk",
+  "platform": "shopify",
+  "name": "AJ Toys & Books",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 14,
+    "noJan": 1319,
+    "seen": 1350,
+    "inStock": 14,
+    "lines": {
+     "funko-pop": 14
+    }
+   }
+  }
+ },
+ {
+  "host": "allaccesscardshop.com",
+  "base": "https://allaccesscardshop.com",
+  "platform": "shopify",
+  "name": "AllAccessCardshop",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 17,
+    "noJan": 0,
+    "seen": 54,
+    "inStock": 12,
+    "lines": {
+     "pop-up-parade": 11,
+     "nendoroid": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "allinhobbysports.com",
+  "base": "https://allinhobbysports.com",
+  "platform": "shopify",
+  "name": "All-In Hobby Sports",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "alphaomegahobby.com",
+  "base": "https://www.alphaomegahobby.com",
+  "platform": "shopify",
+  "name": "Alpha Omega Hobby",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 10898,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "ani-mecha.com",
+  "base": "https://ani-mecha.com",
+  "platform": "shopify",
+  "name": "Ani Mecha",
+  "currency": "SGD",
+  "regions": [
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 13,
+    "noJan": 24,
+    "seen": 134,
+    "inStock": 5,
+    "lines": {
+     "figma": 10,
+     "pop-up-parade": 1,
+     "nendoroid": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "aniimeshop.com",
+  "base": "https://aniimeshop.com",
+  "platform": "shopify",
+  "name": "Aniime Shop General",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 15,
+    "noJan": 331,
+    "seen": 482,
+    "inStock": 13,
+    "lines": {
+     "pop-mart": 2,
+     "nendoroid": 2,
+     "funko-pop": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "animateusaonlineshop.com",
+  "base": "https://animateusaonlineshop.com",
+  "platform": "shopify",
+  "name": "animate USA Online Shop",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 283,
+    "noJan": 19,
+    "seen": 325,
+    "inStock": 121,
+    "lines": {
+     "figma": 21,
+     "nendoroid": 175,
+     "pop-up-parade": 87
+    }
+   }
+  }
+ },
+ {
+  "host": "animealley.ca",
+  "base": "https://animealley.ca",
+  "platform": "shopify",
+  "name": "Anime Alley",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "animecity.ca",
+  "base": "https://animecity.ca",
+  "platform": "shopify",
+  "name": "Anime City Incorporated",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 7,
+    "noJan": 0,
+    "seen": 7,
+    "inStock": 0,
+    "lines": {
+     "pop-up-parade": 7
+    }
+   }
+  }
+ },
+ {
+  "host": "animeimports.net",
+  "base": "https://animeimports.net",
+  "platform": "shopify",
+  "name": "Anime Imports LLC",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 235,
+    "noJan": 3503,
+    "seen": 4496,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 235
+    }
+   }
+  }
+ },
+ {
+  "host": "animeislandca.com",
+  "base": "https://animeislandca.com",
+  "platform": "shopify",
+  "name": "Anime Island CA",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 6,
+    "noJan": 0,
+    "seen": 1886,
+    "inStock": 1,
+    "lines": {
+     "pop-up-parade": 4,
+     "nendoroid": 1,
+     "funko-pop": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "animeotakuhobby.com",
+  "base": "https://animeotakuhobby.com",
+  "platform": "shopify",
+  "name": "Anime Otaku Hobby",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 571,
+    "noJan": 11,
+    "seen": 771,
+    "inStock": 68,
+    "lines": {
+     "pop-mart": 4,
+     "nendoroid": 376,
+     "pop-up-parade": 191
+    }
+   }
+  }
+ },
+ {
+  "host": "animepopshop.com",
+  "base": "https://animepopshop.com",
+  "platform": "shopify",
+  "name": "Anime Pop",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 104,
+    "noJan": 20,
+    "seen": 4640,
+    "inStock": 65,
+    "lines": {
+     "nendoroid": 69,
+     "pop-up-parade": 29,
+     "figma": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "animerch.nl",
+  "base": "https://animerch.nl",
+  "platform": "shopify",
+  "name": "Animerch",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 13,
+    "noJan": 69,
+    "seen": 103,
+    "inStock": 1,
+    "lines": {
+     "funko-pop": 13
+    }
+   }
+  }
+ },
+ {
+  "host": "animeseki.com",
+  "base": "https://animeseki.com",
+  "platform": "shopify",
+  "name": "AnimeSeki",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 5,
+    "noJan": 54,
+    "seen": 73,
+    "inStock": 5,
+    "lines": {
+     "nendoroid": 4,
+     "pop-up-parade": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "animetcg.net",
+  "base": "https://animetcg.net",
+  "platform": "shopify",
+  "name": "Anime TCG.net",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 368,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "animeworks.com.au",
+  "base": "https://animeworks.com.au",
+  "platform": "shopify",
+  "name": "Animeworks",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 189,
+    "noJan": 0,
+    "seen": 2102,
+    "inStock": 102,
+    "lines": {
+     "pop-up-parade": 71,
+     "nendoroid": 109,
+     "figma": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "animuchuu.nl",
+  "base": "https://animuchuu.nl",
+  "platform": "shopify",
+  "name": "AniMuchuu",
+  "currency": "EUR",
+  "regions": [
+   "UK",
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 12,
+    "noJan": 567,
+    "seen": 794,
+    "inStock": 12,
+    "lines": {
+     "figma": 1,
+     "nendoroid": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "arcardia.ca",
+  "base": "https://arcardia.ca",
+  "platform": "shopify",
+  "name": "Arcardia Collectibles & Exchange",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 516,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "ariasnacks.ca",
+  "base": "https://www.ariasnacks.ca",
+  "platform": "shopify",
+  "name": "Aria Snacks",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 112,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "astralgamesonline.com",
+  "base": "https://www.astralgamesonline.com",
+  "platform": "shopify",
+  "name": "Astral Comics & Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 5,
+    "noJan": 1,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {
+     "pop-up-parade": 5
+    }
+   }
+  }
+ },
+ {
+  "host": "atlantis-comics.com",
+  "base": "https://atlantis-comics.com",
+  "platform": "shopify",
+  "name": "Atlantis Games & Comics",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 14,
+    "noJan": 763,
+    "seen": 783,
+    "inStock": 14,
+    "lines": {
+     "funko-pop": 14
+    }
+   }
+  }
+ },
+ {
+  "host": "atomicbreathcollectibles.com",
+  "base": "https://atomicbreathcollectibles.com",
+  "platform": "shopify",
+  "name": "Atomic Breath Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 258,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "awesomeccg.com",
+  "base": "https://awesomeccg.com",
+  "platform": "shopify",
+  "name": "Awesome Cards, Collectibles, & Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 193,
+    "seen": 5726,
+    "inStock": 12,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "balancegamingfl.com",
+  "base": "https://balancegamingfl.com",
+  "platform": "shopify",
+  "name": "Balance Gaming FL",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 11,
+    "noJan": 0,
+    "seen": 11,
+    "inStock": 11,
+    "lines": {
+     "funko-pop": 10,
+     "?": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "bananagames.ca",
+  "base": "https://bananagames.ca",
+  "platform": "shopify",
+  "name": "Banana Games & Hobby",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 20,
+    "noJan": 0,
+    "seen": 326,
+    "inStock": 5,
+    "lines": {
+     "pop-mart": 19,
+     "?": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "baroncollections.fr",
+  "base": "https://baroncollections.fr",
+  "platform": "shopify",
+  "name": "BaronCollections",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 470,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "bentogaming.com",
+  "base": "https://bentogaming.com",
+  "platform": "shopify",
+  "name": "Bento Gaming",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 10,
+    "noJan": 0,
+    "seen": 25,
+    "inStock": 1,
+    "lines": {
+     "nendoroid": 1,
+     "pop-up-parade": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "blacklistcards.com",
+  "base": "https://blacklistcards.com",
+  "platform": "shopify",
+  "name": "Blacklist Cards and Collectables",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 80,
+    "seen": 133,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "blackrosehobbies.com",
+  "base": "https://blackrosehobbies.com",
+  "platform": "shopify",
+  "name": "Black Rose Hobbies",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 4,
+    "seen": 19,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "blackvaultgaming.com",
+  "base": "https://blackvaultgaming.com",
+  "platform": "shopify",
+  "name": "Black Vault Gaming",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "blackwolfcollectibles.com",
+  "base": "https://blackwolfcollectibles.com",
+  "platform": "shopify",
+  "name": "Black Wolf Collectibles LLC",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 4,
+    "seen": 4,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "bluemistcollectibles.com",
+  "base": "https://bluemistcollectibles.com",
+  "platform": "shopify",
+  "name": "Blue Mist",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 1251,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "boardwipe.com",
+  "base": "https://boardwipe.com",
+  "platform": "shopify",
+  "name": "Board Wipe",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 101,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "bonafidecomicstore.com",
+  "base": "https://bonafidecomicstore.com",
+  "platform": "shopify",
+  "name": "Bona Fide Comics",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 980,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "boomloot.com",
+  "base": "https://boomloot.com",
+  "platform": "shopify",
+  "name": "BoomLoot",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 20,
+    "noJan": 9379,
+    "seen": 9679,
+    "inStock": 11,
+    "lines": {
+     "funko-pop": 20
+    }
+   }
+  }
+ },
+ {
+  "host": "bootownsgamesandhobbies.com",
+  "base": "https://bootownsgamesandhobbies.com",
+  "platform": "shopify",
+  "name": "Bootown's Games and Hobbies",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "brazosvalleyhobbyandgames.com",
+  "base": "https://brazosvalleyhobbyandgames.com",
+  "platform": "shopify",
+  "name": "Brazos Valley Hobby & Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 3885,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "brintsco.com",
+  "base": "https://brintsco.com",
+  "platform": "shopify",
+  "name": "Brints Collectibles",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "cadetstoys.com",
+  "base": "https://www.cadetstoys.com",
+  "platform": "shopify",
+  "name": "Cadets Toys & Comics",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 153,
+    "seen": 205,
+    "inStock": 2,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "camdenanime.co.uk",
+  "base": "https://camdenanime.co.uk",
+  "platform": "shopify",
+  "name": "Camden Anime",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 14,
+    "noJan": 202,
+    "seen": 240,
+    "inStock": 14,
+    "lines": {
+     "nendoroid": 3,
+     "funko-pop": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "card-collector.net",
+  "base": "https://card-collector.net",
+  "platform": "shopify",
+  "name": "Card Collector",
+  "currency": "EUR",
+  "regions": [
+   "UK",
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 739,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "cardandcollectibleguys.com",
+  "base": "https://cardandcollectibleguys.com",
+  "platform": "shopify",
+  "name": "Card and Collectible Guys",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 1,
+    "noJan": 0,
+    "seen": 16,
+    "inStock": 1,
+    "lines": {
+     "pop-mart": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "cardboardcollectible.com",
+  "base": "https://cardboardcollectible.com",
+  "platform": "shopify",
+  "name": "Cardboard Collectible",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "cardcastergames.com",
+  "base": "https://www.cardcastergames.com",
+  "platform": "shopify",
+  "name": "Card Caster",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 14,
+    "noJan": 14,
+    "seen": 28,
+    "inStock": 14,
+    "lines": {
+     "funko-pop": 14
+    }
+   }
+  }
+ },
+ {
+  "host": "cardcollective.eu",
+  "base": "https://cardcollective.eu",
+  "platform": "shopify",
+  "name": "Card Collective",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 480,
+    "noJan": 40,
+    "seen": 552,
+    "inStock": 233,
+    "lines": {
+     "funko-pop": 480
+    }
+   }
+  }
+ },
+ {
+  "host": "cardcollectorclub.com",
+  "base": "https://cardcollectorclub.com",
+  "platform": "woo",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "cardpopusa.com",
+  "base": "https://cardpop.com",
+  "platform": "shopify",
+  "name": "CARDPOPUSA",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 10,
+    "noJan": 23,
+    "seen": 35,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 10
+    }
+   }
+  }
+ },
+ {
+  "host": "cardtopiacollectibles.com",
+  "base": "https://cardtopiacollectibles.com",
+  "platform": "shopify",
+  "name": "Cardtopia Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 51,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "cgc-emporium.com",
+  "base": "https://www.cgc-emporium.com",
+  "platform": "shopify",
+  "name": "Comics Games And Coffee",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 19,
+    "noJan": 356,
+    "seen": 460,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 19
+    }
+   }
+  }
+ },
+ {
+  "host": "championcardcollector.com",
+  "base": "https://championcardcollector.com",
+  "platform": "shopify",
+  "name": "Champion Card Collector",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 1,
+    "noJan": 0,
+    "seen": 13024,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "charmcitycollectibles.com",
+  "base": "https://www.charmcitycollectibles.com",
+  "platform": "shopify",
+  "name": "Charm City Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 827,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "chesterlegeek.com",
+  "base": "https://www.chesterlegeek.com",
+  "platform": "shopify",
+  "name": "Chester Le Geek",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 19,
+    "seen": 26,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "chibichopshop.com",
+  "base": "https://chibichopshop.com",
+  "platform": "shopify",
+  "name": "Chibi Chop Shop",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 126,
+    "seen": 20024,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "chonkycollectibles.com",
+  "base": "https://chonkycollectibles.com",
+  "platform": "shopify",
+  "name": "CHONKY COLLECTIBLES",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 15,
+    "noJan": 51,
+    "seen": 152,
+    "inStock": 13,
+    "lines": {
+     "pop-mart": 3,
+     "funko-pop": 12
+    }
+   }
+  }
+ },
+ {
+  "host": "chroniclesinc.sg",
+  "base": "https://chroniclesinc.sg",
+  "platform": "shopify",
+  "name": "Chronicles INC",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 10,
+    "noJan": 68,
+    "seen": 112,
+    "inStock": 8,
+    "lines": {
+     "nendoroid": 1,
+     "pop-up-parade": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "clickandcollectables.com.au",
+  "base": "https://clickandcollectables.com.au",
+  "platform": "shopify",
+  "name": "Click and Collectables",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1703,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "coffeecatcomics.com",
+  "base": "https://www.coffeecatcomics.com",
+  "platform": "shopify",
+  "name": "Coffee Cat Comics",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 124,
+    "seen": 139,
+    "inStock": 2,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "colestreetgamevault.com",
+  "base": "https://www.colestreetgamevault.com",
+  "platform": "shopify",
+  "name": "Cole Street Game Vault",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 999,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collect-avenue.com",
+  "base": "https://collect-avenue.com",
+  "platform": "shopify",
+  "name": "Collect Avenue",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 363,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collect.thegamecollection.net",
+  "base": "https://collect.thegamecollection.net",
+  "platform": "shopify",
+  "name": "TGC Collectables",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 15,
+    "noJan": 128,
+    "seen": 281,
+    "inStock": 10,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "collectbinghamton.com",
+  "base": "https://www.collectbinghamton.com",
+  "platform": "shopify",
+  "name": "Collect Binghamton",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collecteebles.co.uk",
+  "base": "https://collecteebles.co.uk",
+  "platform": "shopify",
+  "name": "Collecteebles",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 59,
+    "noJan": 872,
+    "seen": 964,
+    "inStock": 39,
+    "lines": {
+     "funko-pop": 59
+    }
+   }
+  }
+ },
+ {
+  "host": "collectiblemadness.com.au",
+  "base": "https://collectiblemadness.com.au",
+  "platform": "shopify",
+  "name": "Collectible Madness",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 7,
+    "noJan": 34,
+    "seen": 42,
+    "inStock": 3,
+    "lines": {
+     "funko-pop": 7
+    }
+   }
+  }
+ },
+ {
+  "host": "collectionhousecafe.com",
+  "base": "https://collectionhousecafe.com",
+  "platform": "shopify",
+  "name": "Collection House Cafe",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1864,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collector-expert.de",
+  "base": "https://collector-expert.de",
+  "platform": "shopify",
+  "name": "Collector Expert",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 540,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collectorsavenue.com",
+  "base": "https://collectorsavenue.com",
+  "platform": "shopify",
+  "name": "Collector's Avenue",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 5,
+    "noJan": 0,
+    "seen": 6971,
+    "inStock": 2,
+    "lines": {
+     "funko-pop": 5
+    }
+   }
+  }
+ },
+ {
+  "host": "collectorscompany.com.au",
+  "base": "https://collectorscompany.com.au",
+  "platform": "shopify",
+  "name": "Collectors Company",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 14571,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collectorsedge.co.uk",
+  "base": "https://collectorsedge.co.uk",
+  "platform": "shopify",
+  "name": "Collector's Edge",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 15545,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collectorsemporium.com",
+  "base": "https://collectorsemporium.com",
+  "platform": "shopify",
+  "name": "Collectors Emporium NY",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 2,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collectorsgalore.com.au",
+  "base": "https://collectorsgalore.com.au",
+  "platform": "shopify",
+  "name": "Collectors Galore",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 67,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collectorsguild.com.au",
+  "base": "https://collectorsguild.com.au",
+  "platform": "shopify",
+  "name": "Collectors Guild Australia",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 22,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collectorskingdom.co.uk",
+  "base": "https://collectorskingdom.co.uk",
+  "platform": "shopify",
+  "name": "Collectors Kingdom",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 788,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collectorstore.com",
+  "base": "https://collectorstore.com",
+  "platform": "shopify",
+  "name": "Collector Store LLC",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 327,
+    "seen": 441,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "collectorstorecards.it",
+  "base": "https://collectorstorecards.it",
+  "platform": "shopify",
+  "name": "Collector Store Cards",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 9,
+    "noJan": 22,
+    "seen": 3788,
+    "inStock": 6,
+    "lines": {
+     "funko-pop": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "comfyhobbies.com",
+  "base": "https://comfyhobbies.com",
+  "platform": "shopify",
+  "name": "Comfy Hobbies",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "cosmicdestroyers.com",
+  "base": "https://cosmicdestroyers.com",
+  "platform": "shopify",
+  "name": "Cosmic Destroyer’s Collectibles ",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 259,
+    "seen": 303,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "crystalcollectablestcg.com.au",
+  "base": "https://crystalcollectablestcg.com.au",
+  "platform": "shopify",
+  "name": "Crystal Collectables TCG",
+  "currency": "AUD",
+  "regions": [
+   "AU",
+   "NZ"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 15,
+    "noJan": 20,
+    "seen": 35,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "curibo.co.uk",
+  "base": "https://curibo.co.uk",
+  "platform": "shopify",
+  "name": "Curibo",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "EU"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 203,
+    "seen": 381,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "dealinghigh.com",
+  "base": "https://dealinghigh.com",
+  "platform": "shopify",
+  "name": "Dealing High Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "derpycards.ca",
+  "base": "https://derpycards.com",
+  "platform": "shopify",
+  "name": "Derpy Cards",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 1,
+    "noJan": 3,
+    "seen": 22,
+    "inStock": 1,
+    "lines": {
+     "figma": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "diablosvault.com.au",
+  "base": "https://www.diablosvault.com.au",
+  "platform": "shopify",
+  "name": "Diablo's Vault",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1332,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "dinoscardsandcollectibles.com",
+  "base": "https://dinoscardsandcollectibles.com",
+  "platform": "shopify",
+  "name": "Dino's Cards & Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "dokidokiland.ca",
+  "base": "https://dokidokiland.ca",
+  "platform": "shopify",
+  "name": "Doki Doki Land ",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 230,
+    "noJan": 115,
+    "seen": 692,
+    "inStock": 31,
+    "lines": {
+     "pop-up-parade": 86,
+     "nendoroid": 144
+    }
+   }
+  }
+ },
+ {
+  "host": "dragonloot.au",
+  "base": "https://dragonloot.au",
+  "platform": "woo",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "dragonslair.au",
+  "base": "https://dragonslair.au",
+  "platform": "shopify",
+  "name": "Dragon's Lair St Marys",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "dungeoncomicsandcards.ca",
+  "base": "https://www.dungeoncomicsandcards.ca",
+  "platform": "shopify",
+  "name": "Dungeon Comics & Cards",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "dxcollection.com.sg",
+  "base": "https://dxcollection.com.sg",
+  "platform": "woo",
+  "regions": [
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "dxgamesllc.com",
+  "base": "https://dxgamesllc.com",
+  "platform": "shopify",
+  "name": "Dx Games & More",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 9,
+    "seen": 50,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "dynamiccardcollectors.com",
+  "base": "https://dynamiccardcollectors.com",
+  "platform": "shopify",
+  "name": "Dynamic Card Collectors",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "eacollectibles.com",
+  "base": "https://www.eacollectibles.com",
+  "platform": "shopify",
+  "name": "EA Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 2,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "elbenwald.com",
+  "base": "https://elbenwald.com",
+  "platform": "shopify",
+  "name": "Elbenwald",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 15,
+    "noJan": 1018,
+    "seen": 1287,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "emmettstoystop.com",
+  "base": "https://emmettstoystop.com",
+  "platform": "shopify",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 14,
+    "noJan": 161,
+    "seen": 227,
+    "inStock": 13,
+    "lines": {
+     "pop-mart": 5,
+     "funko-pop": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "endocollects.co.uk",
+  "base": "https://endocollects.co.uk",
+  "platform": "shopify",
+  "name": "Endo Collects",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 364,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "entoyment.co.uk",
+  "base": "https://entoyment.co.uk",
+  "platform": "shopify",
+  "name": "Entoyment Wargaming and Hobby Centre",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 15,
+    "noJan": 306,
+    "seen": 326,
+    "inStock": 13,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "envcollectible.com",
+  "base": "https://envcollectible.com",
+  "platform": "shopify",
+  "name": "ENV Collectible",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "etoysworld.co.uk",
+  "base": "https://www.sidequestgames.uk",
+  "platform": "shopify",
+  "name": "E Toys World",
+  "currency": "GBP",
+  "regions": [
+   "UK",
+   "EU"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 19676,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "eventhorizonhobbies.com",
+  "base": "https://www.eventhorizonhobbies.com",
+  "platform": "shopify",
+  "name": "Event Horizon Hobbies CA",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "exfigure.com",
+  "base": "https://exfigure.com",
+  "platform": "shopify",
+  "name": "Exfigure",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 13,
+    "noJan": 967,
+    "seen": 1661,
+    "inStock": 13,
+    "lines": {
+     "figma": 6,
+     "pop-up-parade": 7
+    }
+   }
+  }
+ },
+ {
+  "host": "exorgames.com",
+  "base": "https://exorgames.com",
+  "platform": "shopify",
+  "name": "Exor Games Charlottetown",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 409,
+    "noJan": 1,
+    "seen": 706,
+    "inStock": 129,
+    "lines": {
+     "figma": 12,
+     "nendoroid": 102,
+     "pop-up-parade": 81,
+     "?": 204,
+     "funko-pop": 10
+    }
+   }
+  }
+ },
+ {
+  "host": "fanofthesport.com",
+  "base": "https://fanofthesport.com",
+  "platform": "shopify",
+  "name": "Fan of the Sport",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 15,
+    "noJan": 463,
+    "seen": 770,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "fantasiacards.de",
+  "base": "https://fantasiacards.de",
+  "platform": "shopify",
+  "name": "FantasiaCards",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 2,
+    "noJan": 1,
+    "seen": 1030,
+    "inStock": 2,
+    "lines": {
+     "pop-mart": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "fantasyforged.ca",
+  "base": "https://www.fantasyforged.ca",
+  "platform": "shopify",
+  "name": "Fantasy Forged",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "fastbreakcollectables.com.au",
+  "base": "https://fastbreakcollectables.com.au",
+  "platform": "shopify",
+  "name": "FastBreak Cards & Collectables",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 55,
+    "noJan": 1,
+    "seen": 1177,
+    "inStock": 55,
+    "lines": {
+     "funko-pop": 55
+    }
+   }
+  }
+ },
+ {
+  "host": "fictionary-world.de",
+  "base": "https://fictionary-world.de",
+  "platform": "shopify",
+  "name": "fictionary world",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 16,
+    "noJan": 1608,
+    "seen": 2329,
+    "inStock": 15,
+    "lines": {
+     "pop-up-parade": 13,
+     "nendoroid": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "figuya.com",
+  "base": "https://figuya.com",
+  "name": "Figuya",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 15,
+    "noJan": 0,
+    "seen": 15,
+    "inStock": 15,
+    "lines": {
+     "nendoroid": 8,
+     "pop-up-parade": 6,
+     "figma": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "finanime.fi",
+  "base": "https://finanime.fi",
+  "platform": "woo",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 1052,
+    "noJan": 1078,
+    "seen": 2722,
+    "inStock": 448,
+    "lines": {
+     "nendoroid": 721,
+     "pop-up-parade": 331
+    }
+   }
+  }
+ },
+ {
+  "host": "flinchcollectibles.com.au",
+  "base": "https://www.flinchcollectibles.com.au",
+  "platform": "shopify",
+  "name": "Flinch Collectibles",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 197,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "forestcitycollectibles.com",
+  "base": "https://forestcitycollectibles.com",
+  "platform": "shopify",
+  "name": "Forest City Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "funtimetoysandgifts.com",
+  "base": "https://www.funtimetoysandgifts.com",
+  "platform": "shopify",
+  "name": "Funtime Toys and Gifts",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 11,
+    "noJan": 434,
+    "seen": 9785,
+    "inStock": 8,
+    "lines": {
+     "funko-pop": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "fyendalhobby.com",
+  "base": "https://fyendalhobby.com",
+  "platform": "shopify",
+  "name": "Fyendal Hobby",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 19612,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "galactictoys.com",
+  "base": "https://galactictoys.com",
+  "platform": "shopify",
+  "name": "Galactic Toys & Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 32,
+    "noJan": 0,
+    "seen": 311,
+    "inStock": 32,
+    "lines": {
+     "pop-up-parade": 2,
+     "funko-pop": 4,
+     "pop-mart": 20,
+     "figma": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "game3.ca",
+  "base": "https://game3.ca",
+  "platform": "shopify",
+  "name": "Game 3",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "gameology.com.au",
+  "base": "https://www.gameology.com.au",
+  "platform": "shopify",
+  "name": "Gameology",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "AU",
+   "NZ"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 15,
+    "noJan": 233,
+    "seen": 457,
+    "inStock": 12,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "gamerholic.com.au",
+  "base": "https://gamerholic.com.au",
+  "platform": "shopify",
+  "name": "Gamerholic",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 386,
+    "noJan": 28,
+    "seen": 803,
+    "inStock": 385,
+    "lines": {
+     "pop-up-parade": 20,
+     "nendoroid": 366
+    }
+   }
+  }
+ },
+ {
+  "host": "gamersngeeks.com",
+  "base": "https://gamersngeeks.com",
+  "platform": "shopify",
+  "name": "Gamers N Geeks",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 12,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "gamescape.com",
+  "base": "https://www.gamescape.com",
+  "platform": "shopify",
+  "name": "Gamescape",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 14,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "gamestimeaversa.com",
+  "base": "https://gamestimeaversa.com",
+  "platform": "shopify",
+  "name": "Games Time Aversa",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 14,
+    "noJan": 334,
+    "seen": 377,
+    "inStock": 12,
+    "lines": {
+     "funko-pop": 14
+    }
+   }
+  }
+ },
+ {
+  "host": "gametraderschermside.com.au",
+  "base": "https://www.gametraderschermside.com.au",
+  "platform": "shopify",
+  "name": "Gametraders Chermside",
+  "currency": "AUD",
+  "regions": [
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 753,
+    "noJan": 1,
+    "seen": 805,
+    "inStock": 753,
+    "lines": {
+     "funko-pop": 745,
+     "pop-up-parade": 7,
+     "nendoroid": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "gametradersseaford.com.au",
+  "base": "https://gametradersseaford.com.au",
+  "platform": "shopify",
+  "name": "Gametraders Seaford",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 123,
+    "noJan": 1422,
+    "seen": 1699,
+    "inStock": 40,
+    "lines": {
+     "funko-pop": 123
+    }
+   }
+  }
+ },
+ {
+  "host": "gamezilla.ca",
+  "base": "https://gamezilla.ca",
+  "platform": "shopify",
+  "name": "GameZilla",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 3,
+    "noJan": 0,
+    "seen": 88,
+    "inStock": 2,
+    "lines": {
+     "pop-up-parade": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "gaminggrounds.com.au",
+  "base": "https://www.gaminggrounds.com.au",
+  "platform": "shopify",
+  "name": "Gaming Grounds",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 2,
+    "noJan": 0,
+    "seen": 2478,
+    "inStock": 2,
+    "lines": {
+     "pop-up-parade": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "gamingotaku.com",
+  "base": "https://gamingotaku.com",
+  "platform": "woo",
+  "regions": [
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "gatorsfeedsyourneeds.com",
+  "base": "https://gatorsfeedsyourneeds.com",
+  "platform": "woo",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "geek-aboo.com",
+  "base": "https://geek-aboo.com",
+  "platform": "shopify",
+  "name": "Geek-Aboo",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 28,
+    "noJan": 0,
+    "seen": 35,
+    "inStock": 28,
+    "lines": {
+     "funko-pop": 28
+    }
+   }
+  }
+ },
+ {
+  "host": "geekandco.ca",
+  "base": "https://geekandco.ca",
+  "platform": "shopify",
+  "name": "Geek & Co.",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 9,
+    "noJan": 78,
+    "seen": 93,
+    "inStock": 9,
+    "lines": {
+     "pop-mart": 1,
+     "funko-pop": 8
+    }
+   }
+  }
+ },
+ {
+  "host": "geekerygames.com",
+  "base": "https://geekerygames.com",
+  "platform": "shopify",
+  "name": "Geekery Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 2939,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "geeksheaven.de",
+  "base": "https://geeksheaven.de",
+  "platform": "shopify",
+  "name": "Geeksheaven",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 3086,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "geekyglamorous.com",
+  "base": "https://geekyglamorous.com",
+  "platform": "shopify",
+  "name": "GeekyGlamorous",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 50,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "generalgames.com.au",
+  "base": "https://www.generalgames.com.au",
+  "platform": "shopify",
+  "name": "General Games",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 15,
+    "noJan": 1179,
+    "seen": 1437,
+    "inStock": 1,
+    "lines": {
+     "funko-pop": 2,
+     "nendoroid": 13
+    }
+   }
+  }
+ },
+ {
+  "host": "gghobbycard.com",
+  "base": "https://gghobbycard.com",
+  "platform": "shopify",
+  "name": "GG Hobby Card ",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 15,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "ginzamkt.com",
+  "base": "https://ginzamkt.com",
+  "platform": "shopify",
+  "name": "GinzaTCG",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 34,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "gogetcollectables.com",
+  "base": "https://gogetcollectables.com",
+  "platform": "shopify",
+  "name": "Go Get Collectables",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "EU"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 10,
+    "seen": 16,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "goodgameanime.com",
+  "base": "https://goodgameanime.com",
+  "platform": "shopify",
+  "name": "Good Game Anime",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 9,
+    "noJan": 100,
+    "seen": 116,
+    "inStock": 9,
+    "lines": {
+     "nendoroid": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "goodgames.com.au",
+  "base": "https://www.goodgames.com.au",
+  "platform": "shopify",
+  "name": "Good Games",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 332,
+    "noJan": 16,
+    "seen": 2735,
+    "inStock": 6,
+    "lines": {
+     "pop-mart": 3,
+     "funko-pop": 74,
+     "nendoroid": 135,
+     "pop-up-parade": 119,
+     "figma": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "gotchageek.co.uk",
+  "base": "https://www.gotchageek.co.uk",
+  "platform": "shopify",
+  "name": "Gotcha Geek",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 123,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "gothamcentralcomics.com",
+  "base": "https://www.gothamcentralcomics.com",
+  "platform": "shopify",
+  "name": "Gotham Central",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 83,
+    "noJan": 1261,
+    "seen": 1491,
+    "inStock": 62,
+    "lines": {
+     "funko-pop": 45,
+     "figma": 1,
+     "nendoroid": 37
+    }
+   }
+  }
+ },
+ {
+  "host": "greendoorcollectibles.com",
+  "base": "https://7a4ek9-si.myshopify.com",
+  "platform": "shopify",
+  "name": "Green Door Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 2,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "groovycollectables.com.au",
+  "base": "https://groovycollectables.com.au",
+  "platform": "shopify",
+  "name": "Groovy Collectables",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 3,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "guardiangamingvt.com",
+  "base": "https://guardiangamingvt.com",
+  "platform": "shopify",
+  "name": "Guardian Cards & Comics",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 3228,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "guubuu.com",
+  "base": "https://guubuu.com",
+  "platform": "shopify",
+  "name": "GuuBuu Hobby",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "haikupop.com",
+  "base": "https://haikupop.com",
+  "platform": "shopify",
+  "name": "Haiku Pop",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 228,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "heavenscollectibles.ca",
+  "base": "https://heavenscollectibles.ca",
+  "platform": "shopify",
+  "name": "Heaven's Collectibles & TCG",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "heroesandgames.com",
+  "base": "https://heroesandgames.com",
+  "platform": "shopify",
+  "name": "Heroes and Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 3608,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "hilltopcollectibles.shop",
+  "base": "https://hilltopcollectibles.shop",
+  "platform": "shopify",
+  "name": "Hill Top Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 75,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "hitmensportsbreaks.com",
+  "base": "https://www.hitmensportsbreaks.com",
+  "platform": "woo",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "hkcollectibles.ca",
+  "base": "https://hkcollectibles.ca",
+  "platform": "shopify",
+  "name": "HK Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 6,
+    "noJan": 169,
+    "seen": 1233,
+    "inStock": 1,
+    "lines": {
+     "funko-pop": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "hobbiesville.com",
+  "base": "https://www.hobbiesville.com",
+  "platform": "shopify",
+  "name": "Hobbiesville",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 15,
+    "noJan": 1011,
+    "seen": 1585,
+    "inStock": 15,
+    "lines": {
+     "pop-mart": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "hobby-bee.com",
+  "base": "https://hobby-bee.com",
+  "platform": "shopify",
+  "name": "Hobby Bee Canada",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 2901,
+    "noJan": 613,
+    "seen": 5416,
+    "inStock": 845,
+    "lines": {
+     "figma": 329,
+     "nendoroid": 1861,
+     "pop-up-parade": 711
+    }
+   }
+  }
+ },
+ {
+  "host": "hobbycardshop.com",
+  "base": "https://www.hobbycardshop.com",
+  "platform": "shopify",
+  "name": "Hobby Card Shop",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 1900,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "hobbyco.com.au",
+  "base": "https://www.hobbyco.com.au",
+  "platform": "shopify",
+  "name": "Hobbyco",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 6,
+    "noJan": 160,
+    "seen": 877,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "hobbycollectorsaustralia.com.au",
+  "base": "https://hobbycollectorsaustralia.com.au",
+  "platform": "shopify",
+  "name": "Hobby Collectors Australia",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 4270,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "hobbyexpert.ca",
+  "base": "https://www.hobbyexpert.ca",
+  "platform": "shopify",
+  "name": "Hobby Expert",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 1198,
+    "seen": 13118,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "hobbyfigures.co.uk",
+  "base": "https://hobbyfigures.co.uk",
+  "platform": "shopify",
+  "name": "Hobby Figures",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 16,
+    "noJan": 2723,
+    "seen": 5809,
+    "inStock": 10,
+    "lines": {
+     "figma": 11,
+     "nendoroid": 5
+    }
+   }
+  }
+ },
+ {
+  "host": "hobbyhub.gr",
+  "error": "home: The operation was aborted due to timeout"
+ },
+ {
+  "host": "hobbykitz.com.au",
+  "base": "https://www.hobbykitz.com.au",
+  "platform": "shopify",
+  "name": " Hobby Kitz",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 12,
+    "noJan": 0,
+    "seen": 12,
+    "inStock": 0,
+    "lines": {
+     "nendoroid": 12
+    }
+   }
+  }
+ },
+ {
+  "host": "hobbysag.com",
+  "base": "https://hobbysag.com",
+  "platform": "shopify",
+  "name": "Hobby Saguenay",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 12,
+    "noJan": 1256,
+    "seen": 1357,
+    "inStock": 9,
+    "lines": {
+     "funko-pop": 12
+    }
+   }
+  }
+ },
+ {
+  "host": "hobbyvault.com",
+  "base": "https://hobbyvault.com",
+  "platform": "shopify",
+  "name": "Hobby Vault",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "EU"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 31,
+    "seen": 2363,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "hopeclubshop.ca",
+  "base": "https://hopeclubshop.ca",
+  "platform": "shopify",
+  "name": "Hope Club Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 4,
+    "noJan": 0,
+    "seen": 8306,
+    "inStock": 3,
+    "lines": {
+     "pop-mart": 3,
+     "funko-pop": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "hypercollectiblestcg.com",
+  "base": "https://hypercollectiblestcg.com",
+  "platform": "shopify",
+  "name": "Hyper Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 13,
+    "noJan": 0,
+    "seen": 2128,
+    "inStock": 7,
+    "lines": {
+     "funko-pop": 11,
+     "pop-up-parade": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "iberiancollect.com",
+  "base": "https://iberiancollect.com",
+  "platform": "shopify",
+  "name": "Iberian Collect",
+  "currency": "EUR",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 169,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "ikigaicomicstienda.com",
+  "base": "https://ikigaicomicstienda.com",
+  "platform": "shopify",
+  "name": "IKIGAI COMICS",
+  "currency": "EUR",
+  "regions": [
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 4,
+    "seen": 185,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "impactgamingcenter.gg",
+  "base": "https://impactgamingcenter.gg",
+  "platform": "shopify",
+  "name": "Impact Gaming Center",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 75,
+    "seen": 95,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "impulsegames.ca",
+  "base": "https://impulsegames.ca",
+  "platform": "shopify",
+  "name": "Impulse Games and Hobbies",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "infinitycollectables.com",
+  "base": "https://infinitycollectables.com",
+  "platform": "shopify",
+  "name": "Infinity Collectables",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 326,
+    "noJan": 2982,
+    "seen": 3900,
+    "inStock": 107,
+    "lines": {
+     "funko-pop": 326
+    }
+   }
+  }
+ },
+ {
+  "host": "ip5f5c-0a.myshopify.com",
+  "base": "https://ip5f5c-0a.myshopify.com",
+  "platform": "shopify",
+  "name": "Rolling Hills Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 5,
+    "noJan": 0,
+    "seen": 1291,
+    "inStock": 5,
+    "lines": {
+     "pop-mart": 5
+    }
+   }
+  }
+ },
+ {
+  "host": "isengard.com.cy",
+  "base": "https://isengard.com.cy",
+  "platform": "shopify",
+  "name": "Isengard Fantasy Shop",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 3383,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "itsgametime.ca",
+  "base": "https://game-time-mississauga.myshopify.com",
+  "platform": "shopify",
+  "name": "Game Time Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "itsmaxtoys.nl",
+  "base": "https://itsmaxtoys.nl",
+  "platform": "shopify",
+  "name": "ITSMAXTOYS",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 3,
+    "seen": 501,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "japan-figure.com",
+  "base": "https://japan-figure.com",
+  "platform": "shopify",
+  "name": " Japan Figure Store - #1 Bring To You The Best Japanese Goods",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 2524,
+    "noJan": 1039,
+    "seen": 24206,
+    "inStock": 2335,
+    "lines": {
+     "pop-up-parade": 505,
+     "figma": 173,
+     "funko-pop": 10,
+     "nendoroid": 1833,
+     "pop-mart": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "japan2uk.com",
+  "base": "https://www.japan2uk.com",
+  "platform": "shopify",
+  "name": "Japan2UK",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 15,
+    "noJan": 55,
+    "seen": 77,
+    "inStock": 8,
+    "lines": {
+     "pop-mart": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "jaystoysandgames.com",
+  "base": "https://www.jaystoysandgames.com",
+  "platform": "shopify",
+  "name": "Jay's Toys And Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 4,
+    "noJan": 0,
+    "seen": 52,
+    "inStock": 4,
+    "lines": {
+     "funko-pop": 4
+    }
+   }
+  }
+ },
+ {
+  "host": "jchobby.com",
+  "base": "https://jchobby.com",
+  "platform": "shopify",
+  "name": "JC HOBBY",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1428,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "jgc-collectables.co.uk",
+  "base": "https://jgc-collectables.co.uk",
+  "platform": "shopify",
+  "name": "JGC Collectables",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "jnstoys.com",
+  "base": "https://jnstoys.com",
+  "platform": "shopify",
+  "name": "Jnstoys",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 1,
+    "noJan": 0,
+    "seen": 147,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "joshscards.com",
+  "base": "https://joshscards.com",
+  "platform": "shopify",
+  "name": "Josh's Cards",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 579,
+    "noJan": 96,
+    "seen": 723,
+    "inStock": 149,
+    "lines": {
+     "funko-pop": 564,
+     "nendoroid": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "jumpichiban.com",
+  "base": "https://jumpichiban.com",
+  "platform": "shopify",
+  "name": "JumpIchiban",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 6,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "kanzengames.com",
+  "base": "https://kanzengames.com",
+  "platform": "shopify",
+  "name": "KanZenGames",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 16,
+    "noJan": 127,
+    "seen": 176,
+    "inStock": 9,
+    "lines": {
+     "funko-pop": 16
+    }
+   }
+  }
+ },
+ {
+  "host": "kawaiicollector.com.au",
+  "base": "https://kawaiicollector.com.au",
+  "platform": "shopify",
+  "name": "Kawaii Collector",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 60,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "kenkyohobby.com",
+  "base": "https://kenkyohobby.com",
+  "platform": "shopify",
+  "name": "Kenkyo Hobby",
+  "currency": "SGD",
+  "regions": [
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 125,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "keyitemscollect.com",
+  "base": "https://keyitemscollect.com",
+  "platform": "shopify",
+  "name": "Key Items Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 18,
+    "noJan": 431,
+    "seen": 693,
+    "inStock": 18,
+    "lines": {
+     "funko-pop": 18
+    }
+   }
+  }
+ },
+ {
+  "host": "kidrobot.com",
+  "base": "https://www.kidrobot.com",
+  "platform": "shopify",
+  "name": "Kidrobot",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 40,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "komodocollectibles.ca",
+  "base": "https://komodocollectibles.ca",
+  "platform": "shopify",
+  "name": "Komodo Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 2,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "koolthings.co.uk",
+  "base": "https://www.koolthings.co.uk",
+  "platform": "shopify",
+  "name": "KOOLTHINGS",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 84,
+    "noJan": 46,
+    "seen": 207,
+    "inStock": 66,
+    "lines": {
+     "funko-pop": 84
+    }
+   }
+  }
+ },
+ {
+  "host": "koscollectibles.ca",
+  "base": "https://koscollectibles.ca",
+  "platform": "shopify",
+  "name": "K-OS Collectibles Inc.",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 13,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "kurogami.com",
+  "base": "https://kurogami.com",
+  "name": "Kurogami",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 13,
+    "noJan": 0,
+    "seen": 15,
+    "inStock": 2,
+    "lines": {
+     "nendoroid": 12,
+     "figma": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "kwcollectibles.com",
+  "base": "https://kwcollectibles.com",
+  "platform": "shopify",
+  "name": "KW Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 2,
+    "seen": 2639,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "lakehartwellcollectibles.com",
+  "base": "https://lakehartwellcollectibles.com",
+  "platform": "shopify",
+  "name": "Lake Hartwell Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 97,
+    "noJan": 527,
+    "seen": 668,
+    "inStock": 47,
+    "lines": {
+     "funko-pop": 97
+    }
+   }
+  }
+ },
+ {
+  "host": "lamoodcomics.ca",
+  "base": "https://lamoodcomics.ca",
+  "platform": "shopify",
+  "name": "L.A. Mood Comics and Games",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 16,
+    "noJan": 379,
+    "seen": 625,
+    "inStock": 7,
+    "lines": {
+     "funko-pop": 16
+    }
+   }
+  }
+ },
+ {
+  "host": "lazytradingcards.com",
+  "base": "https://lazytradingcards.com",
+  "platform": "shopify",
+  "name": "Lazy Trading Cards",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 12,
+    "seen": 24,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "legacycomics.com",
+  "base": "https://legacycomics.com",
+  "platform": "woo",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "legendarycollectables.com",
+  "base": "https://legendarycollectables.com",
+  "platform": "shopify",
+  "name": "Legendary Collectables",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "legendsfanshop.com",
+  "base": "https://legendsfanshop.com",
+  "platform": "shopify",
+  "name": "LegendsSportsGames",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "lennies.com",
+  "base": "https://lennies.com",
+  "platform": "shopify",
+  "name": "Lennies Toys",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 13,
+    "noJan": 614,
+    "seen": 687,
+    "inStock": 13,
+    "lines": {
+     "funko-pop": 13
+    }
+   }
+  }
+ },
+ {
+  "host": "lionhearthobby.com",
+  "base": "https://lionhearthobby.com",
+  "platform": "shopify",
+  "name": "LionHeart Hobby ",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 17996,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "livingrealms.co.uk",
+  "base": "https://www.livingrealms.co.uk",
+  "platform": "shopify",
+  "name": "Living Realms",
+  "currency": "GBP",
+  "regions": [
+   "UK",
+   "EU"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 4,
+    "noJan": 0,
+    "seen": 256,
+    "inStock": 2,
+    "lines": {
+     "nendoroid": 1,
+     "pop-up-parade": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "lootboxjeux.fr",
+  "base": "https://lootboxjeux.fr",
+  "platform": "shopify",
+  "name": "Lootbox",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 4410,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "lootcardshop.com",
+  "base": "https://lootcardshop.com",
+  "platform": "shopify",
+  "name": "Loot Card Shop",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 2357,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "lost4toys.com",
+  "base": "https://lost4toys.com",
+  "platform": "shopify",
+  "name": "Lost 4 Toys",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 338,
+    "seen": 552,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "lspbstore.com",
+  "base": "https://lspbstore.com",
+  "platform": "shopify",
+  "name": "lspbstore",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 3,
+    "noJan": 0,
+    "seen": 6,
+    "inStock": 2,
+    "lines": {
+     "funko-pop": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "madtownhobby.com",
+  "base": "https://madtownhobby.com",
+  "platform": "shopify",
+  "name": "MADTOWN HOBBY",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 10454,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "mainephasehobbies.com",
+  "base": "https://mainephasehobbies.com",
+  "platform": "shopify",
+  "name": "Maine Phase Hobbies & Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 9413,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "manathril.com",
+  "base": "https://manathril.com",
+  "platform": "shopify",
+  "name": "Manathril Cards and Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "manganim.fr",
+  "base": "https://manganim.fr",
+  "platform": "shopify",
+  "name": "Manganim",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 15,
+    "noJan": 9,
+    "seen": 26,
+    "inStock": 15,
+    "lines": {
+     "nendoroid": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "mantisgamestudio.com",
+  "base": "https://mantisgamingstudios.myshopify.com",
+  "platform": "shopify",
+  "name": "MantisGamingStudios",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 54,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "marleycollects.com",
+  "base": "https://www.marleycollects.com",
+  "platform": "shopify",
+  "name": "Marley Collect's Ltd",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 408,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "mayhemcollectables.com.au",
+  "base": "https://www.mayhemcollectables.com.au",
+  "platform": "shopify",
+  "name": "Mayhem Collectables",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 221,
+    "noJan": 84,
+    "seen": 9212,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 220,
+     "?": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "mcgillicuddystoyshop.com",
+  "base": "https://mcgillicuddystoyshop.ie",
+  "platform": "shopify",
+  "name": "McGillicuddy's Toy Shop",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 1,
+    "noJan": 4,
+    "seen": 5,
+    "inStock": 1,
+    "lines": {
+     "funko-pop": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "mcgillicuddystoyshop.ie",
+  "base": "https://mcgillicuddystoyshop.ie",
+  "platform": "shopify",
+  "name": "McGillicuddy's Toy Shop",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 1,
+    "noJan": 4,
+    "seen": 5,
+    "inStock": 1,
+    "lines": {
+     "funko-pop": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "megaculture.com.au",
+  "base": "https://megaculture.com.au",
+  "platform": "shopify",
+  "name": "MegaCulture",
+  "currency": "AUD",
+  "regions": [
+   "CA",
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 322,
+    "noJan": 1234,
+    "seen": 8973,
+    "inStock": 199,
+    "lines": {
+     "pop-mart": 28,
+     "nendoroid": 192,
+     "pop-up-parade": 72,
+     "funko-pop": 27,
+     "figma": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "mentalvaultgames.com",
+  "base": "https://mentalvaultgames.com",
+  "platform": "shopify",
+  "name": "Mental Vault",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 385,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "metagames.toys",
+  "base": "https://www.metagames.toys",
+  "platform": "shopify",
+  "name": "MetaGames.toys",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 11,
+    "noJan": 10,
+    "seen": 25,
+    "inStock": 11,
+    "lines": {
+     "funko-pop": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "metrohobbies.com.au",
+  "base": "https://www.metrohobbies.com.au",
+  "platform": "shopify",
+  "name": "Metro Hobbies",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 90,
+    "noJan": 0,
+    "seen": 259,
+    "inStock": 1,
+    "lines": {
+     "pop-up-parade": 26,
+     "nendoroid": 64
+    }
+   }
+  }
+ },
+ {
+  "host": "mgmh.ca",
+  "base": "https://mgmh.ca",
+  "platform": "shopify",
+  "name": "More Games More Hobbies",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 4,
+    "noJan": 0,
+    "seen": 4,
+    "inStock": 2,
+    "lines": {
+     "funko-pop": 4
+    }
+   }
+  }
+ },
+ {
+  "host": "mightycoolgames.com.au",
+  "base": "https://mightycoolgames.com.au",
+  "platform": "shopify",
+  "name": "Mighty Cool Games and Collectables",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "mintcollectables.com.au",
+  "base": "https://mintcollectables.com.au",
+  "platform": "shopify",
+  "name": "Mint Collectables",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 2,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "mr-collect.de",
+  "base": "https://mr-collect.de",
+  "platform": "shopify",
+  "name": "Mr. Collect Inhaber Benedikt Wolters",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 692,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "mucollectibles.de",
+  "base": "https://www.mucollectibles.de",
+  "platform": "shopify",
+  "name": "MuCollectibles",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 4,
+    "seen": 7,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "multizone.ca",
+  "base": "https://multizone.ca",
+  "platform": "shopify",
+  "name": "Multizone: Comics And Games",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "mymintcards.com",
+  "base": "https://www.mymintcards.com",
+  "platform": "shopify",
+  "name": "Mint Cards & Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "mypops.ca",
+  "base": "https://www.mypops.ca",
+  "platform": "shopify",
+  "name": "MyPops.ca",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 111,
+    "noJan": 6178,
+    "seen": 6777,
+    "inStock": 70,
+    "lines": {
+     "funko-pop": 111
+    }
+   }
+  }
+ },
+ {
+  "host": "mythic-hobbies.com",
+  "base": "https://mythic-hobbies.com",
+  "platform": "shopify",
+  "name": "Mythic Hobbies",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 229,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "n4ytcg.com",
+  "base": "https://www.n4ytcg.com",
   "platform": null
  },
  {
-  "host": "www.archonia.com",
-  "base": "https://www.archonia.com",
+  "host": "nabemacollectibles.com",
+  "base": "https://www.nabemacollectibles.com",
+  "platform": "shopify",
+  "name": "Nabema Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 1015,
+    "noJan": 3582,
+    "seen": 4853,
+    "inStock": 811,
+    "lines": {
+     "funko-pop": 1015
+    }
+   }
+  }
+ },
+ {
+  "host": "negativezonecomics.com",
+  "base": "https://negativezonecomics.com",
+  "platform": "shopify",
+  "name": "Negative Zone Comics",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "nekotwo.com",
+  "base": "https://nekotwo.com",
+  "platform": "shopify",
+  "name": "Nekotwo",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 1568,
+    "noJan": 548,
+    "seen": 3985,
+    "inStock": 46,
+    "lines": {
+     "pop-mart": 4,
+     "figma": 6,
+     "pop-up-parade": 398,
+     "nendoroid": 1160
+    }
+   }
+  }
+ },
+ {
+  "host": "nendoaddicts.be",
+  "base": "https://nendoaddicts.be",
+  "platform": "woo",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 597,
+    "noJan": 29,
+    "seen": 713,
+    "inStock": 597,
+    "lines": {
+     "nendoroid": 492,
+     "pop-up-parade": 105
+    }
+   }
+  }
+ },
+ {
+  "host": "nendoworld.com",
+  "base": "https://nendoworld.com",
+  "platform": "woo",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 7,
+    "noJan": 3431,
+    "seen": 4089,
+    "inStock": 0,
+    "lines": {
+     "nendoroid": 7
+    }
+   }
+  }
+ },
+ {
+  "host": "nerdbank.de",
+  "base": "https://spielewelt.de",
+  "platform": "shopify",
+  "name": "Spielewelt",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 4,
+    "noJan": 0,
+    "seen": 55,
+    "inStock": 4,
+    "lines": {
+     "funko-pop": 3,
+     "pop-mart": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "nerdhaven.games",
+  "base": "https://nerdhaven.games",
+  "platform": "shopify",
+  "name": "Nerd Haven Games",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 14456,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "nerdvanacardsandgames.com",
+  "base": "https://nerdvanacardsandgames.com",
+  "platform": "shopify",
+  "name": "Nerdvana Cards & Games",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "nerdzoic.com",
+  "base": "https://nerdzoic.com",
+  "platform": "shopify",
+  "name": "Nerdzoic Toy Store",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 1,
+    "noJan": 0,
+    "seen": 2,
+    "inStock": 0,
+    "lines": {
+     "figma": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "nexuslgs.com",
+  "base": "https://nexuslgs.com",
+  "platform": "shopify",
+  "name": "NEXUS Games & Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 58,
+    "seen": 100,
+    "inStock": 13,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "northeastgamesandhobbies.com",
+  "base": "https://www.northeastgamesandhobbies.com",
+  "platform": "woo",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "npcollectibles.ca",
+  "base": "https://npcollectibles.ca",
+  "platform": "shopify",
+  "name": "NexPack Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1221,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "npcollectibles.com",
+  "base": "https://npcollectibles.com",
+  "platform": "shopify",
+  "name": "NexPack Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1221,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "nxtlegacigaming.com",
+  "base": "https://www.nxtlegacigaming.com",
+  "platform": "shopify",
+  "name": "Nxt Legaci Gaming",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 14,
+    "noJan": 2,
+    "seen": 37,
+    "inStock": 14,
+    "lines": {
+     "funko-pop": 14
+    }
+   }
+  }
+ },
+ {
+  "host": "obocollectibles.com",
+  "base": "https://obocollectibles.com",
+  "platform": "shopify",
+  "name": "OBO Collectibles",
+  "currency": "SGD",
+  "regions": [
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 25,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "ohayopop.com",
+  "base": "https://ohayopop.com",
+  "platform": "shopify",
+  "name": "OhayoPop",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 160,
+    "seen": 238,
+    "inStock": 13,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "onestopanime.com.au",
+  "base": "https://onestopanime.com.au",
+  "platform": "shopify",
+  "name": "One Stop Anime",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 58,
+    "noJan": 0,
+    "seen": 93,
+    "inStock": 25,
+    "lines": {
+     "nendoroid": 43,
+     "pop-up-parade": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "orbitopia-figures.com",
+  "base": "https://orbitopia-figures.com",
+  "platform": "shopify",
+  "name": "OrbiTopia",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 14,
+    "noJan": 427,
+    "seen": 595,
+    "inStock": 12,
+    "lines": {
+     "nendoroid": 3,
+     "pop-up-parade": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "oshoppu.com",
+  "base": "https://oshoppu.com",
+  "platform": "shopify",
+  "name": "oshoppu",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 123,
+    "noJan": 232,
+    "seen": 698,
+    "inStock": 95,
+    "lines": {
+     "pop-mart": 5,
+     "figma": 16,
+     "nendoroid": 75,
+     "pop-up-parade": 27
+    }
+   }
+  }
+ },
+ {
+  "host": "otakumart.co.nz",
+  "base": "https://otakumart.co.nz",
+  "platform": "shopify",
+  "name": "Otakumart.co.nz",
+  "currency": "NZD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU"
+  ],
+  "perRegion": {
+   "NZ": {
+    "listings": 15,
+    "noJan": 2087,
+    "seen": 2968,
+    "inStock": 2,
+    "lines": {
+     "figma": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "otakura.com",
+  "base": "https://otakura.com",
+  "platform": "shopify",
+  "name": "Otakura",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 794,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "pandahobby.ca",
+  "base": "https://pandahobby.ca",
+  "platform": "shopify",
+  "name": "Panda Hobby",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 18,
+    "noJan": 540,
+    "seen": 1974,
+    "inStock": 16,
+    "lines": {
+     "figma": 3,
+     "nendoroid": 10,
+     "pop-up-parade": 5
+    }
+   }
+  }
+ },
+ {
+  "host": "papajoeys.com",
+  "base": "https://papajoeys.com",
+  "platform": "shopify",
+  "name": "Papa Joey's Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 120,
+    "noJan": 5,
+    "seen": 132,
+    "inStock": 119,
+    "lines": {
+     "funko-pop": 120
+    }
+   }
+  }
+ },
+ {
+  "host": "pcatoys.com",
+  "base": "https://pcatoys.com",
+  "platform": "shopify",
+  "name": "PCA Designer Toys",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 30,
+    "noJan": 39,
+    "seen": 91,
+    "inStock": 11,
+    "lines": {
+     "pop-mart": 4,
+     "nendoroid": 1,
+     "funko-pop": 25
+    }
+   }
+  }
+ },
+ {
+  "host": "peeblescomicsandgames.co.uk",
+  "base": "https://peeblescomicsandgames.co.uk",
+  "platform": "shopify",
+  "name": "Peebles Comics & Games",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 10,
+    "noJan": 0,
+    "seen": 126,
+    "inStock": 7,
+    "lines": {
+     "funko-pop": 10
+    }
+   }
+  }
+ },
+ {
+  "host": "playerscandc.com",
+  "base": "https://playerscandc.com",
+  "platform": "shopify",
+  "name": "PLAYERS CARDS AND COLLECTIBLES",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 14,
+    "noJan": 1011,
+    "seen": 1161,
+    "inStock": 14,
+    "lines": {
+     "?": 14
+    }
+   }
+  }
+ },
+ {
+  "host": "playx.co.nz",
+  "base": "https://www.playx.co.nz",
+  "platform": "shopify",
+  "name": "PLAYX",
+  "currency": "NZD",
+  "regions": [
+   "NZ"
+  ],
+  "perRegion": {
+   "NZ": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 436,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "poke-collect.com",
+  "base": "https://poke-collect.com",
+  "platform": "shopify",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 15,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "pokebox.com.au",
+  "base": "https://www.pokebox.com.au",
+  "platform": "shopify",
+  "name": "PokeBox Australia",
+  "currency": "AUD",
+  "regions": [
+   "AU",
+   "NZ"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 2,
+    "noJan": 0,
+    "seen": 43,
+    "inStock": 2,
+    "lines": {
+     "pop-mart": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "pokejeux.ca",
+  "base": "https://www.pokejeux.ca",
+  "platform": "shopify",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 5,
+    "noJan": 0,
+    "seen": 34,
+    "inStock": 4,
+    "lines": {
+     "pop-mart": 5
+    }
+   }
+  }
+ },
+ {
+  "host": "popcollectibles.ca",
+  "base": "https://popcollectibles.ca",
+  "platform": "shopify",
+  "name": "Pop Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 15,
+    "noJan": 312,
+    "seen": 2791,
+    "inStock": 6,
+    "lines": {
+     "funko-pop": 14,
+     "pop-mart": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "popcultcha.com.au",
+  "base": "https://popcultcha.com.au",
   "platform": null
+ },
+ {
+  "host": "popincollectables.com.au",
+  "base": "https://popincollectables.com.au",
+  "platform": "shopify",
+  "name": "POPin Collectables",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "CA",
+   "AU",
+   "NZ",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 15,
+    "noJan": 1236,
+    "seen": 1398,
+    "inStock": 11,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "popstop.co.nz",
+  "base": "https://popstop.co.nz",
+  "platform": "shopify",
+  "name": "Pop Stop",
+  "currency": "NZD",
+  "regions": [
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "NZ": {
+    "listings": 44,
+    "noJan": 1,
+    "seen": 2027,
+    "inStock": 3,
+    "lines": {
+     "pop-mart": 42,
+     "funko-pop": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "portalsshop.com",
+  "base": "https://portalsshop.com",
+  "platform": "shopify",
+  "name": "Portals Games & Comics",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 9,
+    "noJan": 13,
+    "seen": 50,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "progamers.com.au",
+  "base": "https://progamers.com.au",
+  "platform": "shopify",
+  "name": "Pro Gamers and Collectables",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "prohobbies.com.au",
+  "base": "https://www.prohobbies.com.au",
+  "platform": "shopify",
+  "name": "ProHobbies",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 15,
+    "noJan": 418,
+    "seen": 538,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "psychoturtlegames.com",
+  "base": "https://psychoturtlegames.com",
+  "platform": "shopify",
+  "name": "Psycho Turtle Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 254,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "ptccollectibles.com",
+  "base": "https://ptccollectibles.com",
+  "platform": "shopify",
+  "name": "PTC Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 3,
+    "noJan": 18,
+    "seen": 123,
+    "inStock": 2,
+    "lines": {
+     "pop-mart": 1,
+     "funko-pop": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "quazacollect.com",
+  "base": "https://quazacollect.com",
+  "platform": "shopify",
+  "name": "Quaza Collect",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 7,
+    "noJan": 0,
+    "seen": 7,
+    "inStock": 7,
+    "lines": {
+     "funko-pop": 7
+    }
+   }
+  }
+ },
+ {
+  "host": "raptorgames.com",
+  "base": "https://raptorgames.com",
+  "platform": "shopify",
+  "name": "Raptor Games",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 15,
+    "noJan": 70,
+    "seen": 16318,
+    "inStock": 9,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "redsuncollectables.com",
+  "base": "https://redsuncollectables.com",
+  "platform": "shopify",
+  "name": "Red Sun Collectables",
+  "currency": "GBP",
+  "regions": [
+   "UK",
+   "EU"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "revcollectibles.com",
+  "base": "https://www.revcollectibles.com",
+  "platform": "shopify",
+  "name": "R.E.V. Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 14,
+    "noJan": 41,
+    "seen": 63,
+    "inStock": 14,
+    "lines": {
+     "funko-pop": 14
+    }
+   }
+  }
+ },
+ {
+  "host": "rnrhobbies.com.au",
+  "base": "https://www.rnrhobbies.com.au",
+  "platform": "shopify",
+  "name": "R&R Hobbies",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 1,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 1,
+    "lines": {
+     "funko-pop": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "robohunters.com",
+  "base": "https://robohunters.com",
+  "platform": "shopify",
+  "name": "Robo Hunters",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 18,
+    "noJan": 69,
+    "seen": 390,
+    "inStock": 11,
+    "lines": {
+     "pop-mart": 15,
+     "figma": 1,
+     "pop-up-parade": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "rock-city-comics.myshopify.com",
+  "base": "https://rock-city-comics.myshopify.com",
+  "platform": "shopify",
+  "name": "Rock City Comics",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "rocketcitytoys.com",
+  "base": "https://www.rocketcitytoys.com",
+  "platform": "shopify",
+  "name": "Rocket City Toys",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 11,
+    "noJan": 1,
+    "seen": 6008,
+    "inStock": 10,
+    "lines": {
+     "funko-pop": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "royaltycardsandcollectibles.com",
+  "base": "https://royaltycardsandcollectibles.com",
+  "platform": "shopify",
+  "name": "Royalty Cards and Collectibles ",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 7959,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "sccg.co.uk",
+  "base": "https://sincitycomicsgaming.com",
+  "platform": "shopify",
+  "name": "Sin City Comics & Gaming",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 246,
+    "noJan": 16,
+    "seen": 278,
+    "inStock": 190,
+    "lines": {
+     "funko-pop": 181,
+     "?": 65
+    }
+   }
+  }
+ },
+ {
+  "host": "secretwonderscollectibles.be",
+  "base": "https://www.secretwonderscollectibles.be",
+  "platform": "shopify",
+  "name": "Secret Wonders Collectibles",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 2,
+    "noJan": 0,
+    "seen": 18,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "shop.forbiddenplanet.co.uk",
+  "base": "https://shop.forbiddenplanet.co.uk",
+  "platform": "shopify",
+  "name": "Forbidden Planet International",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 13,
+    "noJan": 209,
+    "seen": 507,
+    "inStock": 13,
+    "lines": {
+     "funko-pop": 13
+    }
+   }
+  }
+ },
+ {
+  "host": "shop.fourhorsemencomics.com",
+  "base": "https://shop.fourhorsemencomics.com",
+  "platform": "shopify",
+  "name": "Four Horsemen Comics and Gaming of Morgantown",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 249,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "shop.millenniumgames.com",
+  "base": "https://shop.millenniumgames.com",
+  "platform": "shopify",
+  "name": "Millennium Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 3,
+    "noJan": 1,
+    "seen": 118,
+    "inStock": 0,
+    "lines": {
+     "pop-up-parade": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "shop.otakuhouse.com",
+  "base": "https://shop.otakuhouse.com",
+  "platform": "shopify",
+  "name": "Otaku House",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 2,
+    "noJan": 109,
+    "seen": 1228,
+    "inStock": 2,
+    "lines": {
+     "pop-mart": 1,
+     "figma": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "shop.phoenixseattle.com",
+  "base": "https://shop.phoenixseattle.com",
+  "platform": "shopify",
+  "name": "Phoenix Comics and Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "shopverse.com",
+  "base": "https://shopverse.com",
+  "platform": "shopify",
+  "name": "Shopverse",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 15,
+    "noJan": 516,
+    "seen": 721,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "shumistore.com",
+  "base": "https://shumistore.com",
+  "platform": "shopify",
+  "name": "Shumi Toys & Gifts",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 2390,
+    "seen": 6759,
+    "inStock": 2,
+    "lines": {
+     "pop-mart": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "sincitycomicsgaming.com",
+  "base": "https://sincitycomicsgaming.com",
+  "platform": "shopify",
+  "name": "Sin City Comics & Gaming",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 246,
+    "noJan": 16,
+    "seen": 278,
+    "inStock": 190,
+    "lines": {
+     "funko-pop": 181,
+     "?": 65
+    }
+   }
+  }
+ },
+ {
+  "host": "skyboxct.com",
+  "base": "https://skyboxct.com",
+  "platform": "shopify",
+  "name": "Skybox Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 7,
+    "noJan": 1,
+    "seen": 10206,
+    "inStock": 3,
+    "lines": {
+     "funko-pop": 1,
+     "pop-mart": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "skyfoxgames.com",
+  "base": "https://skyfoxgames.com",
+  "platform": "shopify",
+  "name": "SKYFOX GAMES",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA",
+   "EU"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 16,
+    "noJan": 314,
+    "seen": 2292,
+    "inStock": 11,
+    "lines": {
+     "figma": 5,
+     "funko-pop": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "sleevedupcollectibles.com",
+  "base": "https://sleevedupcollectibles.com",
+  "platform": "shopify",
+  "name": "Sleeved Up Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 733,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "solarisjapan.com",
+  "base": "https://solarisjapan.com",
+  "platform": "shopify",
+  "name": "Solaris Japan",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 4498,
+    "seen": 6583,
+    "inStock": 12,
+    "lines": {
+     "figma": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "spiedagames.com",
+  "base": "https://spiedagames.com",
+  "platform": "shopify",
+  "name": "Spieda Games",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 11,
+    "noJan": 114,
+    "seen": 8459,
+    "inStock": 3,
+    "lines": {
+     "funko-pop": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "springerhobbies.com",
+  "base": "https://springerhobbies.com",
+  "platform": "shopify",
+  "name": "Springer",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 13,
+    "noJan": 258,
+    "seen": 1667,
+    "inStock": 8,
+    "lines": {
+     "pop-mart": 13
+    }
+   }
+  }
+ },
+ {
+  "host": "stateofcomics.com",
+  "base": "https://stateofcomics.com",
+  "platform": "shopify",
+  "name": "State of Comics",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 114,
+    "noJan": 109,
+    "seen": 242,
+    "inStock": 114,
+    "lines": {
+     "funko-pop": 114
+    }
+   }
+  }
+ },
+ {
+  "host": "stgcards.com",
+  "base": "https://stgcards.com",
+  "platform": "shopify",
+  "name": "STG Cards and Collectables",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 59,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "stonebrookcollectibles.com",
+  "base": "https://stonebrookcollectibles.com",
+  "platform": "shopify",
+  "name": "Stonebrook Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 174,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "store.401games.ca",
+  "base": "https://store.401games.ca",
+  "platform": "shopify",
+  "name": "401 Games",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 12,
+    "noJan": 0,
+    "seen": 489,
+    "inStock": 9,
+    "lines": {
+     "pop-mart": 12
+    }
+   }
+  }
+ },
+ {
+  "host": "sugoi.shop",
+  "base": "https://sugoi.shop",
+  "platform": "shopify",
+  "name": "Sugoi Shop",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 15,
+    "noJan": 1264,
+    "seen": 1652,
+    "inStock": 13,
+    "lines": {
+     "nendoroid": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "sunnyhobbies.com",
+  "base": "https://sunnyhobbies.com",
+  "platform": "shopify",
+  "name": "Sunny Hobbies",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "superanimestore.com",
+  "base": "https://superanimestore.com",
+  "platform": "shopify",
+  "name": "Super Anime Store",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 1302,
+    "noJan": 1475,
+    "seen": 3862,
+    "inStock": 876,
+    "lines": {
+     "pop-mart": 73,
+     "funko-pop": 1229
+    }
+   }
+  }
+ },
+ {
+  "host": "sweetsandgeeks.com",
+  "base": "https://www.sweetsandgeeks.com",
+  "platform": "shopify",
+  "name": "Sweets and Geeks",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 26,
+    "noJan": 16907,
+    "seen": 19175,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 26
+    }
+   }
+  }
+ },
+ {
+  "host": "tabletoprenaissance.ca",
+  "base": "https://tabletoprenaissance.ca",
+  "platform": "shopify",
+  "name": "Tabletop Renaissance Games & Hobbies",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 2749,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "taverneducollectionneur.com",
+  "base": "https://taverneducollectionneur.com",
+  "platform": "shopify",
+  "name": "Taverne du Collectionneur",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "tcg.otakuya.es",
+  "base": "https://tcg.otakuya.es",
+  "platform": "shopify",
+  "name": "OTAKUYA TCG",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 400,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "tcghubandhobbies.com",
+  "base": "https://tcghubandhobbies.com",
+  "platform": "shopify",
+  "name": "TCG Hub and Hobbies",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 282,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "teamcollectors.com",
+  "base": "https://teamcollectors.com",
+  "platform": "shopify",
+  "name": "Team Collectors",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 4,
+    "seen": 14,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "the-vault-au.com",
+  "base": "https://the-vault-au.com",
+  "platform": "shopify",
+  "name": "The Vault",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 5,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "theanimethrone.com",
+  "base": "https://theanimethrone.com",
+  "platform": "shopify",
+  "name": "TheAnimeThrone",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 11,
+    "noJan": 366,
+    "seen": 518,
+    "inStock": 11,
+    "lines": {
+     "nendoroid": 11
+    }
+   }
+  }
+ },
+ {
+  "host": "theapollosvault.com",
+  "base": "https://www.theapollosvault.com",
+  "platform": "shopify",
+  "name": "Apollo's Vault",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 3,
+    "noJan": 1,
+    "seen": 4,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "theavidcollectors.com",
+  "base": "https://theavidcollectors.com",
+  "platform": "shopify",
+  "name": "The Avid Collectors",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 149,
+    "noJan": 21,
+    "seen": 206,
+    "inStock": 78,
+    "lines": {
+     "nendoroid": 127,
+     "pop-up-parade": 22
+    }
+   }
+  }
+ },
+ {
+  "host": "thecardcollector-uk.com",
+  "base": "https://www.thecardcollector-uk.com",
+  "platform": "shopify",
+  "name": "TheCardCollector-UK",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 8886,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "thecardvault.co.uk",
+  "base": "https://thecardvault.co.uk",
+  "platform": "shopify",
+  "name": "The Card Vault",
+  "currency": "GBP",
+  "regions": [
+   "UK",
+   "CA",
+   "AU",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 934,
+    "noJan": 15,
+    "seen": 1077,
+    "inStock": 9,
+    "lines": {
+     "funko-pop": 630,
+     "nendoroid": 193,
+     "pop-up-parade": 102,
+     "figma": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "thecollectibleslounge.com",
+  "base": "https://thecollectibleslounge.com",
+  "platform": "shopify",
+  "name": "Welcome to The Collectibles Lounge",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 15,
+    "noJan": 134,
+    "seen": 205,
+    "inStock": 10,
+    "lines": {
+     "pop-mart": 2,
+     "funko-pop": 12,
+     "?": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "thecollectionrealm.com",
+  "base": "https://thecollectionrealm.com",
+  "platform": "shopify",
+  "name": "COLLECTION REALM",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 2,
+    "noJan": 65,
+    "seen": 175,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "thefinalbosscollectables.com.au",
+  "base": "https://thefinalbosscollectables.com.au",
+  "platform": "shopify",
+  "name": "The Final Boss Collectables",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 16,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "thefourthplaceforgeeks.com",
+  "base": "https://thefourthplaceforgeeks.com",
+  "platform": "shopify",
+  "name": "The Fourth Place",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "EU"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 12,
+    "noJan": 57,
+    "seen": 19499,
+    "inStock": 2,
+    "lines": {
+     "funko-pop": 11,
+     "pop-up-parade": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "thegamingvault.net",
+  "base": "https://thegamingvault.net",
+  "platform": "shopify",
+  "name": "The Gaming Vault",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "SG"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 2726,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "thegeekinme.co.uk",
+  "base": "https://www.thegeekinme.co.uk",
+  "platform": "shopify",
+  "name": "The Geek In Me",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 10,
+    "noJan": 734,
+    "seen": 1647,
+    "inStock": 10,
+    "lines": {
+     "funko-pop": 10
+    }
+   }
+  }
+ },
+ {
+  "host": "thehobhub.com",
+  "base": "https://thehobhub.com",
+  "platform": "shopify",
+  "name": "The Hobby Hub",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 14,
+    "noJan": 855,
+    "seen": 906,
+    "inStock": 14,
+    "lines": {
+     "funko-pop": 14
+    }
+   }
+  }
+ },
+ {
+  "host": "thekavecollectibles.com",
+  "base": "https://thekavecollectibles.com",
+  "platform": "shopify",
+  "name": "The Kave Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 544,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "themightyhobby.com",
+  "base": "https://www.themightyhobby.com",
+  "platform": "shopify",
+  "name": "THE MIGHTY HOBBY LLC",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 1225,
+    "seen": 1489,
+    "inStock": 11,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "thenerdmerchant.com",
+  "base": "https://thenerdmerchant.com",
+  "platform": "shopify",
+  "name": "The Nerd Merchant",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 6,
+    "noJan": 0,
+    "seen": 240,
+    "inStock": 3,
+    "lines": {
+     "funko-pop": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "theportalcomicsandgaming.com",
+  "base": "https://theportalcomicsandgaming.com",
+  "platform": "shopify",
+  "name": "The Portal Comics and Gaming",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 9,
+    "noJan": 4,
+    "seen": 10029,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "theshopcollectibles.com",
+  "base": "https://www.theshopcollectibles.com",
+  "platform": "shopify",
+  "name": "The Shop Collectibles LLC",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 4,
+    "seen": 569,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "thetoytemple.com",
+  "base": "https://www.thetoytemple.com",
+  "platform": "shopify",
+  "name": "Toy Temple",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "EU"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 13,
+    "noJan": 138,
+    "seen": 188,
+    "inStock": 13,
+    "lines": {
+     "funko-pop": 13
+    }
+   }
+  }
+ },
+ {
+  "host": "thevaultsportscards.com",
+  "base": "https://www.thevaultsportscards.com",
+  "platform": "shopify",
+  "name": "The Vault Sports Cards and Collectables",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 15,
+    "noJan": 47,
+    "seen": 62,
+    "inStock": 13,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "thevaulttcg.co.uk",
+  "base": "https://thevaulttcg.co.uk",
+  "platform": "shopify",
+  "name": "The Vault",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 298,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "thewanderingcollector.com.au",
+  "base": "https://thewanderingcollector.com.au",
+  "platform": "shopify",
+  "name": "The Wandering Collector",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 2,
+    "seen": 427,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "tkcollectibles.it",
+  "base": "https://www.tkcollectibles.it",
+  "platform": "shopify",
+  "name": "TKCollectibles",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 18,
+    "seen": 18,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "tkotoyco.com",
+  "base": "https://tkotoyco.com",
+  "platform": "shopify",
+  "name": "TKO Toy Company",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 15,
+    "noJan": 29,
+    "seen": 51,
+    "inStock": 8,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "tobistoys.de",
+  "base": "https://tobistoys.de",
+  "platform": "shopify",
+  "name": "TobisToys",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 2,
+    "noJan": 4,
+    "seen": 6,
+    "inStock": 2,
+    "lines": {
+     "funko-pop": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "tohoanimationstore.us",
+  "base": "https://tohoanimationstore.us",
+  "platform": "shopify",
+  "name": "TOHO animation Store | US",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 12,
+    "noJan": 1,
+    "seen": 82,
+    "inStock": 8,
+    "lines": {
+     "nendoroid": 9,
+     "pop-up-parade": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "tokyotoys.com",
+  "base": "https://tokyotoys.com",
+  "platform": "shopify",
+  "name": "TokyoToys",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 15,
+    "noJan": 35,
+    "seen": 68,
+    "inStock": 15,
+    "lines": {
+     "nendoroid": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "toontownhobbies.com",
+  "base": "https://toontownhobbies.com",
+  "platform": "shopify",
+  "name": "ToonTownHobbies",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 592,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "topcutcomics.com",
+  "base": "https://topcutcomics.com",
+  "platform": "shopify",
+  "name": "Top Cut Comics",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 39,
+    "noJan": 660,
+    "seen": 741,
+    "inStock": 16,
+    "lines": {
+     "funko-pop": 35,
+     "pop-mart": 4
+    }
+   }
+  }
+ },
+ {
+  "host": "topshelfco.ca",
+  "base": "https://topshelfco.ca",
+  "platform": "shopify",
+  "name": "Top Shelf Collection",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 81,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "torchlightgh.com",
+  "base": "https://torchlightgh.com",
+  "platform": "shopify",
+  "name": "Torchlight Games and Hobbies",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 15,
+    "noJan": 415,
+    "seen": 1046,
+    "inStock": 11,
+    "lines": {
+     "figma": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "toy-treasure.com",
+  "base": "https://toy-treasure.com",
+  "platform": "shopify",
+  "name": "Toy Treasure",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 15,
+    "noJan": 50,
+    "seen": 71,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "toyarena.com",
+  "base": "https://toyarena.com",
+  "platform": "shopify",
+  "name": "ToyArena",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 1647,
+    "seen": 1915,
+    "inStock": 15,
+    "lines": {
+     "figma": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "toycoin.com.sg",
+  "base": "https://toycoin.com.sg",
+  "platform": "shopify",
+  "name": "ToyCoin",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 1556,
+    "noJan": 79,
+    "seen": 2527,
+    "inStock": 269,
+    "lines": {
+     "figma": 2,
+     "nendoroid": 1554
+    }
+   }
+  }
+ },
+ {
+  "host": "toyempire.com.au",
+  "base": "https://toyempire.com.au",
+  "platform": "shopify",
+  "name": "Toy Empire",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 2,
+    "noJan": 0,
+    "seen": 1723,
+    "inStock": 2,
+    "lines": {
+     "funko-pop": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "toynadoalley.com",
+  "base": "https://toynadoalley.com",
+  "platform": "shopify",
+  "name": "toynadoalley.com",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 585,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "toyorgame.com.sg",
+  "base": "https://toyorgame.com.sg",
+  "platform": "shopify",
+  "name": "TOG - Toy Or Game",
+  "currency": "SGD",
+  "regions": [
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 1,
+    "noJan": 628,
+    "seen": 723,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "toysngeek.co.uk",
+  "base": "https://www.toysngeek.co.uk",
+  "platform": "shopify",
+  "name": "Toys 'N' Geek",
+  "currency": "GBP",
+  "regions": [
+   "UK",
+   "EU"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 16,
+    "noJan": 1466,
+    "seen": 1829,
+    "inStock": 14,
+    "lines": {
+     "funko-pop": 16
+    }
+   }
+  }
+ },
+ {
+  "host": "toysnowman.com",
+  "base": "https://toysnowman.com",
+  "platform": "shopify",
+  "name": "Toy Snowman",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 23,
+    "noJan": 0,
+    "seen": 24,
+    "inStock": 23,
+    "lines": {
+     "funko-pop": 23
+    }
+   }
+  }
+ },
+ {
+  "host": "toyspace.com.sg",
+  "base": "https://toyspace.com.sg",
+  "platform": "shopify",
+  "name": "Toy Space",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 968,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "toyzoo.com.au",
+  "base": "https://toyzoo.com.au",
+  "platform": "woo",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "trademarksportscards.com",
+  "base": "https://trademarksportscards.com",
+  "platform": "shopify",
+  "name": "Trademark Cards & Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 3,
+    "seen": 18,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "tradingcardmint.com",
+  "base": "https://www.tradingcardmint.com",
+  "platform": "woo",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "treasuretrip.co.nz",
+  "base": "https://treasuretrip.co.nz",
+  "platform": "woo",
+  "regions": [
+   "NZ"
+  ],
+  "perRegion": {
+   "NZ": {
+    "listings": 66,
+    "noJan": 8,
+    "seen": 91,
+    "inStock": 66,
+    "lines": {
+     "nendoroid": 54,
+     "pop-up-parade": 12
+    }
+   }
+  }
+ },
+ {
+  "host": "treasurevaultau.com",
+  "base": "https://treasurevaultau.com",
+  "platform": "shopify",
+  "name": "Treasure Vault",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 39,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "trinityhobby.com",
+  "base": "https://trinityhobby.com",
+  "platform": "shopify",
+  "name": "Trinity Hobby",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 14,
+    "noJan": 206,
+    "seen": 744,
+    "inStock": 14,
+    "lines": {
+     "nendoroid": 8,
+     "pop-up-parade": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "troveofcollectibles.com",
+  "base": "https://troveofcollectibles.com",
+  "platform": "shopify",
+  "name": "Trove of Collectibles ",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 14,
+    "noJan": 41,
+    "seen": 144,
+    "inStock": 14,
+    "lines": {
+     "funko-pop": 14
+    }
+   }
+  }
+ },
+ {
+  "host": "twopaircollectibles.com",
+  "base": "https://twopaircollectibles.com",
+  "platform": "woo",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "ultimasupply.com",
+  "base": "https://ultimasupply.com",
+  "platform": "shopify",
+  "name": "Ultima Supply",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 19,
+    "seen": 733,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "underpaidcollectibles.com",
+  "base": "https://underpaidcollectibles.com",
+  "platform": "shopify",
+  "name": "underpaidcollectibles",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 12,
+    "noJan": 61,
+    "seen": 73,
+    "inStock": 9,
+    "lines": {
+     "funko-pop": 12
+    }
+   }
+  }
+ },
+ {
+  "host": "undiscoveredrealm.com",
+  "base": "https://www.undiscoveredrealm.com",
+  "platform": "shopify",
+  "name": "Undiscovered Realm",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 19,
+    "noJan": 10535,
+    "seen": 14569,
+    "inStock": 1,
+    "lines": {
+     "funko-pop": 19
+    }
+   }
+  }
+ },
+ {
+  "host": "untouchables.ca",
+  "base": "https://untouchables.ca",
+  "platform": "shopify",
+  "name": "Untouchables",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 8,
+    "noJan": 607,
+    "seen": 708,
+    "inStock": 0,
+    "lines": {
+     "pop-up-parade": 7,
+     "funko-pop": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "urbanempirecollectables.com",
+  "base": "https://urbanempirecollectables.com",
+  "platform": "shopify",
+  "name": "Urban Empire Collectables",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 1,
+    "noJan": 0,
+    "seen": 2902,
+    "inStock": 1,
+    "lines": {
+     "pop-mart": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "usa.kinokuniya.com",
+  "base": "https://usa.kinokuniya.com",
+  "platform": "shopify",
+  "name": "Books Kinokuniya USA",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 75,
+    "seen": 263,
+    "inStock": 14,
+    "lines": {
+     "nendoroid": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "utopiatoysandmodels.com",
+  "base": "https://utopiatoysandmodels.com",
+  "platform": "shopify",
+  "name": "Utopia Toys and Models",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 677,
+    "seen": 937,
+    "inStock": 7,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "vault-collectables.com",
+  "base": "https://vault-collectables.com",
+  "platform": "shopify",
+  "name": "Filmsmen",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 689,
+    "noJan": 1145,
+    "seen": 2078,
+    "inStock": 288,
+    "lines": {
+     "funko-pop": 684,
+     "pop-up-parade": 2,
+     "nendoroid": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "vaultedcardclub.com",
+  "base": "https://vaultedcardclub.com",
+  "platform": "shopify",
+  "name": "Vaulted Card Club",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 163,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "vaultedicons.com",
+  "base": "https://vaultedicons.com",
+  "platform": "shopify",
+  "name": "Vaulted Icons",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 1,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "vaultgames.com.au",
+  "base": "https://vaultgames.com.au",
+  "platform": "shopify",
+  "name": "Vault Games",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 12,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "vaultgamestore.com",
+  "base": "https://vaultgamestore.com",
+  "platform": "shopify",
+  "name": "thevaultgamestore",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "vaultofdelights.com",
+  "base": "https://vaultofdelights.com",
+  "platform": "shopify",
+  "name": "Vault of Delights",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 9,
+    "noJan": 0,
+    "seen": 1702,
+    "inStock": 8,
+    "lines": {
+     "funko-pop": 9
+    }
+   }
+  }
+ },
+ {
+  "host": "viridianvault.co.uk",
+  "base": "https://viridianvault.co.uk",
+  "platform": "shopify",
+  "name": "The Viridian Vault",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 362,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "vulcancollectibles.com",
+  "base": "https://www.vulcancollectibles.ca",
+  "platform": "shopify",
+  "name": "VulcanCollectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "wegeektogether.com",
+  "base": "https://www.wegeektogether.com",
+  "platform": "shopify",
+  "name": "We Geek Together",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "CA",
+   "AU",
+   "NZ",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 9074,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "welpietoys.nl",
+  "base": "https://welpietoys.nl",
+  "platform": "woo",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "westcoast-hobbies.com",
+  "base": "https://westcoast-hobbies.com",
+  "platform": "shopify",
+  "name": "WestCoast Hobbies",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.1collectibles.com",
+  "base": "https://www.1collectibles.com",
+  "platform": "shopify",
+  "name": "1Collectibles",
+  "currency": "SGD",
+  "regions": [
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 1,
+    "noJan": 1,
+    "seen": 2,
+    "inStock": 1,
+    "lines": {
+     "pop-mart": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "www.amuzzi.com",
+  "base": "https://www.amuzzi.com",
+  "platform": "shopify",
+  "name": "Amuzzi",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 15,
+    "noJan": 2429,
+    "seen": 2970,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "www.aussiehobbies.com.au",
+  "base": "https://www.aussiehobbies.com.au",
+  "platform": "shopify",
+  "name": "Aussie Hobbies ",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 6700,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.bigapplecollectibles.com",
+  "base": "https://www.bigapplecollectibles.com",
+  "platform": null
+ },
+ {
+  "host": "www.bigbadtoystore.com",
+  "base": "https://www.bigbadtoystore.com",
+  "platform": null
+ },
+ {
+  "host": "www.candytoyo.sg",
+  "base": "https://www.candytoyo.sg",
+  "platform": "shopify",
+  "name": "Candytoyo",
+  "currency": "SGD",
+  "regions": [
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 2884,
+    "noJan": 176,
+    "seen": 3376,
+    "inStock": 156,
+    "lines": {
+     "nendoroid": 2882,
+     "pop-up-parade": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "www.capefearcollectibles.com",
+  "base": "https://www.capefearcollectibles.com",
+  "platform": "shopify",
+  "name": "Cape Fear Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.charmingsushi.co.uk",
+  "base": "https://www.charmingsushi.co.uk",
+  "platform": "shopify",
+  "name": "CharmingSushi",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 15,
+    "noJan": 64,
+    "seen": 86,
+    "inStock": 5,
+    "lines": {
+     "figma": 8,
+     "nendoroid": 3,
+     "pop-up-parade": 4
+    }
+   }
+  }
+ },
+ {
+  "host": "www.cherrycollectables.com.au",
+  "base": "https://www.cherrycollectables.com.au",
+  "platform": "shopify",
+  "name": "Cherry Collectables",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.collectbydesign.co.uk",
+  "base": "https://www.collectbydesign.co.uk",
+  "platform": "shopify",
+  "name": "Collectbydesign",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 9,
+    "seen": 9,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.collectorscolosseum.online",
+  "base": "https://www.collectorscolosseum.online",
+  "platform": "shopify",
+  "name": "Collectors Colosseum",
+  "currency": "AUD",
+  "regions": [
+   "AU",
+   "NZ"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 3,
+    "noJan": 0,
+    "seen": 2177,
+    "inStock": 1,
+    "lines": {
+     "funko-pop": 2,
+     "pop-mart": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "www.collectorsedge.com",
+  "base": "https://collectorsedge.com",
+  "platform": "woo",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.completecollections.ie",
+  "base": "https://www.completecollections.ie",
+  "platform": "woo",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 0,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.constellationcollectivesac.com",
+  "base": "https://constellationcollectivesac.com",
+  "platform": "shopify",
+  "name": "Constellation Collective",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.cosmiccollectables.co.uk",
+  "base": "https://cosmiccollectables.co.uk",
+  "platform": "shopify",
+  "name": "Cosmic Collectables UK",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 17610,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.eclipsecardsandhobby.com",
+  "base": "https://eclipsecardsandhobby.com",
+  "platform": "shopify",
+  "name": "Eclipse Cards and Hobby",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 16,
+    "noJan": 64,
+    "seen": 88,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 16
+    }
+   }
+  }
+ },
+ {
+  "host": "www.entertainmentearth.com",
+  "base": "https://www.entertainmentearth.com",
+  "platform": null
+ },
+ {
+  "host": "www.epictradingcollectibles.com",
+  "base": "https://www.epictradingcollectibles.com",
+  "platform": "shopify",
+  "name": "Epic Trading Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 12,
+    "noJan": 605,
+    "seen": 632,
+    "inStock": 11,
+    "lines": {
+     "funko-pop": 12
+    }
+   }
+  }
+ },
+ {
+  "host": "www.figurecentral.com.au",
+  "base": "https://www.figurecentral.com.au",
+  "platform": "shopify",
+  "name": "Figure Central",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 20,
+    "seen": 40,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.funko.com",
+  "base": "https://funko.com",
+  "platform": null
+ },
+ {
+  "host": "www.gamenerdz.com",
+  "base": "https://www.gamenerdz.com",
+  "platform": null
+ },
+ {
+  "host": "www.gamersheek.co.uk",
+  "base": "https://www.gamersheek.co.uk",
+  "error": "sitemap: read after the barcode stores"
+ },
+ {
+  "host": "www.gatekeeperstcg.com",
+  "base": "https://gatekeeperstcg.com",
+  "platform": "shopify",
+  "name": "[\"GATE KEEPERS\"]",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 438,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.goodsmile.com",
+  "base": "https://www.goodsmile.com",
+  "platform": null
+ },
+ {
+  "host": "www.goodsmileus.com",
+  "base": "https://www.goodsmileus.com",
+  "platform": "shopify",
+  "name": "Good Smile US",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 70,
+    "noJan": 0,
+    "seen": 72,
+    "inStock": 11,
+    "lines": {
+     "figma": 70
+    }
+   }
+  }
+ },
+ {
+  "host": "www.gundamplanet.com",
+  "base": "https://www.gundamplanet.com",
+  "platform": "shopify",
+  "name": "Gundam Planet",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 1403,
+    "seen": 2016,
+    "inStock": 15,
+    "lines": {
+     "figma": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "www.hlj.com",
+  "base": "https://www.hlj.com",
+  "platform": null
+ },
+ {
+  "host": "www.hobby-addicts.com",
+  "base": "https://www.hobby-addicts.com",
+  "platform": "shopify",
+  "name": "Hobby Addicts",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 3262,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.hobbyco.com.au",
+  "base": "https://www.hobbyco.com.au",
+  "platform": "shopify",
+  "name": "Hobbyco",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 6,
+    "noJan": 160,
+    "seen": 877,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "www.hobbystoptcg.com",
+  "base": "https://www.hobbystoptcg.com",
+  "platform": "shopify",
+  "name": "Hobby Stop TCG ",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 3974,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.infinitycards.ca",
+  "base": "https://infinitycards.ca",
+  "platform": "shopify",
+  "name": "Infinity Cards & Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.japantoys.com.au",
+  "base": "https://www.japantoys.com.au",
+  "platform": "shopify",
+  "name": "JapanToys",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 276,
+    "noJan": 6,
+    "seen": 646,
+    "inStock": 51,
+    "lines": {
+     "figma": 19,
+     "nendoroid": 185,
+     "pop-up-parade": 72
+    }
+   }
+  }
+ },
+ {
+  "host": "www.jjcollection.es",
+  "base": "https://www.jjcollection.es",
+  "platform": "shopify",
+  "name": "JJCOLLECTION STORE",
+  "currency": "EUR",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 3,
+    "seen": 225,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.justahobby.store",
+  "base": "https://www.justahobby.store",
+  "platform": "shopify",
+  "name": "Just-a-Hobby",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1246,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.kappahobby.com",
+  "base": "https://www.kappahobby.com",
+  "platform": "shopify",
+  "name": "Kappa Hobby",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 1327,
+    "seen": 1965,
+    "inStock": 15,
+    "lines": {
+     "nendoroid": 13,
+     "pop-up-parade": 2
+    }
+   }
+  }
+ },
+ {
+  "host": "www.kollectkorner.com",
+  "base": "https://www.kollectkorner.com",
+  "platform": "shopify",
+  "name": "Kollect Korner",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 10,
+    "noJan": 17,
+    "seen": 33,
+    "inStock": 0,
+    "lines": {
+     "funko-pop": 10
+    }
+   }
+  }
+ },
+ {
+  "host": "www.legendsandcollectables.com",
+  "base": "https://www.legendsandcollectables.com",
+  "platform": "shopify",
+  "name": "Legends & Collectables",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.loadeddice.uk",
+  "base": "https://www.loadeddice.uk",
+  "platform": "shopify",
+  "name": "Loaded Dice",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 15,
+    "noJan": 2240,
+    "seen": 2878,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "www.lowpop.com.au",
+  "base": "https://www.lowpop.com.au",
+  "platform": "shopify",
+  "name": "Low Pop Trading Co PTY LTD",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 398,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.lthobbies.com",
+  "base": "https://www.lthobbies.com",
+  "platform": "shopify",
+  "name": "L.T.’s Hobbies & Games",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
  },
  {
   "host": "www.mangatori.fr",
@@ -23,7 +8940,613 @@
     "seen": 15,
     "inStock": 4,
     "lines": {
-     "nendoroid": 4
+     "nendoroid": 1,
+     "pop-up-parade": 3
+    }
+   }
+  }
+ },
+ {
+  "host": "www.metrohobbies.com.au",
+  "base": "https://www.metrohobbies.com.au",
+  "platform": "shopify",
+  "name": "Metro Hobbies",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 90,
+    "noJan": 0,
+    "seen": 259,
+    "inStock": 1,
+    "lines": {
+     "pop-up-parade": 26,
+     "nendoroid": 64
+    }
+   }
+  }
+ },
+ {
+  "host": "www.mrcollectable.com.au",
+  "base": "https://www.mrcollectable.com.au",
+  "platform": "shopify",
+  "name": "Mr Collectable",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 36,
+    "noJan": 5,
+    "seen": 1596,
+    "inStock": 2,
+    "lines": {
+     "nendoroid": 20,
+     "pop-up-parade": 16
+    }
+   }
+  }
+ },
+ {
+  "host": "www.nabemacollectibles.com",
+  "base": "https://www.nabemacollectibles.com",
+  "platform": "shopify",
+  "name": "Nabema Collectibles",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 1015,
+    "noJan": 3582,
+    "seen": 4853,
+    "inStock": 811,
+    "lines": {
+     "funko-pop": 1015
+    }
+   }
+  }
+ },
+ {
+  "host": "www.navitoworld.com",
+  "base": "https://www.navitoworld.com",
+  "platform": "shopify",
+  "name": "NAVITO WORLD",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 3963,
+    "noJan": 166,
+    "seen": 8749,
+    "inStock": 1569,
+    "lines": {
+     "pop-up-parade": 823,
+     "figma": 685,
+     "nendoroid": 2455
+    }
+   }
+  }
+ },
+ {
+  "host": "www.neocards.co.uk",
+  "base": "https://www.neocollectables.com",
+  "platform": "shopify",
+  "name": "Neo Cards & Collectables",
+  "currency": "GBP",
+  "regions": [
+   "UK"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 5,
+    "noJan": 1,
+    "seen": 64,
+    "inStock": 3,
+    "lines": {
+     "pop-mart": 5
+    }
+   }
+  }
+ },
+ {
+  "host": "www.oomomostore.com",
+  "base": "https://www.oomomostore.com",
+  "platform": "shopify",
+  "name": "Oomomo Canada",
+  "currency": "CAD",
+  "regions": [
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 113,
+    "noJan": 0,
+    "seen": 285,
+    "inStock": 113,
+    "lines": {
+     "pop-up-parade": 30,
+     "nendoroid": 83
+    }
+   }
+  }
+ },
+ {
+  "host": "www.ozziecollectables.com",
+  "base": "https://www.ozziecollectables.com",
+  "platform": "shopify",
+  "name": "Ozzie Collectables",
+  "currency": "AUD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 17,
+    "noJan": 7696,
+    "seen": 9423,
+    "inStock": 16,
+    "lines": {
+     "funko-pop": 17
+    }
+   }
+  }
+ },
+ {
+  "host": "www.popculturetengoku.co.nz",
+  "base": "https://www.popculturetengoku.co.nz",
+  "platform": "shopify",
+  "name": "Popculture Tengoku",
+  "currency": "NZD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU"
+  ],
+  "perRegion": {
+   "NZ": {
+    "listings": 15,
+    "noJan": 67,
+    "seen": 184,
+    "inStock": 6,
+    "lines": {
+     "nendoroid": 11,
+     "pop-up-parade": 4
+    }
+   }
+  }
+ },
+ {
+  "host": "www.prexhobby.com",
+  "base": "https://www.prexhobby.com",
+  "platform": "shopify",
+  "name": "P-Rex Hobby",
+  "currency": "CAD",
+  "regions": [
+   "US",
+   "CA"
+  ],
+  "perRegion": {
+   "CA": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 1455,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.pullbighits.com",
+  "base": "https://www.pullbighits.com",
+  "platform": "shopify",
+  "name": "Do Big Things Collectibles",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 5,
+    "noJan": 14,
+    "seen": 20,
+    "inStock": 5,
+    "lines": {
+     "funko-pop": 5
+    }
+   }
+  }
+ },
+ {
+  "host": "www.sc-collection.sg",
+  "base": "https://www.sc-collection.sg",
+  "platform": "shopify",
+  "name": "SC Collection",
+  "currency": "SGD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 2360,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.shopjdc.com",
+  "base": "https://www.shopjdc.com",
+  "platform": null
+ },
+ {
+  "host": "www.smokeandmirrorshobby.com",
+  "base": "https://www.smokeandmirrorshobby.com",
+  "platform": "shopify",
+  "name": "Smoke and Mirrors Hobby",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 20000,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.spankyslootstash.com",
+  "base": "https://www.spankyslootstash.com",
+  "platform": "shopify",
+  "name": "Spanky's Loot Stash",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 62,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.spearingcollectibles.com",
+  "base": "https://www.spearingcollectibles.com",
+  "platform": "shopify",
+  "name": "Spearing Collectibles",
+  "currency": "SGD",
+  "regions": [
+   "SG"
+  ],
+  "perRegion": {
+   "SG": {
+    "listings": 0,
+    "noJan": 4,
+    "seen": 8,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.sugoimart.com",
+  "base": "https://www.sugoimart.com",
+  "platform": "shopify",
+  "name": "Sugoi Mart",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 6,
+    "noJan": 0,
+    "seen": 90,
+    "inStock": 6,
+    "lines": {
+     "pop-mart": 6
+    }
+   }
+  }
+ },
+ {
+  "host": "www.sweetsandgeeks.com",
+  "base": "https://www.sweetsandgeeks.com",
+  "platform": "shopify",
+  "name": "Sweets and Geeks",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 26,
+    "noJan": 16907,
+    "seen": 19175,
+    "inStock": 15,
+    "lines": {
+     "funko-pop": 26
+    }
+   }
+  }
+ },
+ {
+  "host": "www.tcghobby.com",
+  "base": "https://www.tcghobby.com",
+  "platform": "shopify",
+  "name": "TCGHOBBY",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 1,
+    "seen": 3415,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.thecollectorsmith.com.au",
+  "base": "https://www.thecollectorsmith.com.au",
+  "platform": "shopify",
+  "name": "The CollectorSmith",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 18,
+    "noJan": 254,
+    "seen": 291,
+    "inStock": 12,
+    "lines": {
+     "funko-pop": 18
+    }
+   }
+  }
+ },
+ {
+  "host": "www.thetoyshoppe.com",
+  "base": "https://www.thetoyshoppe.com",
+  "platform": null
+ },
+ {
+  "host": "www.toynk.com",
+  "base": "https://www.toynk.com",
+  "platform": "shopify",
+  "name": "Toynk Toys",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 15,
+    "noJan": 1813,
+    "seen": 2183,
+    "inStock": 7,
+    "lines": {
+     "funko-pop": 15
+    }
+   }
+  }
+ },
+ {
+  "host": "www.toyshnip.com",
+  "base": "https://www.toyshnip.com",
+  "platform": "shopify",
+  "name": "ToyShnip",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 823,
+    "noJan": 2,
+    "seen": 881,
+    "inStock": 823,
+    "lines": {
+     "funko-pop": 823
+    }
+   }
+  }
+ },
+ {
+  "host": "www.toywiz.com",
+  "base": "https://toywiz.com",
+  "platform": null
+ },
+ {
+  "host": "www.tradingtoys.de",
+  "base": "https://www.tradingtoys.de",
+  "platform": "shopify",
+  "name": "www.Tradingtoys.de",
+  "currency": "EUR",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 0,
+    "noJan": 45,
+    "seen": 46,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "www.usagundamstore.com",
+  "base": "https://www.usagundamstore.com",
+  "platform": "shopify",
+  "name": "USA Gundam Store",
+  "currency": "USD",
+  "regions": [
+   "US"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 390,
+    "noJan": 2302,
+    "seen": 4003,
+    "inStock": 15,
+    "lines": {
+     "figma": 79,
+     "funko-pop": 23,
+     "nendoroid": 284,
+     "pop-up-parade": 4
+    }
+   }
+  }
+ },
+ {
+  "host": "www.wonderlandgames.com.au",
+  "base": "https://www.wonderlandgames.com.au",
+  "platform": "shopify",
+  "name": "Wonderland Games",
+  "currency": "AUD",
+  "regions": [
+   "AU"
+  ],
+  "perRegion": {
+   "AU": {
+    "listings": 19,
+    "noJan": 25,
+    "seen": 20000,
+    "inStock": 10,
+    "lines": {
+     "funko-pop": 14,
+     "pop-up-parade": 4,
+     "nendoroid": 1
+    }
+   }
+  }
+ },
+ {
+  "host": "www.yorokonde.de",
+  "base": "https://www.yorokonde.de",
+  "name": "Yorokonde",
+  "regions": [
+   "EU"
+  ],
+  "perRegion": {
+   "EU": {
+    "listings": 14,
+    "noJan": 0,
+    "seen": 15,
+    "inStock": 1,
+    "lines": {
+     "pop-up-parade": 7,
+     "nendoroid": 7
+    }
+   }
+  }
+ },
+ {
+  "host": "wyattswarehouse.com",
+  "base": "https://wyattswarehouse.com",
+  "platform": "shopify",
+  "name": "Wyatt's Warehouse",
+  "currency": "USD",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU",
+   "SG"
+  ],
+  "perRegion": {
+   "US": {
+    "listings": 0,
+    "noJan": 0,
+    "seen": 199,
+    "inStock": 0,
+    "lines": {}
+   }
+  }
+ },
+ {
+  "host": "zatu.com",
+  "base": "https://zatu.com",
+  "platform": "shopify",
+  "name": "Zatu Games",
+  "currency": "GBP",
+  "regions": [
+   "US",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "EU"
+  ],
+  "perRegion": {
+   "UK": {
+    "listings": 15,
+    "noJan": 872,
+    "seen": 1102,
+    "inStock": 2,
+    "lines": {
+     "figma": 15
     }
    }
   }
