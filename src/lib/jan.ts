@@ -65,3 +65,10 @@ export function janOf(input: { barcode?: string | null; sku?: string | null; tex
   }
   return null;
 }
+
+/** How a figure's barcode reads on a page: a Funko or Pop Mart product prints a UPC (12 digits) or an EAN, a Japanese
+ *  figure a JAN. `jan` is stored as 13 digits either way; a UPC-A is shown without its padding zero. */
+export function barcodeLabel(f: { jan: string; line: string }): { name: "JAN" | "UPC" | "EAN"; code: string } {
+  if (!GTIN_LINES.includes(f.line)) return { name: "JAN", code: f.jan };
+  return f.jan.startsWith("0") ? { name: "UPC", code: f.jan.slice(1) } : { name: "EAN", code: f.jan };
+}

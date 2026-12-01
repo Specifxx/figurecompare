@@ -84,7 +84,7 @@ export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placem
   if (amazonUrl && live)
     pinned.push({
       name: "Amazon",
-      sub: liveUrl ? `${r.amazonHost?.replace("www.", "")} · new, this exact JAN · Ad` : `${r.amazonHost?.replace("www.", "")} · Ad`,
+      sub: liveUrl ? `${r.amazonHost?.replace("www.", "")} · new, this exact barcode · Ad` : `${r.amazonHost?.replace("www.", "")} · Ad`,
       price: liveUrl && live ? money(live.p, region) : null,
       status: liveUrl && live ? "in" : null,
       href: amazonUrl,

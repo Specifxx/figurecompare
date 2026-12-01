@@ -22,7 +22,7 @@ export default function About() {
         </p>
         <h2>How a figure is matched</h2>
         <p>
-          Every figure in a box carries a 13-digit JAN barcode. We match store listings <strong>only</strong> by that barcode. A listing that does not show one is left out, never guessed from its title, because figures come in look-alike versions: re-releases, store exclusives, &quot;Ver. 2.0&quot; and, sadly, bootlegs. Pre-owned, damaged-box and bundle listings are left out too.
+          Every figure in a box carries a barcode: a UPC or EAN on a Funko Pop or a Pop Mart blind box, a 13-digit JAN on a Japanese figure. We match store listings <strong>only</strong> by that barcode. A listing that does not show one is left out, never guessed from its title, because figures come in look-alike versions: re-releases, store exclusives, &quot;Ver. 2.0&quot; and, sadly, bootlegs. Pre-owned, damaged-box and bundle listings are left out too.
         </p>
         <p>A figure gets a page once at least two stores in one region sell it. Comparing one shop is not a comparison.</p>
         <h2>Which stores</h2>

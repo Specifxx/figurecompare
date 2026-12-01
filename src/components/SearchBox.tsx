@@ -40,7 +40,7 @@ export function searchRows(rows: IndexRow[], q: string, limit = 8): IndexRow[] {
 export const DROPDOWN_ROWS = 8;
 /** The most rows the full results page draws. */
 export const PAGE_ROWS = 300;
-const LINE_LABEL: Record<string, string> = { nendoroid: "Nendoroid", figma: "figma", "pop-up-parade": "POP UP PARADE" };
+const LINE_LABEL: Record<string, string> = { nendoroid: "Nendoroid", figma: "figma", "pop-up-parade": "POP UP PARADE", "funko-pop": "Funko Pop!", "pop-mart": "Pop Mart" };
 
 /**
  * `full` (the /search page): every match is listed under the box, not just the dropdown's first eight
@@ -120,7 +120,7 @@ export function SearchBox({ big = false, autoFocus = false, full = false }: { bi
             if (e.key === "ArrowUp") setActive((a) => Math.max(a - 1, -1));
             if (e.key === "Escape") setOpen(false);
           }}
-          placeholder={big ? "Search a Nendoroid, figma or character…" : "Search figure, character, series…"}
+          placeholder={big ? "Search a Funko Pop, Labubu or character…" : "Search figure, character, series…"}
           aria-label="Search figures"
           autoComplete="off"
           className={`min-w-0 flex-1 bg-transparent font-sans text-ink placeholder:text-soft focus:outline-none ${big ? "text-lg" : "text-sm"}`}

@@ -129,6 +129,9 @@ export function lineQueries(lineName: string): EbayQuery[] {
 
 /** The searches for the site as a whole. */
 export const SITE_QUERIES: EbayQuery[] = [
+  { label: "Funko Pop", q: "Funko Pop" },
+  { label: "Labubu", q: "Pop Mart Labubu" },
+  { label: "Pop Mart blind boxes", q: "Pop Mart blind box" },
   { label: "Nendoroid", q: "Nendoroid" },
   { label: "figma", q: "figma figure" },
   { label: "POP UP PARADE", q: "POP UP PARADE" },

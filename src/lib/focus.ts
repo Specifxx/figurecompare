@@ -10,6 +10,7 @@
 // only listed figures; history.json keeps every figure, and slugs are kept forever, so a figure that qualifies again returns at the
 // same URL with its chart. The site is fully static (no function to redirect from), so a culled figure's page is simply gone (404).
 // PURE (tests/focus.test.ts).
+import type { LineKey } from "@/site";
 import type { Figure } from "./types";
 
 export const DEMAND_MIN_IMPRESSIONS = 10;
@@ -31,6 +32,46 @@ export function sellableCompared(f: Pick<Figure, "offers">, min = 2): boolean {
   return Object.keys(f.offers).some((r) => r !== "JP" && live(r) + jp >= min);
 }
 
-export function focusCatalog<T extends Pick<Figure, "slug" | "offers">>(figures: readonly T[], demand: ReadonlySet<string>): T[] {
-  return figures.filter((f) => demand.has(f.slug) || sellableCompared(f));
+/** Funko and Pop Mart are catalogued, not copied (owner pivot, 2026-12-01: "the top few hundred in-demand products"): a line in
+ *  this table lists at most that many products. The older figure lines keep the two-store rule alone. */
+export const LINE_CAPS: Partial<Record<LineKey, number>> = { "funko-pop": 400, "pop-mart": 300 };
+/** A product listed yesterday stays while it still qualifies and ranks inside cap × this, so the list does not churn. */
+export const CAP_SLACK = 1.25;
+
+const liveStores = (f: Pick<Figure, "offers">): number =>
+  Object.values(f.offers).reduce((n, o) => n + new Set((o ?? []).filter((x) => x.st !== "out").map((x) => x.s)).size, 0);
+
+/**
+ * The listed catalogue. Every figure needs two stores that can sell it today, or search demand. For a capped line the
+ * qualifying figures are then ranked by demand (Search Console, then the buy-click list `hot`) and by how many stores stock them
+ * today (stores stock what sells), and the top `cap` are kept; yesterday's listed products stay while they rank inside
+ * cap × CAP_SLACK. PURE (tests/focus.test.ts).
+ */
+export function focusCatalog<T extends Pick<Figure, "slug" | "offers"> & { line?: LineKey; jan?: string }>(
+  figures: readonly T[],
+  demand: ReadonlySet<string>,
+  prevListed: ReadonlySet<string> = new Set(),
+  hot: ReadonlySet<string> = new Set(),
+  caps: Partial<Record<LineKey, number>> = LINE_CAPS,
+): T[] {
+  const ok = figures.filter((f) => demand.has(f.slug) || sellableCompared(f));
+  const keep = new Set<T>();
+  const capped = new Map<LineKey, T[]>();
+  for (const f of ok) {
+    if (f.line && caps[f.line] != null) (capped.get(f.line) ?? capped.set(f.line, []).get(f.line)!).push(f);
+    else keep.add(f);
+  }
+  for (const [line, list] of capped) {
+    const cap = caps[line]!;
+    const score = (f: T) => (demand.has(f.slug) ? 2e6 : 0) + (hot.has(f.slug) ? 1e6 : 0) + liveStores(f);
+    const ranked = list.slice().sort((a, b) => score(b) - score(a) || a.slug.localeCompare(b.slug));
+    const slack = Math.floor(cap * CAP_SLACK);
+    const chosen = new Set<T>(ranked.slice(0, slack).filter((f) => f.jan && prevListed.has(f.jan)));
+    for (const f of ranked) {
+      if (chosen.size >= cap) break;
+      chosen.add(f);
+    }
+    for (const f of chosen) keep.add(f);
+  }
+  return figures.filter((f) => keep.has(f));
 }

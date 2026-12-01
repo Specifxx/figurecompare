@@ -1,3 +1,4 @@
+import { barcodeLabel } from "@/lib/jan";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -37,9 +38,10 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const f = getFigure(params.slug);
   if (!f) return {};
   const n = storeCount(f);
+  const bc = barcodeLabel(f);
   const us = bestIn(f, "US");
   const title = `${f.name} price: compare ${n} store${n === 1 ? "" : "s"}`;
-  const description = `${f.name} prices across ${n} figure stores${us ? `, from ${money(us.offer.p, "US")} in the US` : ""}. In stock, pre-order and sold-out listings matched by barcode (JAN ${f.jan}), updated daily.`;
+  const description = `${f.name} prices across ${n} figure stores${us ? `, from ${money(us.offer.p, "US")} in the US` : ""}. In stock, pre-order and sold-out listings matched by barcode (${bc.name} ${bc.code}), updated daily.`;
   return {
     title,
     description,
@@ -51,6 +53,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 
 export default function FigurePage({ params }: { params: { slug: string } }) {
   const f = getFigure(params.slug);
+  const bc = f ? barcodeLabel(f) : { name: "JAN", code: "" };
   if (!f) notFound();
   const line = LINE_BY_KEY[f.line];
   const regions = regionsOf(f);
@@ -113,7 +116,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
           <div className="flex flex-wrap gap-1.5">
             <span className="chip bg-ink text-bg">{line.name}{f.number ? ` No. ${f.number}` : ""}</span>
             <span className="chip border border-line bg-card text-soft">{line.maker}</span>
-            <span className="chip border border-line bg-card text-soft">JAN {f.jan}</span>
+            <span className="chip border border-line bg-card text-soft">{bc.name} {bc.code}</span>
             {seriesOf(f).map((x) => (
               <Link prefetch={false} key={x.slug} href={`/series/${x.slug}`} className="chip border border-line bg-card text-ink hover:border-pink">
                 {x.name}
@@ -224,10 +227,10 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
             </div>
           ))}
           <p className="mt-3 text-xs text-soft">
-            Prices are what each store showed at our last check{meta ? <> ({new Date(meta.updatedAt).toLocaleString("en-US", { timeZone: "UTC", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" })} UTC)</> : null} and exclude shipping. Compared across {storeCount(f)} store{storeCount(f) === 1 ? "" : "s"}; see <Link prefetch={false} href="/stores" className="underline">every store we check, and the ones we can&apos;t yet</Link>. Every listing here carries this figure&apos;s barcode (JAN {f.jan}), so it is the same product, not a look-alike. Two stores print no barcode and are matched another way: BigBadToyStore by the Nendoroid or figma catalogue number and the character&apos;s name, only when that number belongs to one figure; Gamersheek by the figure&apos;s whole name, only when it fits exactly one figure and its price sits near the other UK stores&apos;.
+            Prices are what each store showed at our last check{meta ? <> ({new Date(meta.updatedAt).toLocaleString("en-US", { timeZone: "UTC", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" })} UTC)</> : null} and exclude shipping. Compared across {storeCount(f)} store{storeCount(f) === 1 ? "" : "s"}; see <Link prefetch={false} href="/stores" className="underline">every store we check, and the ones we can&apos;t yet</Link>. Every listing here carries this figure&apos;s barcode ({bc.name} {bc.code}), so it is the same product, not a look-alike. Two stores print no barcode and are matched another way: BigBadToyStore by the Nendoroid or figma catalogue number and the character&apos;s name, only when that number belongs to one figure; Gamersheek by the figure&apos;s whole name, only when it fits exactly one figure and its price sits near the other UK stores&apos;.
           </p>
           <ReportPrice
-            product={`${f.name} (JAN ${f.jan})`}
+            product={`${f.name} (${bc.name} ${bc.code})`}
             stores={REGIONS.flatMap((r) => (f.offers[r.code] ?? []).map((o) => ({ name: `${storeName(o.s)} (${r.code})`, price: money(o.p, r.code) })))}
           />
           {/* RiftCompare's shared alert service emails when it drops (lib/alert-feed.ts, DECISIONS.md 2026-11-02). */}
@@ -256,8 +259,8 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
               )}
               <dt className="text-soft">Maker</dt>
               <dd>{line.maker}</dd>
-              <dt className="text-soft">Barcode (JAN)</dt>
-              <dd>{f.jan}</dd>
+              <dt className="text-soft">Barcode ({bc.name})</dt>
+              <dd>{bc.code}</dd>
               <dt className="text-soft">Stores</dt>
               <dd>{storeCount(f)}</dd>
               <dt className="text-soft">First seen</dt>
@@ -331,6 +334,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
 }
 
 function Faq({ f, regions }: { f: ReturnType<typeof getFigure> & {}; regions: RegionCode[] }) {
+  const bc = barcodeLabel(f);
   const qa: [string, string][] = [];
   // One question for every region, not one per region: the same question reworded for each country is copy written for
   // searches, not readers (search-engine-first audit, 2026-11-19).
@@ -342,7 +346,7 @@ function Faq({ f, regions }: { f: ReturnType<typeof getFigure> & {}; regions: Re
   if (cheapest.length) qa.push([`Where is ${f.name} cheapest?`, `At our last check: ${cheapest.join("; ")}.`]);
   qa.push([
     `How do you know every store sells the same ${f.name}?`,
-    `We match listings by the barcode printed on the box (JAN ${f.jan}). A listing without a barcode is left out rather than guessed, so re-releases, exclusives and look-alikes never get mixed up. The one exception is BigBadToyStore, whose pages carry no barcode: it is matched by the Nendoroid or figma catalogue number together with the character's name, and only when that number belongs to a single figure.`,
+    `We match listings by the barcode printed on the box (${bc.name} ${bc.code}). A listing without a barcode is left out rather than guessed, so re-releases, exclusives and look-alikes never get mixed up. The one exception is BigBadToyStore, whose pages carry no barcode: it is matched by the Nendoroid or figma catalogue number together with the character's name, and only when that number belongs to a single figure.`,
   ]);
   qa.push(["Are these prices with shipping?", "No: they are the store's own listed price. Shipping, tax and import charges depend on where you live, so check the store's checkout before you buy."]);
   const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: qa.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };

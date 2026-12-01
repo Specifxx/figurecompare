@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function Search() {
   return (
     <div className="mx-auto max-w-2xl px-4">
-      <PageHead emoji="🔍" title="Search figures" sub="Type a character, a series, a Nendoroid or figma number, or a 13-digit barcode." />
+      <PageHead emoji="🔍" title="Search figures" sub="Type a character, a series, a Labubu or Funko Pop name, a Nendoroid or figma number, or a barcode." />
       <SearchBox big autoFocus full />
       <EbayStrip className="mt-10" placement="search" queries={SITE_QUERIES} />
     </div>

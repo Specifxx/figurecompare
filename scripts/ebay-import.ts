@@ -65,7 +65,7 @@ async function main() {
   for (const { f, region } of plan) {
     const m = MARKET[region]!;
     const cur = REGIONS.find((r) => r.code === region)!.currency;
-    const url = `https://api.ebay.com/buy/browse/v1/item_summary/search?gtin=${f.jan}&limit=25&sort=price&filter=${encodeURIComponent(`buyingOptions:{FIXED_PRICE},conditionIds:{1000},deliveryCountry:${m.country},priceCurrency:${cur}`)}`;
+    const url = `https://api.ebay.com/buy/browse/v1/item_summary/search?gtin=${f.jan.replace(/^0/, "")}&limit=25&sort=price&filter=${encodeURIComponent(`buyingOptions:{FIXED_PRICE},conditionIds:{1000},deliveryCountry:${m.country},priceCurrency:${cur}`)}`;
     calls++;
     const r = await fetch(url, {
       headers: {
