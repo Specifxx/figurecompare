@@ -31,8 +31,10 @@ test("the cheapest row leads, the other stores follow, and the paid rows sit in 
   const out = html([ebay], [dear, cheap]);
   assert.match(out, /BEST PRICE/);
   assert.ok(out.indexOf("Cheap Store") < out.indexOf("Dear Store"), "cheapest store first");
-  assert.ok(out.indexOf("Dear Store") < out.indexOf("eBay"), "stores before the Sponsored rows");
-  assert.ok(out.indexOf("Sponsored") < out.indexOf("eBay"), "the Sponsored label heads the paid rows");
+  // The sort caption above the rows also names eBay ("eBay shows its delivered price"), so the paid row is found
+  // by its last occurrence, after the Sponsored label.
+  assert.ok(out.indexOf("Dear Store") < out.indexOf('aria-label="Sponsored"'), "stores before the Sponsored rows");
+  assert.ok(out.indexOf("Sponsored") < out.lastIndexOf("eBay"), "the Sponsored label heads the paid rows");
 });
 
 test("a checkout link says Go to checkout on its button; a product link still says Buy", () => {
