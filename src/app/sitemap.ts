@@ -26,6 +26,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     u("/", 1),
     ...LINES.map((l) => u(`/${l.key}`, 0.9)),
+    // "Compare [thing] prices" landing pages (lib/compare-pages.ts): rebuilt from the day's prices, like /deals.
+    u("/compare-funko-pop-prices", 0.9),
+    u("/compare-figure-prices", 0.9),
+    u("/compare-pop-mart-prices", 0.8),
+    u("/compare-labubu-prices", 0.7),
     u("/series", 0.8),
     ...liveSeries().map((s) => u(`/series/${s.slug}`, 0.8, newest(figuresOfSeries(s.slug)))),
     // Character hubs (src/content/characters.ts): only characters with CHARACTER_MIN+ figures have a page.

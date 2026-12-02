@@ -165,6 +165,8 @@ export default function Home() {
             <li><Link prefetch={false} href="/series" className="font-medium text-ink underline-offset-4 hover:underline">Figures by series</Link></li>
             <li><Link prefetch={false} href="/preorders" className="font-medium text-ink underline-offset-4 hover:underline">Pre-orders</Link></li>
             <li><Link prefetch={false} href="/deals" className="font-medium text-ink underline-offset-4 hover:underline">Deals</Link></li>
+            <li><Link prefetch={false} href="/compare-funko-pop-prices" className="font-medium text-ink underline-offset-4 hover:underline">Compare Funko Pop prices</Link></li>
+            <li><Link prefetch={false} href="/compare-figure-prices" className="font-medium text-ink underline-offset-4 hover:underline">Compare figure prices</Link></li>
             <li><Link prefetch={false} href="/price-report" className="font-medium text-ink underline-offset-4 hover:underline">Monthly price report</Link></li>
           </ul>
         </section>
