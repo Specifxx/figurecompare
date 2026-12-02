@@ -31,6 +31,8 @@ export function Footer({ updated }: { updated?: string | null }) {
             ))}
             <li><Link prefetch={false} href="/deals" className="hover:text-pink-deep">Figure deals today</Link></li>
             <li><Link prefetch={false} href="/preorders" className="hover:text-pink-deep">Figure pre-orders</Link></li>
+            <li><Link prefetch={false} href="/compare-funko-pop-prices" className="hover:text-pink-deep">Compare Funko Pop prices</Link></li>
+            <li><Link prefetch={false} href="/compare-figure-prices" className="hover:text-pink-deep">Compare figure prices</Link></li>
           </ul>
         </div>
         <div>
