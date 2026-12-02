@@ -12,10 +12,10 @@ test("the Amazon row uses the same button style as the other rows, never its own
   assert.match(rows, /highlight \? "bg-buy text-white" : "border border-line bg-card/);
 });
 
-test("the quick view's full-page link is a 44px button naming price history and details", () => {
+test("the quick view's full-page link is a 48px button naming price history and details", () => {
   const qv = read("src/components/QuickView.tsx");
   const m = /<Link[^>]*data-qv-full-page[^>]*>([\s\S]*?)<\/Link>/.exec(qv);
   assert.ok(m, "the See full page button exists");
-  assert.match(m[0], /min-h-\[44px\]/);
+  assert.match(m[0], /min-h-12/);
   assert.match(m[1], /See full page: price history and details/);
 });
