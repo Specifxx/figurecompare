@@ -53,7 +53,7 @@ export function EbayStrip({
                 <h2 className="font-display text-lg font-bold text-ink">
                   {title}
                 </h2>
-                <span className="rounded bg-lilac-pale px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-soft">Ad · Paid link</span>
+                <span className="rounded bg-lilac-pale px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-soft">Ad · Paid link</span>
                 <span className="text-xs text-soft">New, Buy It Now on {host.replace("www.", "")}</span>
               </div>
               {picks.length >= MIN_TILES ? (
@@ -172,7 +172,7 @@ export function EbayButton({ f, region, pick, placement, className = "" }: { f: 
   if (!href) return null;
   return (
     <OutLink href={href} paid event={{ source: "ebay", region, placement, jan: f.jan }} className={`btn-pop bg-[#3665f3] text-white hover:bg-[#2a50c8] ${className}`}>
-      {pick ? <>eBay {money(pick.p, region)}</> : "Check eBay"} <span className="text-[10px] font-semibold uppercase text-soft">Ad</span>
+      {pick ? <>eBay {money(pick.p, region)}</> : "Check eBay"} <span className="text-xs font-semibold uppercase text-soft">Ad</span>
     </OutLink>
   );
 }

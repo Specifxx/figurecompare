@@ -70,6 +70,8 @@ export interface EbayPick {
   u: string;
   t: string;
   img: string | null;
+  /** The day (YYYY-MM-DD) the eBay pass last checked this listing: a stale pick keeps its last price with this date, never an empty row (owner, 2026-12-02). */
+  at?: string;
 }
 export type EbayData = Record<string, Partial<Record<RegionCode, EbayPick>>>;
 

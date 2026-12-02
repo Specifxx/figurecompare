@@ -5,13 +5,13 @@ import { orderRows } from "../src/lib/row-order";
 
 const row = (name: string, paid: boolean, cents: number | null, status: string | null = "in") => ({ name, paid, price: cents === null ? null : `$${cents / 100}`, status, cart: { priceCents: cents ?? 0 } });
 
-test("eBay, then Amazon (priced or Check), then other affiliated rows by price, then the cheapest plain store, then the rest", () => {
+test("stores sort cheapest first; paid stores stay stores and never jump the queue (owner, 2026-12-02)", () => {
   const out = orderRows(
     [row("eBay", true, 4000), row("Check on Amazon", true, null), row("Partner", true, 2000)],
     [row("A", false, 2500), row("PaidStore2", true, 3500), row("PaidStore1", true, 3000), row("B", false, 4000), row("SoldOutPaid", true, null, "out")],
   );
-  assert.deepEqual(out.pinned.map((r) => r.name), ["eBay", "Check on Amazon", "Partner", "PaidStore1", "PaidStore2"]);
-  assert.deepEqual(out.stores.map((r) => r.name), ["A", "B", "SoldOutPaid"]);
+  assert.deepEqual(out.pinned.map((r) => r.name), ["eBay", "Check on Amazon", "Partner"]);
+  assert.deepEqual(out.stores.map((r) => r.name), ["A", "PaidStore1", "PaidStore2", "B", "SoldOutPaid"]);
 });
 
 test("the pinned rows keep their order even when Amazon is cheaper than eBay", () => {

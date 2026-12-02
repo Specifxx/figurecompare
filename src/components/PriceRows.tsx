@@ -1,12 +1,18 @@
 // The rows of a price table, shared by the figure page and the quick view.
-// Marketplaces (eBay first, Amazon second) sit pinned above the stores,
-// labelled, never counted as a store and never the "best price".
+// DexCompare mobile review (owner, 2026-12-02): the cheapest row is first,
+// whoever it is — a store, eBay or Amazon — with a big BEST PRICE badge; the
+// other stores follow cheapest first; the paid marketplace rows that are not
+// the cheapest sit in a clearly labelled "Sponsored" area below the stores,
+// never above them and never counted as a store.
 import type { Offer } from "@/lib/types";
 import { OutLink } from "./OutLink";
 import { AMAZON_PRICE_DISCLAIMER, AmazonPrice } from "./AmazonPrice";
 import { StoreVote } from "./StoreVote";
 import { CartAddButton } from "./cart/CartAddButton";
 import { BestTag } from "./BestTag";
+import { LiveAgo } from "./LiveAgo";
+import { isCheckoutLink } from "@/lib/checkout-link";
+import { ago } from "@/lib/format";
 
 const STOCK: Record<Offer["st"], { label: string; cls: string }> = {
   in: { label: "In stock", cls: "bg-mint-pale text-mint" },
@@ -35,6 +41,8 @@ export interface RowData {
   cart?: { title: string; image: string | null; priceCents: number; currency: string };
   /** eBay and Amazon (owner, 2026-11-06: they work exactly like a store row, on top, each with its own coloured outline). */
   pin?: "ebay" | "amazon";
+  /** This row's own last-checked time (an eBay pick's `at` day): the stock chip reads "In stock as of X" for the row's own age, falling back to the list's checkedAt. */
+  checkedAt?: string;
 }
 
 /**
@@ -51,32 +59,49 @@ export const PIN_OUTLINE = {
 export interface RowsData {
   pinned: RowData[];
   stores: RowData[];
+  /** The site's last price check (meta.updatedAt): the stock chip reads "In stock as of X hours ago", never a bare "In stock" (BUG-08). */
+  checkedAt?: string;
 }
 
-export function PriceRows({ pinned, stores }: RowsData) {
+export function PriceRows({ pinned, stores, checkedAt }: RowsData) {
+  // The cheapest row overall leads the list: a pinned eBay/Amazon winner first, else the cheapest store (highlight or plainBest).
+  // Everything else pinned is a paid marketplace row and goes in the Sponsored area below the stores.
+  const best = pinned.find((r) => r.highlight) ?? stores.find((r) => r.highlight || r.plainBest) ?? null;
+  const restStores = stores.filter((r) => r !== best);
+  const sponsored = pinned.filter((r) => r !== best);
   return (
     <div className="space-y-2">
-      {pinned.length > 0 && (
-        <div className="space-y-2" aria-label="Marketplaces">
-          {pinned.map((r) => (
-            <Row key={r.event.source} {...r} />
-          ))}
-          {pinned.some((r) => r.live) && <p className="px-1 text-[11px] text-soft">* Amazon price: {AMAZON_PRICE_DISCLAIMER}</p>}
-        </div>
+      {stores.length > 0 && (
+        <p className="px-1 text-xs text-soft">Stores sorted by item price, cheapest first. Prices exclude shipping; eBay shows its delivered price.</p>
       )}
+      {best && <Row {...best} best checkedAt={best.checkedAt ?? checkedAt} />}
       <ol className="space-y-2">
-        {stores.map((r) => (
+        {restStores.map((r) => (
           <li key={r.event.source}>
-            <Row {...r} />
+            <Row {...r} checkedAt={r.checkedAt ?? checkedAt} />
           </li>
         ))}
       </ol>
+      {sponsored.length > 0 && (
+        <div className="space-y-2" aria-label="Sponsored">
+          <p className="px-1 pt-1 text-xs font-bold uppercase tracking-wide text-soft">
+            Sponsored <span className="font-normal normal-case tracking-normal">· paid links: we may earn a commission, and they never decide the order above</span>
+          </p>
+          {sponsored.map((r) => (
+            <Row key={r.event.source} {...r} checkedAt={r.checkedAt ?? checkedAt} />
+          ))}
+          {sponsored.some((r) => r.live) && <p className="px-1 text-xs text-soft">* Amazon price: {AMAZON_PRICE_DISCLAIMER}</p>}
+        </div>
+      )}
     </div>
   );
 }
 
-function Row({ name, sub, price, status, href, paid, highlight = false, plainBest = false, bestHint = null, live, event, vote, cart, pin }: RowData) {
+function Row({ name, sub, price, status, href, paid, highlight = false, plainBest = false, bestHint = null, live, event, vote, cart, pin, best = false, checkedAt }: RowData & { best?: boolean; checkedAt?: string }) {
   const s = status ? STOCK[status] : null;
+  // BUG-01: a link that opens the store's checkout (a Shopify cart permalink) says so on the button, never a bare "Buy".
+  const checkout = isCheckoutLink(href);
+  const label = status === "out" ? "View" : checkout ? "Go to checkout" : price ? "Buy" : "Shop";
   return (
     <div
       className={`flex items-center gap-3 rounded-xl border bg-card px-3 py-2.5 ${
@@ -86,11 +111,22 @@ function Row({ name, sub, price, status, href, paid, highlight = false, plainBes
       <div className="min-w-0 flex-1">
         <p className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-bold">
           <span className="min-w-0 max-w-full truncate">{name}</span>
+          {best && <BestTag big hint={bestHint} />}
           {vote && <StoreVote url={vote} name={name} className="shrink-0 text-xs font-normal text-soft" />}
         </p>
-        <p className="flex flex-wrap items-center gap-1.5 text-xs text-soft">
-          {s && <span className={`chip ${s.cls}`}>{s.label}</span>}
-          {plainBest && <BestTag hint={bestHint} />}
+        <p className="flex flex-wrap items-center gap-1.5 text-sm text-soft">
+          {s && (
+            <span className={`chip ${s.cls}`}>
+              {status === "in" && checkedAt ? (
+                <>
+                  In stock as of <LiveAgo iso={checkedAt} initial={ago(checkedAt)} />
+                </>
+              ) : (
+                s.label
+              )}
+            </span>
+          )}
+          {plainBest && !best && <BestTag hint={bestHint} />}
           {sub && <span className={highlight ? "font-bold text-pink-deep" : ""}>{sub}</span>}
           {paid && <span>Paid link</span>}
           {/* Phones: the cart list's add button as a word on this line, where the row has no width to spare. */}
@@ -108,9 +144,10 @@ function Row({ name, sub, price, status, href, paid, highlight = false, plainBes
         href={href}
         paid={paid}
         event={event}
-        className={`btn-pop shrink-0 px-3 py-1.5 text-sm ${status === "out" ? "bg-card text-ink" : pin === "amazon" ? "btn-amazon" : highlight || pin ? "bg-buy text-white" : "border border-line bg-card text-ink hover:border-soft"}`}
+        title={checkout ? `Opens ${name}'s checkout with this item` : undefined}
+        className={`btn-pop min-h-11 shrink-0 px-3 py-2.5 text-sm ${status === "out" ? "bg-card text-ink" : highlight ? "bg-buy text-white" : "border border-line bg-card text-ink hover:border-soft"}`}
       >
-        {status === "out" ? "View" : price ? "Buy" : "Shop"} <span aria-hidden>→</span>
+        {label} <span aria-hidden>→</span>
       </OutLink>
     </div>
   );

@@ -1,8 +1,9 @@
-// Price-row order (owner, 2026-11-17, final): eBay first, then TCGplayer (TCG sites only), then Amazon (priced, or the unpriced
-// "Check on Amazon" row), then the other affiliated rows (partner rows, and any in-stock store that pays us) cheapest first; then the
-// cheapest store that is not affiliated; then every other store in price order. The pinned rows keep the order they are built in
-// (eBay, Amazon, partners). A sold-out store stays with the stores. Never a paywall: every price is shown.
-// Identical in every site's repo (tests/row-order.test.ts).
+// Price-row order (owner, 2026-12-02, DexCompare mobile review, BUG-02/BUG-05):
+// the cheapest row first, and the paid marketplace rows in a labelled
+// "Sponsored" area below the stores (PriceRows.tsx does that split). Paid
+// stores no longer jump the queue: they stay in the store list, cheapest
+// first, like every other store. Identical in every site's repo
+// (tests/row-order.test.ts).
 export interface OrderRow {
   paid: boolean;
   price: string | null;
@@ -10,12 +11,12 @@ export interface OrderRow {
   cart?: { priceCents: number };
 }
 
-const cents = (r: OrderRow): number | null => (r.price !== null && r.cart && r.cart.priceCents > 0 ? r.cart.priceCents : null);
-const affiliated = (r: OrderRow): boolean => r.paid && r.status !== "out";
+/** The price a row can be ordered by: its cart line's cents, or Infinity for a row with no price (sold out, search-only). */
+const cents = (r: OrderRow): number => (r.cart && r.cart.priceCents > 0 ? r.cart.priceCents : Infinity);
 
 export function orderRows<T extends OrderRow>(pinned: T[], stores: T[]): { pinned: T[]; stores: T[] } {
-  const paidStores = stores.filter(affiliated);
-  const priced = paidStores.filter((r) => cents(r) !== null).sort((a, b) => cents(a)! - cents(b)!);
-  const unpriced = paidStores.filter((r) => cents(r) === null);
-  return { pinned: [...pinned, ...priced, ...unpriced], stores: stores.filter((r) => !affiliated(r)) };
+  // The pinned marketplace rows keep their order (eBay, Amazon, …); the stores
+  // sort cheapest first, stable, so the import's stock-then-price order breaks
+  // ties and sold-out rows (no cart line) stay last.
+  return { pinned, stores: [...stores].sort((a, b) => cents(a) - cents(b)) };
 }

@@ -16,7 +16,7 @@ export function AmazonPrice({ price, at, timeZone, zoneLabel }: { price: string;
   return (
     <span className="shrink-0 text-right" title={AMAZON_PRICE_DISCLAIMER}>
       <span className="block font-display text-lg font-bold">{price}</span>
-      <span className="block text-[10px] text-soft">as of {when} {zoneLabel}*</span>
+      <span className="block text-xs text-soft">as of {when} {zoneLabel}*</span>
     </span>
   );
 }

@@ -6,7 +6,8 @@ import { LINE_BY_KEY, REGIONS, SITE, type RegionCode } from "@/site";
 import { bestIn, figuresOfLine, getEbay, getFigure, figureIndexed, getFigures, getHistory, regionsOf, spreadIn, storeCount, storeName, getFx, getMeta } from "@/lib/data";
 import { dayNumber, lowestOrderable } from "@/lib/history";
 import { decimal, money, niceDate, pct } from "@/lib/format";
-import { storeUrl } from "@/lib/affiliate";
+import { storeUrl, ebayAffiliateUrl, subId } from "@/lib/affiliate";
+import { isCheckoutLink } from "@/lib/checkout-link";
 import { FigureImage } from "@/components/FigureImage";
 import { PriceTable } from "@/components/PriceTable";
 import { PriceHistory } from "@/components/Sparkline";
@@ -141,6 +142,14 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
           {REGIONS.map((r) => {
             const b = bestIn(f, r.code);
             const s = spreadIn(f, r.code);
+            const pick = ebay[r.code];
+            // The cheapest-price header matches the table (DexCompare mobile review, 2026-12-02): eBay's delivered
+            // price, when genuinely under the cheapest store (the same 25% guard as PriceTable's winner), is the
+            // header's cheapest, with the big BEST PRICE badge. Not the Japan table (converted yen).
+            const ebayBest = r.code !== "JP" && !!pick && pick.p > 0 && !!b && pick.p < b.offer.p && pick.p >= b.offer.p * 0.75;
+            const heroHref = b ? storeUrl(b.offer.s, b.offer.u) : "";
+            const heroCheckout = !!b && isCheckoutLink(heroHref);
+            const ebayHref = pick ? ebayAffiliateUrl(pick.u, subId(r.code, "hero", f.jan)) : "";
             return (
               <div key={r.code} className={`rp rp-${r.code} mt-4`}>
                 {b ? (
@@ -148,20 +157,33 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
                     <p className="text-sm font-bold text-soft">
                       Cheapest {r.phrase} {b.offer.st === "pre" ? "(pre-order)" : ""}
                     </p>
-                    <p className="h-display relative text-4xl text-pink-deep">{money(b.offer.p, r.code)}</p>
+                    <p className="h-display relative text-4xl text-pink-deep">
+                      {ebayBest && pick ? money(pick.p, r.code) : money(b.offer.p, r.code)}
+                      {ebayBest && <span className="ml-2 inline-flex -translate-y-1 items-center gap-1 rounded-full bg-buy px-2.5 py-1 align-middle text-xs font-bold text-white">★ BEST PRICE</span>}
+                    </p>
                     <p className="relative text-sm">
-                      at <strong>{storeName(b.offer.s)}</strong> · {b.stores} store{b.stores === 1 ? "" : "s"} compared
+                      at <strong>{ebayBest ? "eBay" : storeName(b.offer.s)}</strong> · {b.stores} store{b.stores === 1 ? "" : "s"} compared
                       {s != null && s >= 0.05 ? <> · <span className="font-bold text-mint">save up to {pct(s)}</span></> : null}
                     </p>
                     <div className="relative mt-3 flex flex-wrap gap-2">
-                      <OutLink
-                        href={storeUrl(b.offer.s, b.offer.u)}
-                        event={{ source: b.offer.s, region: r.code, placement: "hero", jan: f.jan }}
-                        className="btn-pop bg-buy px-6 py-2.5 text-white"
-                      >
-                        Buy at {storeName(b.offer.s)}
-                      </OutLink>
-                      <EbayButton f={f} region={r.code} pick={ebay[r.code]} placement="hero_ebay" className="px-5 py-2.5" />
+                      {ebayBest && pick ? (
+                        <OutLink
+                          href={ebayHref}
+                          event={{ source: "ebay", region: r.code, placement: "hero", jan: f.jan }}
+                          className="btn-pop bg-buy px-6 py-2.5 text-white"
+                        >
+                          Buy on eBay
+                        </OutLink>
+                      ) : (
+                        <OutLink
+                          href={heroHref}
+                          event={{ source: b.offer.s, region: r.code, placement: "hero", jan: f.jan }}
+                          className="btn-pop bg-buy px-6 py-2.5 text-white"
+                        >
+                          {heroCheckout ? "Go to checkout" : `Buy at ${storeName(b.offer.s)}`}
+                        </OutLink>
+                      )}
+                      {!ebayBest && <EbayButton f={f} region={r.code} pick={ebay[r.code]} placement="hero_ebay" className="px-5 py-2.5" />}
                     </div>
                     {(() => {
                       // Amazon or a paying store within 20% when the cheapest store pays nothing (lib/paid-alternative.ts).
@@ -216,12 +238,12 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
           <h2 className="h-display mb-3 text-2xl">Every store&apos;s price</h2>
           {REGIONS.map((r) => (
             <div key={r.code} className={`rp rp-${r.code}`}>
-              <PriceTable f={f} region={r.code} ebay={ebay[r.code]} />
+              <PriceTable f={f} region={r.code} ebay={ebay[r.code]} checkedAt={meta?.updatedAt} />
               {r.code !== "JP" && f.offers.JP?.length ? (
                 <div className="mt-6">
                   <h3 className="h-display mb-1 text-lg">🇯🇵 Or import from Japan</h3>
                   <p className="mb-2 text-xs text-soft">{fxNote(r.code)}</p>
-                  <PriceTable f={f} region="JP" placement="japan" view={r.code} />
+                  <PriceTable f={f} region="JP" placement="japan" view={r.code} checkedAt={meta?.updatedAt} />
                 </div>
               ) : null}
             </div>
@@ -295,14 +317,19 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
       {REGIONS.map((r) => {
         const low = lowestOrderable(f.offers[r.code]);
         const alt = low ? paidAlternativeFor(f, r.code, "buybar_alt") : null;
+        const pick = ebay[r.code];
+        const ebayBest = r.code !== "JP" && !!pick && pick.p > 0 && !!low && pick.p < low.p && pick.p >= low.p * 0.75;
+        const buyHref = low ? storeUrl(low.s, low.u) : "";
+        const buyCheckout = !!low && isCheckoutLink(buyHref);
+        const ebayHref = pick ? ebayAffiliateUrl(pick.u, subId(r.code, "buybar", f.jan)) : "";
         return (
           <div key={r.code} className={`rp rp-${r.code}`}>
             <div className="fixed inset-x-0 bottom-0 z-30 flex items-center gap-2 border-t border-line bg-card/95 px-4 py-2 backdrop-blur md:hidden">
               <div className="min-w-0 flex-1">
                 {low ? (
                   <>
-                    <p className="line-clamp-2 text-xs leading-snug text-soft">Cheapest {r.phrase}: {storeName(low.s)}</p>
-                    <p className="h-display text-xl text-pink-deep">{money(low.p, r.code)}</p>
+                    <p className="line-clamp-2 text-xs leading-snug text-soft">Cheapest {r.phrase}: {ebayBest ? "eBay" : storeName(low.s)}</p>
+                    <p className="h-display text-xl text-pink-deep">{ebayBest && pick ? money(pick.p, r.code) : money(low.p, r.code)}</p>
                     {alt && (
                       <PaidAlt
                         className="text-xs"
@@ -319,11 +346,17 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
                   <p className="text-sm text-soft">No store {r.phrase} has it in stock</p>
                 )}
               </div>
-              <EbayButton f={f} region={r.code} pick={ebay[r.code]} placement="buybar_ebay" className="px-3 py-2 text-sm" />
-              {low && (
-                <OutLink href={storeUrl(low.s, low.u)} event={{ source: low.s, region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop bg-buy text-white">
-                  Buy
+              {!ebayBest && <EbayButton f={f} region={r.code} pick={ebay[r.code]} placement="buybar_ebay" className="px-3 py-2 text-sm" />}
+              {ebayBest && pick ? (
+                <OutLink href={ebayHref} event={{ source: "ebay", region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop bg-buy text-white">
+                  Buy on eBay
                 </OutLink>
+              ) : (
+                low && (
+                  <OutLink href={buyHref} event={{ source: low.s, region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop bg-buy text-white">
+                    {buyCheckout ? "Go to checkout" : "Buy"}
+                  </OutLink>
+                )
               )}
             </div>
           </div>
