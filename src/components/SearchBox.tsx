@@ -56,6 +56,7 @@ export function SearchBox({ big = false, autoFocus = false, full = false }: { bi
   const box = useRef<HTMLDivElement>(null);
 
   // On /search, start from ?q= (the form's no-JS fallback lands there).
+  const [focused, setFocused] = useState(false);
   useEffect(() => {
     if (!autoFocus) return;
     const initial = new URLSearchParams(window.location.search).get("q");
@@ -99,7 +100,9 @@ export function SearchBox({ big = false, autoFocus = false, full = false }: { bi
             window.history.replaceState(null, "", allHref);
           }
         }}
-        className={`flex items-center gap-2 rounded-lg border border-line bg-card pl-3 pr-1.5 focus-within:border-soft ${big ? "py-2" : "py-1"}`}
+        // The search bar expands when tapped (DexCompare mobile review, BUG-03): a small bar hid the typed text on a phone.
+        // Focused it grows taller with 16px text, so the whole query stays visible (and iOS does not zoom the page).
+        className={`flex min-h-11 items-center gap-2 rounded-lg border border-line bg-card pl-3 pr-1.5 focus-within:border-soft ${focused ? "py-2.5" : big ? "py-2" : "py-1"}`}
       >
         <span aria-hidden className="text-pink">⌕</span>
         <input
@@ -107,9 +110,11 @@ export function SearchBox({ big = false, autoFocus = false, full = false }: { bi
           value={q}
           autoFocus={autoFocus}
           onFocus={() => {
+            setFocused(true);
             setOpen(true);
             if (!rows) loadIndex().then(setRows);
           }}
+          onBlur={() => setFocused(false)}
           onChange={(e) => {
             setQ(e.target.value);
             setActive(-1);
@@ -123,9 +128,9 @@ export function SearchBox({ big = false, autoFocus = false, full = false }: { bi
           placeholder={big ? "Search a Funko Pop, Labubu or character…" : "Search figure, character, series…"}
           aria-label="Search figures"
           autoComplete="off"
-          className={`min-w-0 flex-1 bg-transparent font-sans text-ink placeholder:text-soft focus:outline-none ${big ? "text-lg" : "text-sm"}`}
+          className={`min-w-0 flex-1 bg-transparent font-sans text-ink placeholder:text-soft focus:outline-none ${big || focused ? "text-base" : "text-sm"}`}
         />
-        <button type="submit" className={`rounded-md bg-buy font-display font-semibold text-white ${big ? "px-5 py-2" : "px-3 py-1 text-sm"}`}>
+        <button type="submit" className={`min-h-11 rounded-md bg-buy font-display font-semibold text-white ${big ? "px-5 py-2" : "px-3 py-1 text-sm"}`}>
           Find
         </button>
       </form>

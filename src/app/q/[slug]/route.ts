@@ -3,7 +3,7 @@
 // from the CDN, never a function. Rows come from priceRows(), the same rows the
 // figure page draws: eBay first, Amazon second, then the stores by price.
 import { REGIONS } from "@/site";
-import { getEbay, getFigure, getFigures, regionsOf } from "@/lib/data";
+import { getEbay, getFigure, getFigures, getMeta, regionsOf } from "@/lib/data";
 import { priceRows } from "@/components/PriceTable";
 import { shareTexts } from "@/lib/share-texts";
 import { fxNote } from "@/lib/fx-note";
@@ -19,10 +19,11 @@ export function GET(_req: Request, { params }: { params: { slug: string } }) {
   if (!f) return new Response("Not found", { status: 404 });
   const ebay = getEbay()[f.jan] ?? {};
   const sold = new Set(regionsOf(f));
-  const rows = Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, sold.has(r.code) ? priceRows(f, r.code, ebay[r.code], "quickview") : null]));
+  const checkedAt = getMeta()?.updatedAt;
+  const rows = Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, sold.has(r.code) ? priceRows(f, r.code, ebay[r.code], "quickview", undefined, checkedAt) : null]));
   // The Japan rows per region: yen converted into that region's currency (lib/fx.ts).
   const japan = f.offers.JP?.length
-    ? Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, { note: fxNote(r.code), rows: priceRows(f, "JP", undefined, "quickview_japan", r.code) }]))
+    ? Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, { note: fxNote(r.code), rows: priceRows(f, "JP", undefined, "quickview_japan", r.code, checkedAt) }]))
     : null;
   // The share messages per region (lib/share-link.ts), written here at build like the rest.
   return Response.json({ slug: f.slug, jan: f.jan, rows, japan, name: f.name, line: f.line, img: f.img, share: shareTexts(f) });

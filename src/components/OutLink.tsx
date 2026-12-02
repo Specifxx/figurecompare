@@ -15,6 +15,7 @@ export function OutLink({
   className = "",
   paid = false,
   event,
+  title,
 }: {
   href: string;
   children: ReactNode;
@@ -22,6 +23,8 @@ export function OutLink({
   /** a link that can earn us a commission: rel sponsored */
   paid?: boolean;
   event: { source: string; region: string; placement: string; jan?: string };
+  /** A hover tooltip (a checkout link says where it goes). */
+  title?: string;
 }) {
   return (
     <a
@@ -29,6 +32,7 @@ export function OutLink({
       target="_blank"
       rel={paid ? "sponsored noopener" : "nofollow noopener"}
       className={className}
+      title={title}
       onClick={() => {
         try {
           track("buy_click", { cart_arm: cartArmNow(),

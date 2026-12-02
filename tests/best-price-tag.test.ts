@@ -25,18 +25,18 @@ const ebay = row({ name: "eBay", pin: "ebay", paid: true, price: null, event: { 
 const brandOf = (r: RowData) => ({ brand: r.event.source });
 const html = (pinned: RowData[], stores: RowData[]) => renderToStaticMarkup(createElement(PriceRows, { pinned, stores }));
 
-test("a plain cheapest store gets the small Best price tag and no highlight", () => {
+test("a plain cheapest store leads the list with the big BEST PRICE badge and no highlight", () => {
   const plain = { plainBest: true, bestHint: bestPriceHint([ebay].map(brandOf)) };
   const out = html([ebay], [row(plain)]);
-  assert.match(out, /Best price/);
+  assert.match(out, /BEST PRICE/);
   assert.doesNotMatch(out, /border-save|bg-save\/5|font-semibold text-save|pr-p text-accent-deep/);
   assert.match(out, /\$10\.00/, "the price stays fully visible");
 });
 
-test("an affiliate cheapest row keeps the full highlight and no plain tag", () => {
+test("an affiliate cheapest row keeps the full highlight and gets the big BEST PRICE badge", () => {
   const out = html([], [row({ paid: true, highlight: true, sub: "Lowest store price" })]);
   assert.match(out, /border-pink shadow-sticker/);
-  assert.doesNotMatch(out, /data-best-tag/);
+  assert.match(out, /BEST PRICE/);
 });
 
 test("the hint shows only when the list has an eBay row, and names only that row", () => {
@@ -47,7 +47,7 @@ test("the hint shows only when the list has an eBay row, and names only that row
   assert.match(withHint, /aria-label="Prices and stock change: also check eBay"/);
   assert.match(withHint, /title="Prices and stock change: also check eBay"/);
   const noHint = html([], [row({ plainBest: true, bestHint: bestPriceHint([].map(brandOf)) })]);
-  assert.match(noHint, /Best price/);
+  assert.match(noHint, /BEST PRICE/);
   assert.doesNotMatch(noHint, /also check|aria-label="Prices/);
   assert.doesNotMatch(withHint, /cheaper/i, "never claims eBay is cheaper");
 });

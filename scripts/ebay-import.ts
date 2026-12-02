@@ -86,8 +86,10 @@ async function main() {
     const items = ((await r.json()) as { itemSummaries?: EbayItem[] }).itemSummaries ?? [];
     const pick = ebayPick(items, f.offers[region] ?? [], region);
     const entry = (data[f.jan] ??= {});
-    if (pick) entry[region] = pick;
-    else delete entry[region];
+    // Owner, 2026-12-02: a search that finds nothing keeps the last price, stamped with the day it was last
+    // checked, rather than an empty row. The listing may have ended; the row says how old its price is.
+    if (pick) entry[region] = { ...pick, at: today };
+    else if (entry[region]) entry[region] = { ...entry[region], at: entry[region].at ?? checked[`${f.jan}:${region}`] ?? today };
     if (!Object.keys(entry).length) delete data[f.jan];
     checked[`${f.jan}:${region}`] = today;
     await new Promise((res) => setTimeout(res, 150));

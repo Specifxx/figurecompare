@@ -1,7 +1,7 @@
 // One region's price table. Stores are in price order (orderable first);
-// marketplaces (eBay, Amazon) sit pinned above them, drawn exactly like a store
-// row (owner, 2026-11-01: "blend in"), labelled, never counted as a store and
-// never the "best price" (family rule: paid rows pinned).
+// marketplaces (eBay, Amazon) are paid rows: PriceRows draws the cheapest row
+// first with a big BEST PRICE badge and the rest of them in a labelled
+// "Sponsored" area below the stores (DexCompare mobile review, 2026-12-02).
 import { REGION_BY_CODE, type RegionCode } from "@/site";
 import { amazonItemUrl, amazonSearchUrl, ebayAffiliateUrl, ebaySearchUrl, ebayShopHost, hljUrl, storePays, storeUrl, subId } from "@/lib/affiliate";
 import { getFx, storeName } from "@/lib/data";
@@ -28,7 +28,8 @@ function vsBest(p: number, bestP: number | undefined): string {
 
 /** One region's rows: eBay first, Amazon second (then HobbyLink Japan on the
  *  Japan table), then the stores in price order. Plain data, so the quick view
- *  (/q/<slug>) draws the same rows as the figure page. */
+ *  (/q/<slug>) draws the same rows as the figure page. PriceRows renders the
+ *  cheapest row first and the other pinned rows in its Sponsored area. */
 const asinCache = new Map<string, AsinFile>();
 const asinsFor = (r: RegionCode) => {
   if (!asinCache.has(r)) asinCache.set(r, readAsins(r));
@@ -38,7 +39,7 @@ const asinsFor = (r: RegionCode) => {
 /** An eBay or Amazon price more than 25% under the cheapest store is a wrong product, never the best price. */
 const BEST_MAX_UNDER_STORES = 0.75;
 
-export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placement = "table", view?: RegionCode): RowsData {
+export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placement = "table", view?: RegionCode, checkedAt?: string): RowsData {
   const offers = f.offers[region] ?? [];
   const r = REGION_BY_CODE[region];
   const best = offers.find((o) => o.st !== "out");
@@ -75,6 +76,8 @@ export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placem
       href: ebayUrl,
       paid: true,
       pin: "ebay",
+      // A stale pick's own last-checked day, so the row reads "In stock as of X" for its own age, not the site's.
+      ...(ebay?.at ? { checkedAt: ebay.at } : {}),
       vote: ebay?.u ?? ebayUrl,
       // Every price row has an Add to cart (owner, 2026-11-17): the search row's line opens this tagged link and says "See today's price".
       ...(region !== "JP" ? { cart: { title: f.name, image: f.img, priceCents: ebay ? ebay.p : 0, currency: r.currency } } : {}),
@@ -114,7 +117,7 @@ export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placem
   const makerName = region === "JP" ? "Good Smile Global" : "Good Smile US";
   // The cheapest row of the table carries the highlight, whichever row it is (owner, 2026-11-18, withdrawing "eBay and Amazon are never the
   // best price"): a priced eBay or Amazon row strictly under the cheapest in-stock store, but never more than 25% under it (that is a
-  // wrong product, not a deal). Not in the Japan table (converted yen). Row order is unchanged: eBay, Amazon, then the stores.
+  // wrong product, not a deal). Not in the Japan table (converted yen). PriceRows renders that row first, with a big BEST PRICE badge.
   const winner = best && region !== "JP" && !convert
     ? pinned
         .filter((p) => (p.event?.source === "ebay" || p.event?.source === "amazon") && p.status === "in" && (p.cart?.priceCents ?? 0) > 0)
@@ -168,10 +171,11 @@ export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placem
         event: { source: "amazon", region, placement: "check_amazon", jan: f.jan },
       });
   }
-  // Owner, 2026-11-17: every affiliated row at the top by price, then the cheapest plain store, then the rest (lib/row-order.ts).
-  return { ...orderRows(pinned, stores) };
+  // Owner, 2026-12-02 (DexCompare mobile review): the cheapest row first, the paid rows in a labelled Sponsored area
+  // below the stores (lib/row-order.ts); the stores stay cheapest first and a paid store no longer jumps the queue.
+  return { ...orderRows(pinned, stores), checkedAt };
 }
 
-export function PriceTable({ f, region, ebay, placement = "table", view }: { f: Figure; region: RegionCode; ebay?: EbayPick; placement?: string; view?: RegionCode }) {
-  return <PriceRows {...priceRows(f, region, ebay, placement, view)} />;
+export function PriceTable({ f, region, ebay, placement = "table", view, checkedAt }: { f: Figure; region: RegionCode; ebay?: EbayPick; placement?: string; view?: RegionCode; checkedAt?: string }) {
+  return <PriceRows {...priceRows(f, region, ebay, placement, view, checkedAt)} />;
 }
