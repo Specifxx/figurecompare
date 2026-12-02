@@ -272,6 +272,9 @@ export const STORES: Store[] = [
   { id: "balancegamingfl", name: "Balance Gaming FL", region: "US", base: "https://balancegamingfl.com", platform: "shopify", collections: ["all"] },
   { id: "peeblescomicsandgames", name: "Peebles Comics & Games", region: "UK", base: "https://peeblescomicsandgames.co.uk", platform: "shopify", collections: ["all"] },
   { id: "thegeekinme", name: "The Geek In Me", region: "UK", base: "https://www.thegeekinme.co.uk", platform: "shopify", collections: ["all"] },
+  // Pop Mart specialists, round 6 probe (2026-12-01): Pop Mart's own regional shops are not Shopify and are not read.
+  { id: "labubuau", name: "Labubu Australia", region: "AU", base: "https://labubu.com.au", platform: "shopify", collections: ["all"] },
+  { id: "toyqube", name: "ToyQube", region: "US", base: "https://www.toyqube.com", platform: "shopify", collections: ["all"] },
 ];
 
 export const STORE_BY_ID: Record<string, Store> = Object.fromEntries(STORES.map((s) => [s.id, s]));

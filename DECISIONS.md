@@ -1555,3 +1555,13 @@ overrides the earlier note that the trend agent skips Pop Mart. It is a pivot of
 - **Page copy**: home title "Funko Pop, Pop Mart & Labubu: Cheapest Price | FigureCompare"; the home, footer, search, about and
   list-your-store copy name the new lines and the UPC/EAN rule.
 - First import runs from the daily workflow; counts and the store list are reported then.
+
+## 2026-12-01 (later) — Pop Mart coverage: what real store data allows
+
+Bill: "please chase Pop Mart coverage, including Labubu, from real store data only". After the first import Pop Mart had 10 products (Funko
+400). Cause: shops rarely print a barcode for a blind box in their list feed, and the shared barcode-lookup budget (2,400 a run) was spent
+on Funko's unbarcoded Pops first. Fixes: Pop Mart gets its own pool of 1,200 product-page barcode lookups a run
+(`POP_MART_LOOKUPS_PER_RUN`), so every Pop Mart title in any store is looked up first and the barcode is cached for good; two Pop Mart
+specialists from the round 6 probe are added (Labubu Australia, ToyQube). Pop Mart's own regional shops (au., uk., sg., nz. and
+popmart.com/<country>) are not Shopify and answered the probe with nothing readable; they are not scraped. Matching stays barcode-only;
+a title match for Pop Mart would be the owner's call (as BigBadToyStore's and Gamersheek's were).
