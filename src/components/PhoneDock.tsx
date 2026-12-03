@@ -41,7 +41,15 @@ function dismissedThisVisit(): boolean {
   }
 }
 
-export function PhoneDock({ byRegion }: { byRegion: Record<string, ReactNode[]> }) {
+/** OFF since 2026-12-03 (owner: "remove any of the other ads that aren't getting clicks"): under the bar of 2 clicks per 100 viewers or A$20 a week outside a sale. DECISIONS.md, 2026-12-03. */
+export const PHONE_DOCK_ON = false;
+
+export function PhoneDock(props: { byRegion: Record<string, ReactNode[]> }) {
+  if (!PHONE_DOCK_ON) return null;
+  return <PhoneDockOn {...props} />;
+}
+
+function PhoneDockOn({ byRegion }: { byRegion: Record<string, ReactNode[]> }) {
   const [region, setRegion] = useState<string | null>(null);
   const [armed, setArmed] = useState(false);
   useEffect(() => {
