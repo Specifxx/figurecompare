@@ -32,7 +32,7 @@ const LUCKY = /\b(lucky\s*bag|mystery\s*(box|bag)|blind\s*box|random)\b/i;
 // Funko and Pop Mart products that are not a figure: pins, tees, keychains, pens, plush, bags, Pocket and Bitty Pop, cases and
 // protectors. A bundle or a "whole set" of blind boxes is the BUNDLE rule (store-made groupings never carry one product's barcode).
 const NOT_COLLECTIBLE =
-  /\b(pocket\s*pop|bitty\s*pop|pop!?\s*(pins?|tees?|pens?|pez|stickers?|ornaments?|clothing|apparel)|funko\s*(soda|snaps|pint|pop!?\s*(?:keychain))|(pop|figure)\s*(protector|case|stack|shield)s?|protectors?|hoodie|sweater|backpack|handbag|wallet|lanyard|phone\s*case|earbuds?|charm|pendant|mini\s*bag|puzzle|candle|mug|pajamas?|socks?)\b/i;
+  /\b(pocket\s*pop|bitty\s*pop|pop!?\s*(pins?|tees?|pens?|pez|stickers?|ornaments?|clothing|apparel)|funko\s*(soda|snaps|pint|pop!?\s*(?:keychain))|(pop|figure)\s*(protector|case|stack|shield)s?|protectors?|hoodie|sweater|backpack|handbag|wallet|lanyard|phone\s*case|earbuds?|charm|pendant|mini\s*bag|display\s*(container|case|box\s*for)|lighted\s*display|puzzle|candle|mug|pajamas?|socks?)\b/i;
 const LUCKY_BAG = /\b(lucky\s*(bag|box)|grab\s*bag|mystery\s*bag|surprise\s*bag|goodie\s*bag)\b/i;
 const PREORDER = /\b(pre-?order|preorder|p\/o|coming\s*soon|reservation|backorder)\b|【予約】|予約/i;
 
