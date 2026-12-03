@@ -1565,3 +1565,10 @@ on Funko's unbarcoded Pops first. Fixes: Pop Mart gets its own pool of 1,200 pro
 specialists from the round 6 probe are added (Labubu Australia, ToyQube). Pop Mart's own regional shops (au., uk., sg., nz. and
 popmart.com/<country>) are not Shopify and answered the probe with nothing readable; they are not scraped. Matching stays barcode-only;
 a title match for Pop Mart would be the owner's call (as BigBadToyStore's and Gamersheek's were).
+
+## 2026-12-03: Christmas colours on the sale bar and deal pop-up
+
+Owner, 3 Dec: Black Friday is over, so the deal pop-up drops the black and yellow for Christmas colours: white card, green
+top edge, red "Merry Christmas" chip, light-blue tiles, green link. Words, links, Ad labels and the one-prompt rule are
+unchanged. Released urgently on the owner's say-so (its first urgent build was superseded by the weekly data commit, so
+this entry carries the release).
