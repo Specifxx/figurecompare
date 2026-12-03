@@ -39,6 +39,7 @@ test("Funko and Pop Mart refusals: what is not one figure", () => {
   no("Labubu Whole Set of 12 Blind Boxes", "bundle");
   no("Funko Pop! Lucky Bag", "lucky-bag");
   no("POP MART Labubu Plush Pendant Blind Bag Charm", "accessory");
+  no("Pop Mart 100% Assemblable Lighted Display Container", "accessory");
   // a blind box IS the Pop Mart product
   assert.ok(!("refused" in readTitle("POP MART Labubu The Monsters Exciting Macaron Vinyl Face Blind Box")));
   assert.ok(!("refused" in readTitle("Pop Mart Crybaby Sad Club Series Blind Box (Random)")));
