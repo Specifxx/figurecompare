@@ -43,6 +43,8 @@ export function Footer({ updated }: { updated?: string | null }) {
             <li><Link prefetch={false} href="/privacy" className="hover:text-pink-deep">Privacy</Link></li>
             <li><Link prefetch={false} href="/terms" className="hover:text-pink-deep">Terms</Link></li>
             <li><Link prefetch={false} href="/contact" className="hover:text-pink-deep">Contact us</Link></li>
+            {/* Suggest a store (owner, 2026-12-04: "make sure suggest a store is visible"). */}
+            <li><Link prefetch={false} href="/stores#suggest" className="hover:text-pink-deep">Suggest a store</Link></li>
             <li><Link prefetch={false} href="/how-we-pick-stores" className="hover:text-pink-deep">How we pick stores</Link></li>
             <li><a href={`mailto:${SITE.email}`} className="hover:text-pink-deep">{SITE.email}</a></li>
             {/* No sister-site list (owner, 2026-11-03), and since 2026-11-08 no link to another of our domains on every
