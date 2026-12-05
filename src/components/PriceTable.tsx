@@ -1,7 +1,7 @@
 // One region's price table. Stores are in price order (orderable first);
 // marketplaces (eBay, Amazon) are paid rows: PriceRows draws the cheapest row
-// first with a big BEST PRICE badge and the rest of them in a labelled
-// "Sponsored" area below the stores (DexCompare mobile review, 2026-12-02).
+// first with a big BEST PRICE badge and the rest of them at the top of the
+// same list as ordinary rows (DexCompare mobile review, 2026-12-02; owner 2026-12-05).
 import { REGION_BY_CODE, type RegionCode } from "@/site";
 import { amazonItemUrl, amazonSearchUrl, ebayAffiliateUrl, ebaySearchUrl, ebayShopHost, hljUrl, storePays, storeUrl, subId } from "@/lib/affiliate";
 import { getFx, storeName } from "@/lib/data";
@@ -29,7 +29,7 @@ function vsBest(p: number, bestP: number | undefined): string {
 /** One region's rows: eBay first, Amazon second (then HobbyLink Japan on the
  *  Japan table), then the stores in price order. Plain data, so the quick view
  *  (/q/<slug>) draws the same rows as the figure page. PriceRows renders the
- *  cheapest row first and the other pinned rows in its Sponsored area. */
+ *  cheapest row first and the other pinned rows right after it, at the top. */
 const asinCache = new Map<string, AsinFile>();
 const asinsFor = (r: RegionCode) => {
   if (!asinCache.has(r)) asinCache.set(r, readAsins(r));
@@ -171,8 +171,8 @@ export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placem
         event: { source: "amazon", region, placement: "check_amazon", jan: f.jan },
       });
   }
-  // Owner, 2026-12-02 (DexCompare mobile review): the cheapest row first, the paid rows in a labelled Sponsored area
-  // below the stores (lib/row-order.ts); the stores stay cheapest first and a paid store no longer jumps the queue.
+  // Owner, 2026-12-02 (DexCompare mobile review): the cheapest row first, the paid rows at the top of the same list
+  // (lib/row-order.ts, owner 2026-12-05); the stores stay cheapest first and a paid store no longer jumps the queue.
   return { ...orderRows(pinned, stores), checkedAt };
 }
 

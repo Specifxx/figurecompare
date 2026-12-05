@@ -1,8 +1,7 @@
 // Price-row order (owner, 2026-12-02, DexCompare mobile review, BUG-02/BUG-05):
-// the cheapest row first, and the paid marketplace rows in a labelled
-// "Sponsored" area below the stores (PriceRows.tsx does that split). Paid
-// stores no longer jump the queue: they stay in the store list, cheapest
-// first, like every other store. Identical in every site's repo
+// the cheapest row first, then the paid marketplace rows at the top of the same
+// list as ordinary rows (PriceRows.tsx, owner 2026-12-05). Paid stores no
+// longer jump the queue: they stay in the store list, cheapest first. Identical in every site's repo
 // (tests/row-order.test.ts).
 export interface OrderRow {
   paid: boolean;
