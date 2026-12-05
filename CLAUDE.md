@@ -75,8 +75,9 @@ Previews build only with `[preview]`, when the owner asks. `claude/*` branches n
 
 - Affiliate tags are added at build (`src/lib/affiliate.ts`): `figure-<region>-<placement>-<jan>` in EPN `customid`
   and Amazon `ascsubtag`; stores get `utm_source=figurecompare.com`.
-- eBay and Amazon rows are pinned above the stores, labelled "Ad"/"Paid link", rel sponsored, never counted as a
-  store and never "the cheapest". Commission never decides order.
+- eBay and Amazon rows sit at the top of the price list, labelled "Ad"/"Paid link", rel sponsored, never counted as a
+  store and never "the cheapest". Commission never decides order. Owner, 2026-12-05: paid rows blend in as ordinary price
+  rows at the top; only the Best price tag and a small Ad tag remain; no coloured or larger pinned rows.
 - eBay listings come only from `scripts/ebay-import.ts` in GitHub Actions (Browse API by GTIN, new, Buy It Now,
   never from CN/HK sellers, 60%–300% of the store median, no row without a store reference). The keys are GitHub
   secrets only, never Vercel. The keyset is shared with WargameCompare (5,000 calls a day, 2,500 each; owner,
