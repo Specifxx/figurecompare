@@ -1,9 +1,9 @@
 // The rows of a price table, shared by the figure page and the quick view.
 // DexCompare mobile review (owner, 2026-12-02): the cheapest row is first,
-// whoever it is — a store, eBay or Amazon — with a big BEST PRICE badge; the
-// other stores follow cheapest first; the paid marketplace rows that are not
-// the cheapest sit in a clearly labelled "Sponsored" area below the stores,
-// never above them and never counted as a store.
+// whoever it is — a store, eBay or Amazon — with a big BEST PRICE badge. Owner,
+// 2026-12-05: every other paid row (eBay, Amazon, partner links) sits at the top
+// of the same list as an ordinary row, with a small "Paid link" tag, and the
+// stores follow cheapest first. Paid rows are never counted as a store.
 import type { Offer } from "@/lib/types";
 import { OutLink } from "./OutLink";
 import { AMAZON_PRICE_DISCLAIMER, AmazonPrice } from "./AmazonPrice";
@@ -64,11 +64,12 @@ export interface RowsData {
 }
 
 export function PriceRows({ pinned, stores, checkedAt }: RowsData) {
-  // The cheapest row overall leads the list: a pinned eBay/Amazon winner first, else the cheapest store (highlight or plainBest).
-  // Everything else pinned is a paid marketplace row and goes in the Sponsored area below the stores.
+  // Owner, 2026-12-05 (every site: paid rows at the top): the cheapest row overall leads (a pinned eBay/Amazon winner first, else the
+  // cheapest store: highlight or plainBest). The other paid rows (eBay, Amazon, TCGplayer, partner codes) follow it at the top of the
+  // same list, styled like a store row, and the stores keep their own price order below. No Sponsored box, no block under the stores.
   const best = pinned.find((r) => r.highlight) ?? stores.find((r) => r.highlight || r.plainBest) ?? null;
   const restStores = stores.filter((r) => r !== best);
-  const sponsored = pinned.filter((r) => r !== best);
+  const paidRows = pinned.filter((r) => r !== best);
   return (
     <div className="space-y-2">
       {stores.length > 0 && (
@@ -76,23 +77,18 @@ export function PriceRows({ pinned, stores, checkedAt }: RowsData) {
       )}
       {best && <Row {...best} best checkedAt={best.checkedAt ?? checkedAt} />}
       <ol className="space-y-2">
+        {paidRows.map((r) => (
+          <li key={`paid-${r.event.source}`}>
+            <Row {...r} checkedAt={r.checkedAt ?? checkedAt} />
+          </li>
+        ))}
         {restStores.map((r) => (
           <li key={r.event.source}>
             <Row {...r} checkedAt={r.checkedAt ?? checkedAt} />
           </li>
         ))}
       </ol>
-      {sponsored.length > 0 && (
-        <div className="space-y-2" aria-label="Sponsored">
-          <p className="px-1 pt-1 text-xs font-bold uppercase tracking-wide text-soft">
-            Sponsored <span className="font-normal normal-case tracking-normal">· paid links: we may earn a commission, and they never decide the order above</span>
-          </p>
-          {sponsored.map((r) => (
-            <Row key={r.event.source} {...r} checkedAt={r.checkedAt ?? checkedAt} />
-          ))}
-          {sponsored.some((r) => r.live) && <p className="px-1 text-xs text-soft">* Amazon price: {AMAZON_PRICE_DISCLAIMER}</p>}
-        </div>
-      )}
+      {pinned.some((r) => r.live) && <p className="px-1 text-xs text-soft">* Amazon price: {AMAZON_PRICE_DISCLAIMER}</p>}
     </div>
   );
 }

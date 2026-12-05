@@ -1,5 +1,5 @@
 // DexCompare mobile review (owner, 2026-12-02): the cheapest row leads with a big BEST PRICE badge, paid rows sit
-// in a labelled Sponsored area below the stores, a checkout link says "Go to checkout", and stock reads "In stock
+// at the top of the same list (owner, 2026-12-05; no Sponsored box), a checkout link says "Go to checkout", and stock reads "In stock
 // as of X", never a bare "In stock".
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -24,7 +24,7 @@ const row = (over: Partial<RowData>): RowData => ({
 const html = (pinned: RowData[], stores: RowData[], checkedAt?: string) =>
   renderToStaticMarkup(createElement(PriceRows, { pinned, stores, checkedAt }));
 
-test("the cheapest row leads, the other stores follow, and the paid rows sit in a labelled Sponsored area below them", () => {
+test("the cheapest row leads, the paid rows follow it at the top, then the stores cheapest first; no Sponsored box", () => {
   const ebay = row({ name: "eBay", pin: "ebay", paid: true, price: "$50.00", event: { source: "ebay", region: "US", placement: "table_pinned" } });
   const cheap = row({ name: "Cheap Store", price: "$30.00", highlight: true, event: { source: "cheap", region: "US", placement: "table" } });
   const dear = row({ name: "Dear Store", price: "$40.00", event: { source: "dear", region: "US", placement: "table" } });
@@ -32,9 +32,9 @@ test("the cheapest row leads, the other stores follow, and the paid rows sit in 
   assert.match(out, /BEST PRICE/);
   assert.ok(out.indexOf("Cheap Store") < out.indexOf("Dear Store"), "cheapest store first");
   // The sort caption above the rows also names eBay ("eBay shows its delivered price"), so the paid row is found
-  // by its last occurrence, after the Sponsored label.
-  assert.ok(out.indexOf("Dear Store") < out.indexOf('aria-label="Sponsored"'), "stores before the Sponsored rows");
-  assert.ok(out.indexOf("Sponsored") < out.lastIndexOf("eBay"), "the Sponsored label heads the paid rows");
+  // by its last occurrence: it sits before the stores in the same list (owner, 2026-12-05).
+  assert.doesNotMatch(out, /aria-label="Sponsored"/);
+  assert.ok(out.lastIndexOf("eBay") < out.indexOf("Dear Store"), "the paid row comes before the other stores");
 });
 
 test("a checkout link says Go to checkout on its button; a product link still says Buy", () => {
