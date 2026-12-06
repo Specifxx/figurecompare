@@ -6,6 +6,7 @@ import { REGIONS } from "@/site";
 import { getEbay, getFigure, getFigures, getMeta, regionsOf } from "@/lib/data";
 import { priceRows } from "@/components/PriceTable";
 import { shareTexts } from "@/lib/share-texts";
+import { ebayAffiliateUrl, subId } from "@/lib/affiliate";
 import { fxNote } from "@/lib/fx-note";
 
 export const dynamic = "force-static";
@@ -21,10 +22,16 @@ export function GET(_req: Request, { params }: { params: { slug: string } }) {
   const sold = new Set(regionsOf(f));
   const checkedAt = getMeta()?.updatedAt;
   const rows = Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, sold.has(r.code) ? priceRows(f, r.code, ebay[r.code], "quickview", undefined, checkedAt) : null]));
+  // The eBay ad tiles (owner, 2026-12-06: the RiftCompare quick view's boxed listing, labelled Ad): each region's picked eBay
+  // listing with its photo, the same pick the eBay row shows. No eBay call; a region without a photo has no tile.
+  const tiles = Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => {
+    const pick = ebay[r.code];
+    return [r.code, sold.has(r.code) && pick?.img ? { u: ebayAffiliateUrl(pick.u, subId(r.code, "quickview_tile", f.jan)), p: pick.p, sh: pick.sh ?? 0, t: pick.t, img: pick.img } : null];
+  }));
   // The Japan rows per region: yen converted into that region's currency (lib/fx.ts).
   const japan = f.offers.JP?.length
     ? Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, { note: fxNote(r.code), rows: priceRows(f, "JP", undefined, "quickview_japan", r.code, checkedAt) }]))
     : null;
   // The share messages per region (lib/share-link.ts), written here at build like the rest.
-  return Response.json({ slug: f.slug, jan: f.jan, rows, japan, name: f.name, line: f.line, img: f.img, share: shareTexts(f) });
+  return Response.json({ slug: f.slug, jan: f.jan, rows, tiles, japan, name: f.name, line: f.line, img: f.img, share: shareTexts(f) });
 }
