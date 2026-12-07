@@ -105,19 +105,21 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
         <span className="text-ink">{f.name}</span>
       </nav>
 
-      <section className="grid grid-cols-1 gap-6 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-        <div className="relative">
-          <div className="sticker relative mx-auto max-w-[15rem] overflow-hidden bg-white sm:max-w-sm md:max-w-none">
-            <FigureImage src={f.img} alt={f.name} line={f.line} eager className="relative aspect-square w-full object-contain p-4 sm:p-6" />
+      {/* Phones (2026-12-07): the photo is a small plate beside the name (floated), so the name, the price and the buy button
+          are on the first screen; from md the two columns as before. */}
+      <section className="flow-root md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-6">
+        <div className="relative float-left mb-2 mr-3 w-28 md:float-none md:m-0 md:w-auto">
+          <div className="sticker relative overflow-hidden bg-white">
+            <FigureImage src={f.img} alt={f.name} line={f.line} eager className="relative aspect-square w-full object-contain p-1.5 md:p-6" />
           </div>
-          <p className="mt-2 text-center text-xs text-soft">Photo from a store listing.</p>
+          <p className="mt-2 hidden text-center text-xs text-soft md:block">Photo from a store listing.</p>
         </div>
 
         <div>
           <div className="flex flex-wrap gap-1.5">
             <span className="chip bg-ink text-bg">{line.name}{f.number ? ` No. ${f.number}` : ""}</span>
-            <span className="chip border border-line bg-card text-soft">{line.maker}</span>
-            <span className="chip border border-line bg-card text-soft">{bc.name} {bc.code}</span>
+            <span className="chip hidden border border-line bg-card text-soft sm:inline-flex">{line.maker}</span>
+            <span className="chip hidden border border-line bg-card text-soft sm:inline-flex">{bc.name} {bc.code}</span>
             {seriesOf(f).map((x) => (
               <Link prefetch={false} key={x.slug} href={`/series/${x.slug}`} className="chip border border-line bg-card text-ink hover:border-pink">
                 {x.name}
@@ -129,7 +131,8 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
               </Link>
             ))}
           </div>
-          <h1 className="h-display mt-2 text-3xl leading-tight sm:text-4xl">{f.name} price</h1>
+          <h1 className="h-display mt-2 text-xl leading-tight sm:text-3xl md:text-4xl">{f.name} price</h1>
+          <div className="clear-left md:hidden" />
           <ShareButton title={f.name} path={`/figure/${f.slug}`} texts={shareTexts(f)} className="mt-3" />
 
           {regions.length > 1 && (
@@ -324,12 +327,14 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
         const ebayHref = pick ? ebayAffiliateUrl(pick.u, subId(r.code, "buybar", f.jan)) : "";
         return (
           <div key={r.code} className={`rp rp-${r.code}`}>
-            <div className="fixed inset-x-0 bottom-0 z-30 flex items-center gap-2 border-t border-line bg-card/95 px-4 py-2 backdrop-blur md:hidden">
-              <div className="min-w-0 flex-1">
+            {/* data-buybar: the phone bottom nav yields to it (BottomNav.tsx); without it the nav sat on top of this bar (2026-12-07). */}
+            <div data-buybar className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-end gap-2 border-t border-line bg-card/95 px-3 py-2 backdrop-blur md:hidden">
+              {/* One line each, nothing squeezed: the price steps aside on the narrowest phones so both buttons always fit. */}
+              <div className="min-w-0 flex-1 max-[359px]:hidden">
                 {low ? (
                   <>
-                    <p className="line-clamp-2 text-xs leading-snug text-soft">Cheapest {r.phrase}: {ebayBest ? "eBay" : storeName(low.s)}</p>
-                    <p className="h-display text-xl text-pink-deep">{ebayBest && pick ? money(pick.p, r.code) : money(low.p, r.code)}</p>
+                    <p className="truncate text-xs leading-snug text-soft">{ebayBest ? "eBay" : storeName(low.s)}</p>
+                    <p className="h-display whitespace-nowrap text-base text-pink-deep">{ebayBest && pick ? money(pick.p, r.code) : money(low.p, r.code)}</p>
                     {alt && (
                       <PaidAlt
                         className="text-xs"
@@ -346,14 +351,14 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
                   <p className="text-sm text-soft">No store {r.phrase} has it in stock</p>
                 )}
               </div>
-              {!ebayBest && <EbayButton f={f} region={r.code} pick={ebay[r.code]} placement="buybar_ebay" className="px-3 py-2 text-sm" />}
+              {!ebayBest && <EbayButton f={f} region={r.code} pick={ebay[r.code]} placement="buybar_ebay" className="shrink-0 whitespace-nowrap px-2 py-2 text-[11px]" />}
               {ebayBest && pick ? (
-                <OutLink href={ebayHref} event={{ source: "ebay", region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop bg-buy text-white">
+                <OutLink href={ebayHref} event={{ source: "ebay", region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop shrink-0 whitespace-nowrap bg-buy text-white">
                   Buy on eBay
                 </OutLink>
               ) : (
                 low && (
-                  <OutLink href={buyHref} event={{ source: low.s, region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop bg-buy text-white">
+                  <OutLink href={buyHref} event={{ source: low.s, region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop shrink-0 whitespace-nowrap bg-buy px-3 text-sm text-white">
                     {buyCheckout ? "Go to checkout" : "Buy"}
                   </OutLink>
                 )

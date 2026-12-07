@@ -61,10 +61,10 @@ export default function Home() {
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-pink">
             Collectibles price check
           </p>
-          <h1 className="h-display max-w-3xl text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">
+          <h1 className="h-display max-w-3xl text-3xl leading-[1.08] sm:text-5xl sm:leading-[1.05] lg:text-6xl">
             Find the <span className="text-pink">lowest price</span> for any Funko Pop, Pop Mart or anime figure
           </h1>
-          <p className="mt-3 max-w-2xl text-base text-soft sm:mt-4 sm:text-lg">
+          <p className="mt-3 max-w-2xl text-sm text-soft sm:mt-4 sm:text-lg">
             Funko Pop, Pop Mart (Labubu, Skullpanda, Crybaby) and anime figure prices from {stores || "real"} collectible stores, matched by the barcode on the box and checked every day.
           </p>
           <div className="hidden sm:block"><RegionChips className="mt-6" /></div>
