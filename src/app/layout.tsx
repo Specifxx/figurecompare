@@ -12,11 +12,9 @@ import { ACTIVE_REGIONS } from "@/lib/regions";
 import { Header } from "@/components/Header";
 import { HolidayStrip } from "@/components/HolidayStrip";
 import { Footer } from "@/components/Footer";
-import { SideNav } from "@/components/SideNav";
 import { QuickView } from "@/components/QuickView";
 import { RateCard } from "@/components/site-reviews/RateCard";
 import { DealsPopup } from "@/components/DealsPopup";
-import { EbayNavBox } from "@/components/EbayStrip";
 import { headerMenus, navGroups } from "@/lib/nav";
 import { menuFacts } from "@/lib/menu-facts";
 import { liveSeries } from "@/lib/series";
@@ -76,9 +74,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <Header groups={groups} menus={headerMenus(groups, menuFacts())} />
         <HolidayStrip />
-        {/* From xl the left side of a wide screen is the sidebar; the pages keep their own width. */}
+        {/* No left sidebar (owner, 2026-12-06: "top navigation only"): the header's menus carry every section. */}
         <div className="mx-auto flex max-w-[1440px]">
-          <SideNav groups={groups} footer={<EbayNavBox placement="sidebar" />} />
           <main id="main" className="min-w-0 flex-1">
             {children}
           </main>

@@ -1603,3 +1603,17 @@ shown to everyone, Premium included.
 ## 2026-12-05, owner (Bill): paid rows blend in as ordinary price rows at the top
 
 Owner: paid rows blend in as ordinary price rows at the top; only the Best price tag and a small Ad tag remain; no coloured or larger pinned rows. Pinned eBay, Amazon and TCGplayer rows use the same row size, price size and button as a store row. The "Best price" tag marks the cheapest row; "Ad" or "Paid link" is fine print.
+
+## 2026-12-07: No left sidebar; phone figure page shows the name, price and a working buy bar first
+
+Owner (2026-12-06, and the 7 Dec ask to bring every non-flagship site to RiftCompare's and DexCompare's simplicity): "top
+navigation only (no sidebar) … nothing clunky or hard to use".
+
+- The left sidebar (`SideNav.tsx`) is no longer mounted (`layout.tsx`); the header menus (from lg) and the phone menu carry
+  the same groups. Its eBay box (placement `sidebar`) goes with it; the gutter ad cards and the menu's eBay box stay.
+- Phone figure page: the photo is a small plate floated beside the name (it filled the first screen before), the maker and
+  barcode chips show from sm, so the cheapest price is on the first screen. From md nothing changes.
+- The phone buy bar now carries `data-buybar`, so the bottom nav yields to it (as on KaeYoung and ScentCompare). Before, the
+  nav pill sat on top of the bar and hid the price and both buttons. The bar is one line each: store, price, the eBay button
+  (Ad), the buy button; nothing wraps under the buttons.
+- Phone home: a smaller headline and sentence, so the first shelf starts sooner.
