@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "site": "figurecompare.com",
+ "at": "2026-12-08T23:49:13.634Z",
+ "overall": "warn",
+ "checks": [
+  {
+   "name": "Live site",
+   "status": "ok",
+   "detail": "HTTP 200"
+  },
+  {
+   "name": "Search index",
+   "status": "ok",
+   "detail": "3424 figures live"
+  },
+  {
+   "name": "Daily price import",
+   "status": "ok",
+   "detail": "26.9h old"
+  },
+  {
+   "name": "Store imports",
+   "status": "warn",
+   "detail": "n4ytcg: https://n4ytcg.com/collections/figures/products.json?limit=250&page=1&country=US: HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" conten; bigbadtoystore: https://www.bigbadtoystore.com/sitemap-index.xml: HTTP 403; hlj: only 768 products seen (expected 1000+): its paging may have changed"
+  },
+  {
+   "name": "Catalogue",
+   "status": "ok",
+   "detail": "3424 figures"
+  },
+  {
+   "name": "Data size",
+   "status": "ok",
+   "detail": "7.0 MB"
+  },
+  {
+   "name": "Family feed (sister sites)",
+   "status": "ok",
+   "detail": "26.7h old"
+  },
+  {
+   "name": "Yen exchange rates",
+   "status": "ok",
+   "detail": "ECB 2026-12-07"
+  },
+  {
+   "name": "Amazon ASINs",
+   "status": "ok",
+   "detail": "US 1271 ASINs (1409 waiting); UK 762 ASINs (1122 waiting); CA 0 ASINs (2996 waiting); EU 0 ASINs (2554 waiting); AU 0 ASINs (2089 waiting)"
+  },
+  {
+   "name": "eBay listings",
+   "status": "ok",
+   "detail": "2500/2500 calls on 2026-12-07"
+  }
+ ]
+}
