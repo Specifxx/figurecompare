@@ -7,12 +7,28 @@ import path from "node:path";
 import { STORES } from "@/content/stores";
 import type { Meta } from "@/lib/types";
 import { readAsinStatus, type AsinStatus } from "@/lib/amazon-asins";
+import { HYPE_SEEDS } from "@/content/hype-seed";
+import { seedLive, HYPE_LIST_DAYS, type HypeFile, type HypeSeed } from "@/lib/hype-score";
 import type { RegionCode } from "@/site";
 
 type Status = "ok" | "warn" | "fail";
 type Result = { name: string; status: Status; detail: string };
 const site = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/$/, "");
 const DATA = path.join(process.cwd(), "data/public");
+
+/** What is hot now (lib/hype-score.ts): the shops' best-seller lists the weekly import reads, and the dated seed. Amber at worst:
+ *  without either the home page loses its "Hot right now" shelf and the line hubs fall back to their stocking order. */
+export function judgeHype(file: HypeFile | null, seeds: readonly Pick<HypeSeed, "seen">[], day: string): Omit<Result, "name"> {
+  const fresh = Object.values(file?.lists ?? {}).filter((l) => {
+    const d = (Date.parse(day) - Date.parse(l.at)) / 86_400_000;
+    return d >= -1 && d <= HYPE_LIST_DAYS;
+  }).length;
+  const live = seeds.filter((s) => seedLive(s, day)).length;
+  const detail = `${fresh} stores' best-seller lists in use, ${live} live seeds`;
+  if (fresh) return { status: "ok", detail };
+  if (live) return { status: "warn", detail: `${detail}: the import read no best-seller list (its log lines start "hype:"); the seed alone decides what is hot` };
+  return { status: "warn", detail: "no best-seller list and no live seed: nothing is marked hot. Refresh src/content/hype-seed.ts and read the import's hype lines" };
+}
 
 async function check(name: string, fn: () => Promise<Omit<Result, "name">> | Omit<Result, "name">): Promise<Result> {
   try {
@@ -115,6 +131,10 @@ async function main() {
       const fx = JSON.parse(fs.readFileSync(f, "utf8")) as { at: string; date: string };
       const age = (Date.now() - Date.parse(fx.at)) / 86_400_000;
       return age > 8 ? { status: "warn", detail: `rates fetched ${age.toFixed(1)} days ago (ECB ${fx.date}); after 7 the Japan table falls back to yen` } : { status: "ok", detail: `ECB ${fx.date}` };
+    }),
+    check("Hype lists", () => {
+      const f = path.join(DATA, "hype.json");
+      return judgeHype(fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")) as HypeFile) : null, HYPE_SEEDS, new Date().toISOString().slice(0, 10));
     }),
     check("Amazon ASINs", () => judgeAmazon(Object.fromEntries((["US", "UK", "CA", "EU", "AU"] as RegionCode[]).map((r) => [r, readAsinStatus(r)])))),
     check("eBay listings", () => {

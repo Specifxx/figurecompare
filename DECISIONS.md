@@ -1657,3 +1657,16 @@ FigureCompare a small Amazon API share for Funko Pop and Pop Mart?" answered "Ye
 - **Amazon** (`lib/amazon-share.ts`): Funko Pop and Pop Mart only, US only: 450 searchItems a weekly import (about one per product
   the first time, barcode-matched as before), 30 getItems a build (300 products). Before this the share was 0 (2026-11-19). The
   ASINs already found for the figure lines stay on file but are not priced.
+
+## 2026-12-09: Review of the lighter pages and the hot shelf (Fable review)
+
+Read after both merged. Built against the committed data: no dock tile in any page, a figure page is 397 KB at the median (540 KB
+live before), search 144 KB (273 KB). The home page is still 894 KB uncompressed (63 KB gzipped): every region's shelves are in the
+HTML. Hype reaches only the home shelf and the line hubs; the Amazon share cannot be raised by a variable.
+
+- Added the ops check "Hype lists" (`judgeHype`, amber at worst), which the port from KaeYoung left out: with no best-seller list
+  read, the seed alone decides what is hot, and the owner would not have known.
+- Known and left: until the first weekly import writes `hype.json` the shelf is the seed alone (seven of its eight US tiles are
+  KPop Demon Hunters). An Amazon price shows for 24 hours after a build and the site builds once a week, so the Amazon share buys
+  one day of prices in seven unless releases become daily (the owner's call).
+
