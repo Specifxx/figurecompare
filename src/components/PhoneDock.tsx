@@ -41,8 +41,8 @@ function dismissedThisVisit(): boolean {
   }
 }
 
-/** OFF since 2026-12-03 (owner: "remove any of the other ads that aren't getting clicks"): under the bar of 2 clicks per 100 viewers or A$20 a week outside a sale. DECISIONS.md, 2026-12-03. */
-export const PHONE_DOCK_ON = false;
+import { PHONE_DOCK_ON } from "@/lib/phone-dock";
+export { PHONE_DOCK_ON };
 
 export function PhoneDock(props: { byRegion: Record<string, ReactNode[]> }) {
   if (!PHONE_DOCK_ON) return null;

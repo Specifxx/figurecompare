@@ -7,6 +7,7 @@ import { getEbay, popularIn } from "@/lib/data";
 import { ACTIVE_REGIONS } from "@/lib/regions";
 import { money } from "@/lib/format";
 import { OutLink } from "./OutLink";
+import { PHONE_DOCK_ON } from "@/lib/phone-dock";
 import { PhoneDock } from "./PhoneDock";
 
 const PLACEMENT = "dock";
@@ -36,6 +37,9 @@ function Body({ img, alt, title, price, cta }: { img: string | null; alt: string
 }
 
 export function PhoneEbayDock() {
+  // Off (PHONE_DOCK_ON): build nothing. The tiles were still serialised into every page's payload (46 links, about a fifth
+  // of a page's weight) though the client never drew them (2026-12-09).
+  if (!PHONE_DOCK_ON) return null;
   const ebay = getEbay();
   const byRegion: Record<string, ReactNode[]> = {};
   for (const r of ACTIVE_REGIONS) {
