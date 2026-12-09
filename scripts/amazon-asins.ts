@@ -7,11 +7,12 @@
  * stores in the region go first. Found ASINs and misses go in data/amazon/asins-<REGION>.json; a miss is
  * retried after 30 days. Without credentials it does nothing; a refusal (that store's account has no API
  * access yet: 10 qualifying sales in 30 days) ends that region quietly and the next one still runs.
- *   npx tsx scripts/amazon-asins.ts            AMAZON_SEARCH_BUDGET=0 (owner, 2026-11-19: the network's Amazon API allowance is shared, mostly ScentCompare's) searches a region by default
+ *   npx tsx scripts/amazon-asins.ts            lib/amazon-share.ts: Funko Pop and Pop Mart, US only, 450 calls a run (owner, 2026-12-09); AMAZON_SEARCH_BUDGET may only lower it
  */
 import fs from "node:fs";
 import path from "node:path";
 import { amazonTag } from "../src/lib/affiliate";
+import { AMAZON_LINES, SEARCH_CALLS, share } from "../src/lib/amazon-share";
 import { AmazonRefused, barcodeMatches, credentialsFor, creatorsClient, MARKETS } from "../src/lib/amazon-creators";
 import { AMAZON_DIR, asinFile, dueForSearch, readAsins, searchWords, statusFile, type AsinFile, type AsinStatus } from "../src/lib/amazon-asins";
 import type { Figure } from "../src/lib/types";
@@ -35,14 +36,15 @@ async function region(code: RegionCode, products: Figure[]) {
     .map((p) => ({ p, n: (p.offers[code] ?? []).length }))
     .filter((x) => x.n)
     .sort((a, b) => b.n - a.n || a.p.jan.localeCompare(b.p.jan));
+  // Every line's ASINs already found stay on file; only Funko Pop and Pop Mart are searched (lib/amazon-share.ts).
   const live = new Set(inRegion.map((x) => x.p.jan));
-  const todo = inRegion.filter((x) => dueForSearch(known[x.p.jan], today));
+  const todo = inRegion.filter((x) => AMAZON_LINES.has(x.p.line) && dueForSearch(known[x.p.jan], today));
   const api = await creatorsClient(code, tag, creds).catch((e) => {
     status({ state: "refused", note: (e as Error).message.slice(0, 160) });
     console.log(`Amazon ASINs ${code}: ${(e as Error).message}, skipped.`);
     return null;
   });
-  const budget = Math.min(0, Number(process.env.AMAZON_SEARCH_BUDGET || 0));
+  const budget = share(SEARCH_CALLS, code, process.env.AMAZON_SEARCH_BUDGET);
   let found = 0, searched = 0, refused = "";
   if (api)
     for (const { p } of todo) {

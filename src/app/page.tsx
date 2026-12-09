@@ -2,7 +2,7 @@ import { ChristmasGuide } from "@/components/ChristmasGuide";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LINES, REGIONS, SITE } from "@/site";
-import { activeStores, featuredDealsIn, featuredNewestIn, featuredPopular, featuredPopularIn, featuredPreordersIn, getFigures, getMeta, lineCounts } from "@/lib/data";
+import { activeStores, featuredDealsIn, featuredPopular, featuredPopularIn, featuredPreordersIn, getFigures, hotIn, getMeta, lineCounts } from "@/lib/data";
 import { ago } from "@/lib/format";
 import { LiveAgo } from "@/components/LiveAgo";
 import { rankFigures } from "@/lib/home-demand";
@@ -96,9 +96,16 @@ export default function Home() {
           const deals = rankFigures(featuredDealsIn(r.code, 24), r.code).slice(0, 8);
           const pre = rankFigures(featuredPreordersIn(r.code, 24), r.code).slice(0, 8);
           const pop = rankFigures(featuredPopularIn(r.code, 24), r.code).slice(0, 8);
-          const fresh = featuredNewestIn(r.code, 8);
+          // Hot right now leads (owner, 2026-12-07: lead with what is hot; 2026-12-09 here). It takes the place of "Just
+          // spotted" (still at /new), so the page does not grow.
+          const hot = hotIn(r.code, 8);
           return (
             <div key={r.code} className={`rp rp-${r.code}`}>
+              {hot.length >= 4 && (
+                <Section title={`Hot right now ${r.phrase}`}>
+                  <TileGrid figures={hot} region={r.code} rail />
+                </Section>
+              )}
               {deals.length > 0 && (
                 <Section title={`Biggest savings ${r.phrase}`} href="/deals" more="All deals">
                   <TileGrid figures={deals} region={r.code} rail />
@@ -113,14 +120,6 @@ export default function Home() {
                 <Section title={`Stocked by the most stores ${r.phrase}`}>
                   <TileGrid figures={pop} region={r.code} rail />
                 </Section>
-              )}
-              {/* Just spotted from sm up: a phone gets three shelves, each one sideways row (2026-11-19). */}
-              {fresh.length > 0 && (
-                <div className="hidden sm:block">
-                  <Section title="Just spotted" href="/new" more="Everything new">
-                    <TileGrid figures={fresh} region={r.code} />
-                  </Section>
-                </div>
               )}
               {!deals.length && !pre.length && !pop.length && (
                 <p className="sticker mt-10 p-6 text-center text-soft">No store {r.phrase} has figures in stock right now. Try another region.</p>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { LINE_BY_KEY, type LineKey } from "@/site";
-import { figuresOfLine, storeCount } from "@/lib/data";
+import { figuresOfLine, hypePoints, storeCount } from "@/lib/data";
 import { TileGrid } from "./FigureTile";
 import { PageHead } from "./Section";
 import { EbayStrip, lineQueries } from "./EbayStrip";
@@ -19,9 +19,9 @@ function inLine<T extends { slug: string; name: string }>(list: T[], figuresOf: 
 
 export const PER_PAGE = 48;
 
-/** A line's figures, most-stocked first (ties by name), 48 a page. */
+/** A line's figures, what is hot now first (lib/hype-score.ts, 2026-12-09), then most-stocked (ties by name), 48 a page. */
 export function lineFigures(line: LineKey) {
-  return figuresOfLine(line).sort((a, b) => storeCount(b) - storeCount(a) || a.name.localeCompare(b.name));
+  return figuresOfLine(line).sort((a, b) => hypePoints(b) - hypePoints(a) || storeCount(b) - storeCount(a) || a.name.localeCompare(b.name));
 }
 
 export function pageCount(line: LineKey) {

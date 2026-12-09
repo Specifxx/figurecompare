@@ -84,6 +84,8 @@ Previews build only with `[preview]`, when the owner asks. `claude/*` branches n
   2026-10-29): never raise `EBAY_DAILY_CAP` (default 2,500) without the owner. The day is split by
   `EBAY_REGION_SHARE` (owner, 2026-11-10: US 50%, CA 16%, EU 14%, AU 10%, UK 10%), the US searched first; a share a
   region cannot use goes to the rest. Keep the US at least half.
+- Amazon's API share (owner, 2026-12-09): Funko Pop and Pop Mart only, US only, 450 searchItems a weekly import and 30 getItems a
+  build (`lib/amazon-share.ts`; variables can only lower it). Every other line stays at 0.
 - Amazon's own price on the Amazon row (owner, 2026-11-05; ASINs 2026-11-06): the Creators API's getItems takes
   ASINs only, so `scripts/amazon-asins.ts` (daily import) finds each product's ASIN with searchItems (the JAN,
   then the figure's name) and keeps it only when Amazon's own externalIds carry our JAN; ASINs and misses are committed in

@@ -18,6 +18,8 @@ import { indexByName, readSitemapStore, type PageCache } from "@/lib/import/site
 import { fetchFx, type Fx } from "@/lib/fx";
 import type { History, Listing, Meta, StoreRun } from "@/lib/types";
 import { CARRY_HOURS, stampReads } from "@/lib/import/carry";
+import { mergeHype, type HypeFile } from "@/lib/hype-score";
+import { readBestSellers } from "@/lib/import/bestsellers";
 import { demandSlugs, focusCatalog } from "@/lib/focus";
 import { nextCore } from "@/lib/index-tiers";
 import { SERIES, seriesIsLive } from "@/content/series";
@@ -112,6 +114,15 @@ async function main() {
     }
   }
 
+  // What is hot now (lib/hype-score.ts): each Shopify store's own best-seller list, matched through today's own reads (before any
+  // carried listing joins them). Never fatal: the prices are published whatever happens here.
+  let hypeRead: Awaited<ReturnType<typeof readBestSellers>> = {};
+  try {
+    hypeRead = await readBestSellers(stores, listings, new Date().toISOString().slice(0, 10));
+  } catch (e) {
+    console.log(`hype: skipped (${(e as Error).message})`);
+  }
+
   // A store that failed today keeps yesterday's offers (marked as they were),
   // so one timeout does not drop a figure under the two-store rule. Its
   // listings come back from the previous figures file.
@@ -158,6 +169,9 @@ async function main() {
 
   const meta: Meta = { updatedAt: new Date().toISOString(), figures: figures.length, merged: merged.length, stores: runs, ebay: prevMeta?.ebay };
   write("public/figures.json", { figures });
+  const hype = mergeHype(read<HypeFile | null>("public/hype.json", null), hypeRead, today);
+  write("public/hype.json", hype);
+  console.log(`hype: ${Object.keys(hypeRead).length} stores' best-seller lists read today, ${Object.keys(hype.lists).length} in use`);
   write("public/history.json", history);
   write("public/meta.json", meta, true);
   // Which listed figure pages Search Console shows people finding: they keep asking to be indexed (lib/index-tiers.ts).
