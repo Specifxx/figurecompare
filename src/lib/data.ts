@@ -10,6 +10,8 @@ import { lowestOrderable } from "./history";
 import type { EbayData, Figure, History, Meta, Offer } from "./types";
 import type { Fx } from "./fx";
 import { asksToBeIndexed, sitemapFigures } from "./index-tiers";
+import { HYPE_SEEDS } from "@/content/hype-seed";
+import { hypeScores, isHotScore, type HypeFile, type HypeScore } from "./hype-score";
 
 // FIGURE_DATA_DIR points local development and tests at a fixture; production
 // always reads the committed files.
@@ -120,6 +122,27 @@ export function preorders(): Figure[] {
 /** Most-stocked figures: a stand-in for popularity until click data exists. */
 export function popular(limit = 24): Figure[] {
   return getFigures().slice().sort((a, b) => storeCount(b) - storeCount(a) || a.name.localeCompare(b.name)).slice(0, limit);
+}
+
+// What is hot now (lib/hype-score.ts; DECISIONS.md "Lead with what is hot now", 2026-12-09): the shops' own best-seller lists
+// (hype.json) and the dated seed, as of the build's day (the data is weekly; a seed read after the last import still counts). It orders lists
+// of figures only: never a match, a price order, the cheapest or the alert feed.
+let hypeMemo: Map<string, HypeScore> | null = null;
+export function hypeOf(): Map<string, HypeScore> {
+  if (hypeMemo) return hypeMemo;
+  const day = new Date().toISOString().slice(0, 10);
+  hypeMemo = hypeScores(getFigures(), load<HypeFile | null>("hype.json", null), HYPE_SEEDS, day);
+  return hypeMemo;
+}
+export const hypePoints = (f: Figure): number => hypeOf().get(f.jan)?.points ?? 0;
+export const isHot = (f: Figure): boolean => isHotScore(hypeOf().get(f.jan));
+
+/** The hot figures someone can order in this region, hottest first, then most stores there. */
+export function hotIn(region: RegionCode, limit = 8): Figure[] {
+  return orderableIn(region)
+    .filter(isHot)
+    .sort((a, b) => hypePoints(b) - hypePoints(a) || (b.offers[region]?.length ?? 0) - (a.offers[region]?.length ?? 0) || a.name.localeCompare(b.name))
+    .slice(0, limit);
 }
 
 /** Figures someone can order in this region today. */

@@ -1638,3 +1638,22 @@ about 100 eBay links in every page were never drawn:
 
 Against the test fixture every page is about 77 KB lighter (search 215 → 138 KB, a line hub 183 → 105 KB, a figure page 479 →
 402 KB). Nothing a visitor sees changes. `tests/site.test.ts` pins it.
+
+## 2026-12-09: Lead with what is hot now; Amazon prices for Funko Pop and Pop Mart (owner)
+
+Owner, 7 Dec, network-wide: lead with the hottest products only; 9 Dec: "can we improve figurecompare", and the decision card "Give
+FigureCompare a small Amazon API share for Funko Pop and Pop Mart?" answered "Yes, small US share".
+
+- **Hype** (`lib/hype-score.ts`, ported from KaeYoung): the import reads each Shopify store's own best-seller collection
+  (`lib/import/bestsellers.ts`, two at most, the first 120 products, the same pace and block rules as the price read) and keeps
+  its order through the barcodes it matched today, in `data/public/hype.json` (a list lives 7 days). Collection words here allow
+  figure, Funko, Pop Mart and pre-order words, never "toys" (Hot Toys is a maker) or a game word: the stores read on 9 Dec carry
+  `best-sellers-figures`, `our-best-sellers`, `best-sellers`, `best-selling-preorders`; most are whole-shop lists, and only the
+  figures we match in them count. A short dated seed (`content/hype-seed.ts`) adds Funko's own best-seller list read by hand (9
+  Dec: KPop Demon Hunters, Jiji, Shinobu, Baek Yoonho); a seed lapses after 60 days.
+- What it orders: the home page's new first shelf, "Hot right now" (shown with 4+ figures; it replaces "Just spotted", still at
+  /new, so the page does not grow) and the line hubs (hot first, then most stores). Never a match, a price order, the cheapest,
+  the Best price tag or the alert feed (`tests/hype.test.ts`).
+- **Amazon** (`lib/amazon-share.ts`): Funko Pop and Pop Mart only, US only: 450 searchItems a weekly import (about one per product
+  the first time, barcode-matched as before), 30 getItems a build (300 products). Before this the share was 0 (2026-11-19). The
+  ASINs already found for the figure lines stay on file but are not priced.
