@@ -4,6 +4,7 @@ import fs from "node:fs";
 import { test } from "node:test";
 import { HYPE_SEEDS } from "../src/content/hype-seed";
 import { handleOf, hotCollections, hypeScores, isHotScore, listFromHandles, listScores, mergeHype, placePoints, seeded, HYPE_TOP, type HypeFile } from "../src/lib/hype-score";
+import { judgeHype } from "../scripts/ops-monitor";
 import { AMAZON_LINES, BUILD_CALLS, SEARCH_CALLS, share } from "../src/lib/amazon-share";
 
 const today = "2026-12-09";
@@ -95,4 +96,14 @@ test("Amazon share: Funko Pop and Pop Mart, US only, and an environment value ma
     assert.match(s, /AMAZON_LINES\.has/, `${f} keeps to the two lines`);
     assert.doesNotMatch(s, /Math\.min\(0,/);
   }
+});
+
+test("the ops monitor says when no best-seller list is in use (Fable review, 2026-12-09)", () => {
+  const list = { at: today, from: ["best-sellers"], eans: [["1"]] };
+  assert.equal(judgeHype({ at: today, lists: { a: list } }, [], today).status, "ok");
+  const seedOnly = judgeHype(null, HYPE_SEEDS, today);
+  assert.equal(seedOnly.status, "warn");
+  assert.match(seedOnly.detail, /seed alone/);
+  assert.match(judgeHype({ at: today, lists: { a: { ...list, at: "2026-11-20" } } }, HYPE_SEEDS, "2027-03-01").detail, /nothing is marked hot/);
+  assert.match(fs.readFileSync("scripts/ops-monitor.ts", "utf8"), /check\("Hype lists"/);
 });
