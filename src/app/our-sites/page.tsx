@@ -12,8 +12,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/our-sites" },
 };
 
+// Paused sites are not listed (owner, 2026-12-09: "cut the sites that aren't earning us money"): their Vercel projects are
+// paused, so a link would land on an error page. FAMILY_SITES is the same file in every repo, so the filter lives here.
+const PAUSED: readonly string[] = ["wax"];
+
 export default function OurSites() {
-  const sites = FAMILY_SITES.filter((s) => s.id !== "figure" && sameSide("figure", s.id));
+  const sites = FAMILY_SITES.filter((s) => s.id !== "figure" && sameSide("figure", s.id)).filter((s) => !PAUSED.includes(s.id));
   return (
     <div className="mx-auto max-w-3xl px-4">
       <PageHead title="Our other sites" sub="FigureCompare is one of the Compare Empire sites: independent price comparison, no paid ranking." />
