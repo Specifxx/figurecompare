@@ -1618,6 +1618,10 @@ navigation only (no sidebar) … nothing clunky or hard to use".
   (Ad), the buy button; nothing wraps under the buttons.
 - Phone home: a smaller headline and sentence, so the first shelf starts sooner.
 
+
+## 2026-12-09, owner (Bill): SportsCardCompare is paused, so /our-sites no longer links it
+
+Owner: "cut the sites that aren't earning us money and pause our spend on them in vercel". SportsCardCompare's Vercel project is paused, so its link landed on Vercel's 503 page. `/our-sites` now skips paused sites (`PAUSED` in `src/app/our-sites/page.tsx`); `lib/family-network.ts` is unchanged because it is the same file in every repo. To unpause: remove `"wax"` from `PAUSED`.
 ## 2026-12-09: Lighter pages: a switched-off ad builds nothing, and the 404 page carries no eBay strip
 
 Owner, 9 Dec: "can we improve figurecompare" (profit = revenue minus costs). Measured over 30 days: 774 visitors, 182 buy clicks,
