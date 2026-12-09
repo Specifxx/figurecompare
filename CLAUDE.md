@@ -1,3 +1,14 @@
+# PAUSED (owner, 2026-12-09)
+
+FigureCompare is paused: "maybe we can change it if we pause figurecompare" (Bill, 9 Dec, after "cut the sites that aren't earning us money").
+It earned A$1.04 against A$5.57 of Vercel in the four weeks to 8 Dec 2026. First its eBay Marketplace Account Deletion endpoint
+(API4 keyset, shared with WargameCompare) moved to TCG Prices: tcgprices.app/api/ebay/account-deletion, same token, test
+notification sent 9 Dec. Then its Vercel project was paused (not deleted), the domain stays registered, and every workflow here
+except ci.yml is disabled (not deleted). Nothing in `data/` was removed. TCGEmpire's HQ, eBay quota, audits and feed check no
+longer read it. Do no work here unless the owner unpauses it; to unpause: resume the Vercel project, enable the workflows
+(`gh api -X PUT repos/Specifxx/figurecompare/actions/workflows/<id>/enable`), and put the rows back in TCGEmpire, Compare Empire
+(/network, compare hub, family search), CamCompare and BrickCompare /our-sites. The eBay endpoint can stay at TCG Prices.
+
 # Working in this repo
 
 FigureCompare (figurecompare.com) compares anime figure prices (Nendoroid, figma, POP UP PARADE) across real figure
