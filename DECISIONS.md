@@ -1617,3 +1617,8 @@ navigation only (no sidebar) … nothing clunky or hard to use".
   nav pill sat on top of the bar and hid the price and both buttons. The bar is one line each: store, price, the eBay button
   (Ad), the buy button; nothing wraps under the buttons.
 - Phone home: a smaller headline and sentence, so the first shelf starts sooner.
+
+
+## 2026-12-09, owner (Bill): SportsCardCompare is paused, so /our-sites no longer links it
+
+Owner: "cut the sites that aren't earning us money and pause our spend on them in vercel". SportsCardCompare's Vercel project is paused, so its link landed on Vercel's 503 page. `/our-sites` now skips paused sites (`PAUSED` in `src/app/our-sites/page.tsx`); `lib/family-network.ts` is unchanged because it is the same file in every repo. To unpause: remove `"wax"` from `PAUSED`.
