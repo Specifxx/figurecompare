@@ -63,7 +63,8 @@ export function DealsPopup({ dealsHref = "/deals" }: { dealsHref?: string }) {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    if (!slotFree()) return;
+    // Off: no fetch either (every page view still asked for /deal-picks while the card never showed).
+    if (!DEALS_POPUP_ON || !slotFree()) return;
     let live = true;
     fetch(`/deal-picks/${region.toLowerCase()}`)
       .then((r) => (r.ok ? (r.json() as Promise<DealPicks>) : null))

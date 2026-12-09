@@ -1622,3 +1622,19 @@ navigation only (no sidebar) … nothing clunky or hard to use".
 ## 2026-12-09, owner (Bill): SportsCardCompare is paused, so /our-sites no longer links it
 
 Owner: "cut the sites that aren't earning us money and pause our spend on them in vercel". SportsCardCompare's Vercel project is paused, so its link landed on Vercel's 503 page. `/our-sites` now skips paused sites (`PAUSED` in `src/app/our-sites/page.tsx`); `lib/family-network.ts` is unchanged because it is the same file in every repo. To unpause: remove `"wax"` from `PAUSED`.
+## 2026-12-09: Lighter pages: a switched-off ad builds nothing, and the 404 page carries no eBay strip
+
+Owner, 9 Dec: "can we improve figurecompare" (profit = revenue minus costs). Measured over 30 days: 774 visitors, 182 buy clicks,
+Vercel US$4.12, of which ISR reads (US$1.69) and Fast Origin Transfer (US$2.02, 34 GB) are about 90%: both scale with the
+uncompressed size of every page a crawler or visitor pulls past the CDN. A figure page was 540 KB and the home page 1.15 MB, and
+about 100 eBay links in every page were never drawn:
+
+- The phone dock has been off since 3 Dec, but `PHONE_DOCK_ON` lived in a `"use client"` file. Imported into the server component
+  that builds the dock's tiles, it is a client reference (truthy), so the server kept building every region's tiles into every
+  page's payload. The flag now lives in `lib/phone-dock.ts` and the builder returns before it reads eBay data.
+- The root `not-found.tsx` is serialised into every page's payload by Next 14, so its eBay strip (56 links) weighed on every page.
+  The 404 page keeps its links home and to each line; the strip goes.
+- The deals card (off since 3 Dec) no longer fetches `/deal-picks/<region>` on every page view.
+
+Against the test fixture every page is about 77 KB lighter (search 215 → 138 KB, a line hub 183 → 105 KB, a figure page 479 →
+402 KB). Nothing a visitor sees changes. `tests/site.test.ts` pins it.

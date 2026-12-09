@@ -114,8 +114,9 @@ test("eBay strips on every page but the legal ones, labelled and sponsored (owne
   // The cart (owner 2026-11-06) is the visitor's own checkout list: no ad strip beside the checkout buttons.
   // /our-sites (2026-11-08) is a list of our own sites: no ad strip either.
   // /feedback (2026-11-18) is a form, like /contact: no ad strip beside it.
+  // The root not-found (2026-12-09) is serialised into EVERY page's payload by Next, so its strip weighed on every page: none there.
   const legal = /\/(terms|privacy|disclosure|contact|how-we-pick-stores|list-your-store|cart|our-sites|feedback)\/page\.tsx$/;
-  for (const f of walk("src/app").filter((f) => /\/(page|not-found)\.tsx$/.test(f) && !legal.test(f))) {
+  for (const f of walk("src/app").filter((f) => /\/page\.tsx$/.test(f) && !legal.test(f))) {
     const src = fs.readFileSync(f, "utf8");
     const viaHub = src.includes("<LineHub") && fs.readFileSync("src/components/LineHub.tsx", "utf8").includes("<EbayStrip");
     const viaSale = src.includes("<SaleSeasonPage") && fs.readFileSync("src/components/SaleSeasonPage.tsx", "utf8").includes("<EbayStrip");
@@ -126,6 +127,7 @@ test("eBay strips on every page but the legal ones, labelled and sponsored (owne
   assert.match(strip, /Ad · Paid link/);
   assert.ok((strip.match(/<OutLink/g) ?? []).length === (strip.match(/<OutLink[^>]*\bpaid\b/gs) ?? []).length, "every eBay link is paid (rel sponsored)");
   assert.ok(!fs.readFileSync("src/app/layout.tsx", "utf8").includes("<EbayStrip"), "no site-wide banner: one strip per page, below the content");
+  assert.ok(!fs.readFileSync("src/app/not-found.tsx", "utf8").includes("<EbayStrip"), "the root not-found rides in every page's payload: no strip there");
 });
 
 test("eBay sits beside every buy button and first in every price list (owner, 2026-10-28)", async () => {
@@ -179,4 +181,16 @@ test("header mega menus (Bill, 2026-11-09): built from the nav groups, empty mar
   assert.match(comp, /aria-expanded/);
   assert.match(comp, /href=\{m\.all\.href\}[\s\S]{0,700}\{m\.label\}\s*<\/Link>/, "a menu label is a link to its section page (owner, 2026-11-23)");
   assert.match(comp, /rp-\$\{r\}/);
+});
+
+test("a switched-off ad builds nothing into the page (2026-12-09)", async () => {
+  const fs = await import("node:fs");
+  // A value imported into a server component from a "use client" file is a client reference, never `false`: the flag lives in a
+  // plain module, and the server-side builder returns before it builds a tile.
+  assert.doesNotMatch(fs.readFileSync("src/lib/phone-dock.ts", "utf8"), /^["']use client/m);
+  const dock = fs.readFileSync("src/components/PhoneEbayDock.tsx", "utf8");
+  assert.match(dock, /from "@\/lib\/phone-dock"/);
+  assert.ok(dock.indexOf("if (!PHONE_DOCK_ON) return null;") < dock.indexOf("getEbay()"), "returns before building tiles");
+  const popup = fs.readFileSync("src/components/DealsPopup.tsx", "utf8");
+  assert.match(popup, /if \(!DEALS_POPUP_ON \|\| !slotFree\(\)\) return;/, "no /deal-picks fetch while the card is off");
 });

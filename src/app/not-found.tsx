@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { LINES } from "@/site";
-import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
 
 export default function NotFound() {
   return (
@@ -17,7 +16,6 @@ export default function NotFound() {
           </Link>
         ))}
       </div>
-      <EbayStrip className="mt-12 text-left" placement="notfound" queries={SITE_QUERIES} />
     </div>
   );
 }
