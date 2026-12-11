@@ -1670,3 +1670,12 @@ HTML. Hype reaches only the home shelf and the line hubs; the Amazon share canno
   KPop Demon Hunters). An Amazon price shows for 24 hours after a build and the site builds once a week, so the Amazon share buys
   one day of prices in seven unless releases become daily (the owner's call).
 
+
+## 2026-12-11: "Lowest price in N days" on the figure page (competitor review, owner: "do it all")
+
+Ported from ScentCompare (`Specifxx/Scentcompare`, same day): a small chip under the big price, read only from
+`history.json` by `lib/low-badge.ts` (`tests/low-badge.test.ts`). Today's lowest orderable price must equal the
+history's last point; N is 90, cut to the days tracked, never under 30; today's price is at or under every price in the
+window and at least 5% under its highest; the drop happened in the last 30 days. Hidden when the big number is an
+eBay or Amazon price, which the history does not record. On the 11 Dec data: 851 of 16,815 figure-regions. No new URL, title, sitemap or
+link; never a sort, a deal, an alert or structured data.

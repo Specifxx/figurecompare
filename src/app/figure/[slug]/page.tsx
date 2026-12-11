@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { LINE_BY_KEY, REGIONS, SITE, type RegionCode } from "@/site";
 import { bestIn, figuresOfLine, getEbay, getFigure, figureIndexed, getFigures, getHistory, regionsOf, spreadIn, storeCount, storeName, getFx, getMeta } from "@/lib/data";
 import { dayNumber, lowestOrderable } from "@/lib/history";
+import { lowBadge, lowBadgeText } from "@/lib/low-badge";
 import { decimal, money, niceDate, pct } from "@/lib/format";
 import { storeUrl, ebayAffiliateUrl, subId } from "@/lib/affiliate";
 import { isCheckoutLink } from "@/lib/checkout-link";
@@ -164,6 +165,16 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
                       {ebayBest && pick ? money(pick.p, r.code) : money(b.offer.p, r.code)}
                       {ebayBest && <span className="ml-2 inline-flex -translate-y-1 items-center gap-1 rounded-full bg-buy px-2.5 py-1 align-middle text-xs font-bold text-white">★ BEST PRICE</span>}
                     </p>
+                    {(() => {
+                      // "Lowest price in N days" from our own recorded history (lib/low-badge.ts, 2026-12-11). Only when the
+                      // big number is the store price: an eBay winner is not what the history records.
+                      const low = ebayBest ? null : lowBadge(history[r.code], today, lowestOrderable(f.offers[r.code])?.p);
+                      return low ? (
+                        <p className="relative mb-1">
+                          <span className="inline-flex items-center rounded-full border border-mint px-2.5 py-0.5 text-xs font-bold text-mint">{lowBadgeText(low)}</span>
+                        </p>
+                      ) : null;
+                    })()}
                     <p className="relative text-sm">
                       at <strong>{ebayBest ? "eBay" : storeName(b.offer.s)}</strong> · {b.stores} store{b.stores === 1 ? "" : "s"} compared
                       {s != null && s >= 0.05 ? <> · <span className="font-bold text-mint">save up to {pct(s)}</span></> : null}
