@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-18T04:20:19.055Z",
+ "generatedAt": "2026-12-18T14:51:07.119Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -59,17 +59,6 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "US",
-   "title": "Nendoroid Clannad - Kyo Fujibayashi",
-   "url": "https://figurecompare.com/figure/nendoroid-clannad-kyo-fujibayashi-3191",
-   "cents": 4699,
-   "currency": "USD",
-   "store": "Good Smile US",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232596689.jpg?v=1795596762&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "US",
    "title": "Nendoroid Mydei",
    "url": "https://figurecompare.com/figure/nendoroid-honkai-star-rail-mydei-3077",
    "cents": 5300,
@@ -92,12 +81,23 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "US",
-   "title": "POP UP PARADE Berserk - Femto L Size",
-   "url": "https://figurecompare.com/figure/pop-up-parade-femto-l-size-berserk",
-   "cents": 5500,
+   "title": "POP UP PARADE Witch Hat Atelier - Coco L Size",
+   "url": "https://figurecompare.com/figure/pop-up-parade-witch-hat-atelier-coco-l-size",
+   "cents": 6500,
    "currency": "USD",
    "store": "Good Game Anime",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/berserk-pop-up-parade-femto-l-size_1.jpg?v=1794530377&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/PopUpParade-CocoLSize-WitchHatAtelier-5.png?v=1776202208&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "US",
+   "title": "POP UP PARADE Kasane Teto: Synthesizer V AI Ver. L Size",
+   "url": "https://figurecompare.com/figure/pop-up-parade-kasane-teto-synthesizer-v-ai-ver-l-size",
+   "cents": 7319,
+   "currency": "USD",
+   "store": "Japan Figure Store",
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/kasane-teto-pop-up-parade-kasane-teto-synthesizer-v-ai-version-l-size_1.jpg?v=1792126062&width=600"
   },
   {
    "kind": "deal",
@@ -112,6 +112,34 @@
    "refCents": 3750,
    "refLabel": "dearest store",
    "savingPct": 53
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "POP UP PARADE Kirby: Wheelie Rider Ver.",
+   "url": "https://figurecompare.com/figure/pop-up-parade-kirby-wheelie-rider-ver",
+   "cents": 4495,
+   "currency": "GBP",
+   "store": "Gamersheek",
+   "image": "https://cdn.shopify.com/s/files/1/0467/3083/8169/files/31c3efcc-abf6-4a51-999f-8e8dffe1aea0.png?v=1792597658&width=600",
+   "refCents": 7595,
+   "refLabel": "dearest store",
+   "savingPct": 41
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Nendoroid Gintama - Ginpachi Sakata - Arts Shanghai",
+   "url": "https://figurecompare.com/figure/nendoroid-gintama-ginpachi-sakata-arts-shanghai-2898",
+   "cents": 4495,
+   "currency": "GBP",
+   "store": "Gamersheek",
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/c8fc1b9e-35e9-4300-9c48-96409f4d7e57.png?v=1790830935&width=600",
+   "refCents": 7499,
+   "refLabel": "dearest store",
+   "savingPct": 40
   },
   {
    "kind": "deal",
@@ -156,32 +184,15 @@
    "savingPct": 39
   },
   {
-   "kind": "deal",
+   "kind": "preorder",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Roy Mustang",
-   "url": "https://figurecompare.com/figure/nendoroid-fullmetal-alchemist-brotherhood-roy-mustang-823",
-   "cents": 4395,
+   "title": "Nendoroid Dandadan - Turbo Granny (Manekineko)",
+   "url": "https://figurecompare.com/figure/nendoroid-dandadan-turbo-granny-manekineko-3015",
+   "cents": 4495,
    "currency": "GBP",
    "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580828675759.png?v=1773149795&width=600",
-   "refCents": 7195,
-   "refLabel": "dearest store",
-   "savingPct": 39
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "POP UP PARADE Kirby: Wheelie Rider Ver.",
-   "url": "https://figurecompare.com/figure/pop-up-parade-kirby-wheelie-rider-ver",
-   "cents": 4795,
-   "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0467/3083/8169/files/31c3efcc-abf6-4a51-999f-8e8dffe1aea0.png?v=1792597658&width=600",
-   "refCents": 7595,
-   "refLabel": "dearest store",
-   "savingPct": 37
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580828676268.png?v=1773840175&width=600"
   },
   {
    "kind": "preorder",
@@ -209,17 +220,6 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Dandadan - Turbo Granny (Manekineko)",
-   "url": "https://figurecompare.com/figure/nendoroid-dandadan-turbo-granny-manekineko-3015",
-   "cents": 4495,
-   "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580828676268.png?v=1773840175&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "UK",
    "title": "Nendoroid Demon Slayer - Zenitsu Agatsuma",
    "url": "https://figurecompare.com/figure/nendoroid-demon-slayer-kimetsu-no-yaiba-zenitsu-agatsuma-1334-63220",
    "cents": 4795,
@@ -242,18 +242,18 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Hatsune Miku: Lawson 50th Anniversary Special Live Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-lawson-50th-anniversary-special-live-ver-2959",
-   "cents": 5795,
+   "title": "Nendoroid STEEL BALL RUN JoJo's Bizarre Adventure - Johnny Joestar",
+   "url": "https://figurecompare.com/figure/nendoroid-steel-ball-run-jojos-bizarre-adventure-johnny-joestar-3196",
+   "cents": 5495,
    "currency": "GBP",
    "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/88_4d178696-0a19-4d96-a690-50a7aa54521c.png?v=1794992789&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4573699569173.jpg?v=1794990632&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "CA",
-   "title": "POP UP PARADE Yukihana Lamy",
+   "title": "POP UP PARADE hololive production - Yukihana Lamy",
    "url": "https://figurecompare.com/figure/pop-up-parade-yukihana-lamy",
    "cents": 8800,
    "currency": "CAD",
@@ -338,7 +338,7 @@
    "cents": 2499,
    "currency": "AUD",
    "store": "Gametraders Chermside",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Jujutsu_Kaisen_Satoru_Gojo_with_glasses_US_Exclusive_Pop_Vinyl_RS.jpg?v=1788848058&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/jujutsu_kaisen_satoru_gojo_with_glasses_pop_vinyl_04681.jpg?v=1779434076&width=600"
   },
   {
    "kind": "preorder",
@@ -349,7 +349,7 @@
    "cents": 2499,
    "currency": "AUD",
    "store": "POPin Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Pokemon_Charizard_Pastel_Pop_Vinyl.jpg?v=1778197431&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/pokemon_charizard_pastel_pop_vinyl_f210c.jpg?v=1785133663&width=600"
   },
   {
    "kind": "preorder",
@@ -360,7 +360,7 @@
    "cents": 2499,
    "currency": "AUD",
    "store": "Filmsmen",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/FUN80311--Pokemon-Gengar-Pop_-RS-03.jpg?v=1763787990&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/PokemonGengarPop_Vinyl_01.jpg?v=1769648848&width=600"
   },
   {
    "kind": "preorder",
@@ -508,6 +508,20 @@
    "savingPct": 55
   },
   {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "EU",
+   "title": "POP UP PARADE hololive production - Tokino Sora",
+   "url": "https://figurecompare.com/figure/pop-up-parade-hololive-production-tokino-sora",
+   "cents": 5000,
+   "currency": "EUR",
+   "store": "Nendo Addicts",
+   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4545784043424_3a5344728f6938fc1ece44a006545e67__59056.1661397900_1.jpg?v=1730174826&width=600",
+   "refCents": 10995,
+   "refLabel": "dearest store",
+   "savingPct": 55
+  },
+  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
@@ -555,23 +569,23 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Hatsune Miku: Glasses x Café Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-glasses-x-cafe-ver-3057",
-   "cents": 6499,
-   "currency": "EUR",
-   "store": "AniMuchuu",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232581968.png?v=1785919172&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "EU",
    "title": "Nendoroid Anaxa",
    "url": "https://figurecompare.com/figure/nendoroid-honkai-star-rail-anaxa-2969",
    "cents": 7699,
    "currency": "EUR",
    "store": "AniMuchuu",
    "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/honkai-star-rail-nendoroid-anaxa_1.jpg?v=1781851182&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "EU",
+   "title": "Nendoroid Celestia Ludenberg",
+   "url": "https://figurecompare.com/figure/nendoroid-celestia-ludenberg-3112",
+   "cents": 7899,
+   "currency": "EUR",
+   "store": "AniMuchuu",
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/danganronpa-nendoroid-celestia-ludenberg_1.jpg?v=1785481189&width=600"
   },
   {
    "kind": "deal",
@@ -624,7 +638,7 @@
    "cents": 5000,
    "currency": "SGD",
    "store": "Ani Mecha",
-   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4580590129085_528f75a944e1336b1fd290b6ffa34eaa__54218.1668744399_1.jpg?v=1727924227&width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0024/8617/3749/products/4580590129085-1.jpg?v=1651736884&width=600",
    "refCents": 9000,
    "refLabel": "dearest store",
    "savingPct": 44
