@@ -1679,3 +1679,23 @@ history's last point; N is 90, cut to the days tracked, never under 30; today's 
 window and at least 5% under its highest; the drop happened in the last 30 days. Hidden when the big number is an
 eBay or Amazon price, which the history does not record. On the 11 Dec data: 851 of 16,815 figure-regions. No new URL, title, sitemap or
 link; never a sort, a deal, an alert or structured data.
+
+## 2026-12-18: Back on, on trial, on the Dex engine's look; takeover pop-up; daily import; eBay stays off
+
+Owner (18 Dec): "move figure compare … to the dex engine too", then on the card: "Port it and unpause for 4 weeks" (paused again
+if it earns under A$5 by 15 Jan 2027; it earned A$1.04 against A$4.23 of Vercel in the four weeks before the 9 Dec pause).
+
+- **What "the Dex engine" means here.** The site already ran the family's flat neutral look (tokens, sticky header with menus,
+  quick view, paid rows on top, bottom nav, side rails). What it lacked were the engine's card foot and the takeover: the tile now
+  shows the stock pill ("In stock · N stores" / "Pre-order"), "From <best price>" and "Compare N prices →", like DexCompare's and
+  WargameCompare's cards. URLs, titles, metadata, JSON-LD and headings are unchanged.
+- **Takeover pop-up** (`lib/takeover-kit.ts`, the family's file; `lib/takeover-tiles.ts`; `components/SiteTakeover.tsx`): up to
+  five Funko Pop and Pop Mart figures first, then the other lines, in the home demand order, orderable in the region, with a store
+  photo. Each tile is a tagged eBay SEARCH (customid `figure-<region>-takeover-ebay-<jan>`), no price, because this site reads no
+  eBay listings now. Tiles are one static JSON per region (`/takeover/<region>`, force-static), fetched only when the pop-up is
+  due, so no page carries them. Never Amazon. No Premium here, so no Premium line. The corner deals card stays off.
+- **eBay stays off.** The API4 keyset's calls went to TCG Prices on 9 Dec (its account-deletion endpoint too). The import skips
+  eBay unless the variable `FIGURE_EBAY` is "on" (owner only). Stored picks older than 14 days, or undated, are no longer shown
+  (`ebayPickFresh`, `EBAY_PICK_MAX_DAYS`): without it a pick from 7 Dec would show for ever. Rows fall back to the tagged search.
+- **Daily import with `[deploy]`** (`23 5 * * *`), the family's daily price release; the ops monitor's freshness check is daily
+  again (amber 30 h, red 54 h) and its eBay check reads "off" as ok.

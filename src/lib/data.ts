@@ -38,13 +38,21 @@ export interface PageState {
 export const getPageState = (): PageState | null => load<PageState | null>("pages.json", null);
 export const getHistory = (): History => load<History>("history.json", {});
 export const getFx = (): Fx | null => load<Fx | null>("fx.json", null);
+/** eBay picks older than this are not shown (2026-12-18): since 9 Dec this site makes no eBay calls (its keyset's calls went to TCG
+ *  Prices), so a pick would otherwise keep a price from early December for ever; the row falls back to the tagged eBay search. */
+export const EBAY_PICK_MAX_DAYS = 14;
+export function ebayPickFresh(pick: { at?: string }, now: number): boolean {
+  if (!pick.at) return false;
+  const t = Date.parse(pick.at.slice(0, 10));
+  return Number.isFinite(t) && now - t <= EBAY_PICK_MAX_DAYS * 86_400_000;
+}
 // Rows from before 2026-10-31 carry no postage (the search took any seller anywhere): not shown (lib/ebay.ts ebayRowShown).
 let ebayShown: EbayData | null = null;
 export const getEbay = (): EbayData => {
   if (ebayShown) return ebayShown;
   const out: EbayData = {};
   for (const [jan, by] of Object.entries(load<EbayData>("ebay.json", {}))) {
-    const kept = Object.fromEntries(Object.entries(by).filter(([, pick]) => ebayRowShown(pick)));
+    const kept = Object.fromEntries(Object.entries(by).filter(([, pick]) => ebayRowShown(pick) && ebayPickFresh(pick, Date.now())));
     if (Object.keys(kept).length) out[jan] = kept;
   }
   return (ebayShown = out);

@@ -1,18 +1,18 @@
 name: Import prices
 
-# The daily import: every store → data/public → eBay (budgeted, off until its
-# keys exist) → commit to main. The data commit's SUBJECT carries [deploy], so
+# The daily import: every store → data/public → eBay (off unless the variable FIGURE_EBAY is "on": since 2026-12-09
+# the keyset's calls are TCG Prices' and WargameCompare's) → commit to main. The data commit's SUBJECT carries [deploy], so
 # it is the day's one production build (scripts/vercel-ignore-build.sh).
 
 on:
   schedule:
-    - cron: "23 5 * * 1" # Mondays only: FigureCompare is idle (owner, 2026-11-19)
+    - cron: "23 5 * * *" # Daily again (owner, 2026-12-18: unpaused on the Dex look for a 4-week trial, read 15 Jan 2027)
   workflow_dispatch:
     inputs:
       ebay:
         description: "Spend eBay calls this run"
         type: boolean
-        default: true
+        default: false
 
 concurrency:
   group: import-prices
@@ -37,7 +37,7 @@ jobs:
       - name: Stores
         run: npx tsx scripts/import.ts
       - name: eBay
-        if: github.event_name != 'workflow_dispatch' || inputs.ebay
+        if: vars.FIGURE_EBAY == 'on' && (github.event_name != 'workflow_dispatch' || inputs.ebay)
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
@@ -82,7 +82,7 @@ jobs:
             echo "No data changes."
             exit 0
           fi
-          git commit -m "data: weekly prices $(date -u +%F) [deploy]" -m "Written by import.yml. This is the one scheduled production build a week (site idle since 2026-11-19)."
+          git commit -m "data: daily prices $(date -u +%F) [deploy]" -m "Written by import.yml. This is the day's one scheduled production build (daily again since 2026-12-18)."
           for i in 1 2 3 4; do
             git push origin HEAD:main && exit 0
             sleep $((2 ** i)); git pull --rebase origin main

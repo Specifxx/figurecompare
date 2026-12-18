@@ -44,23 +44,31 @@ export function FigureTile({ f, i = 0, region }: { f: Figure; i?: number; region
           {withoutLine(f.name, line.name)}
         </h3>
         <div className="mt-auto text-sm">
+          {/* The Dex engine's card foot (2026-12-18): the stock pill, "From <best price>", then a "Compare N prices" cue. */}
           {regions.map((r) => {
             const b = bestIn(f, r.code);
+            const n = (f.offers[r.code] ?? []).filter((o) => o.st !== "out").length;
             return (
-              <p key={r.code} className={cls(r.code)}>
+              <div key={r.code} className={cls(r.code)}>
                 {b ? (
                   <>
-                    <span className="font-display text-lg font-bold text-pink-deep">{money(b.offer.p, r.code)}</span>
-                    <span className="ml-1 text-xs text-soft">
-                      {b.offer.st === "pre" ? "pre-order" : "in stock"} · {b.stores} store{b.stores === 1 ? "" : "s"}
+                    <span
+                      className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold leading-4 ${b.offer.st === "pre" ? "bg-sky-pale text-sky" : "bg-mint-pale text-mint"}`}>
+                      <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-current" />
+                      {b.offer.st === "pre" ? "Pre-order" : "In stock"} · {b.stores} store{b.stores === 1 ? "" : "s"}
                     </span>
+                    <p className="mt-1.5 leading-none">
+                      <span className="text-xs text-soft">From </span>
+                      <span className="font-display text-lg font-bold tabular-nums text-pink-deep">{money(b.offer.p, r.code)}</span>
+                    </p>
+                    {n > 1 ? <p className="mt-1 text-xs font-semibold text-soft group-hover:text-ink">Compare {n} prices <span aria-hidden="true">→</span></p> : null}
                   </>
                 ) : f.offers[r.code]?.length ? (
                   <span className="text-xs text-soft">Sold out {r.phrase}</span>
                 ) : (
                   <span className="text-xs text-soft">Not sold {r.phrase} yet</span>
                 )}
-              </p>
+              </div>
             );
           })}
         </div>

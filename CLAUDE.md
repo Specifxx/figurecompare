@@ -1,13 +1,12 @@
-# PAUSED (owner, 2026-12-09)
+# BACK ON, ON TRIAL (owner, 2026-12-18; paused 2026-12-09)
 
-FigureCompare is paused: "maybe we can change it if we pause figurecompare" (Bill, 9 Dec, after "cut the sites that aren't earning us money").
-It earned A$1.04 against A$5.57 of Vercel in the four weeks to 8 Dec 2026. First its eBay Marketplace Account Deletion endpoint
-(API4 keyset, shared with WargameCompare) moved to TCG Prices: tcgprices.app/api/ebay/account-deletion, same token, test
-notification sent 9 Dec. Then its Vercel project was paused (not deleted), the domain stays registered, and every workflow here
-except ci.yml is disabled (not deleted). Nothing in `data/` was removed. TCGEmpire's HQ, eBay quota, audits and feed check no
-longer read it. Do no work here unless the owner unpauses it; to unpause: resume the Vercel project, enable the workflows
-(`gh api -X PUT repos/Specifxx/figurecompare/actions/workflows/<id>/enable`), and put the rows back in TCGEmpire, Compare Empire
-(/network, compare hub, family search), CamCompare and BrickCompare /our-sites. The eBay endpoint can stay at TCG Prices.
+Bill, 18 Dec: "move figure compare … to the dex engine too", then picked "Port it and unpause for 4 weeks" (paused again if it
+earns under A$5 by 15 Jan 2027). Before the pause it earned A$1.04 against A$4.23 of Vercel in four weeks. The site now runs the
+Dex engine's card foot and the family's takeover pop-up (Funko Pop and Pop Mart first), its import runs DAILY again with
+`[deploy]`, and its eBay pass stays OFF: the API4 keyset's calls went to TCG Prices on 9 Dec (and its account-deletion endpoint
+stays at tcgprices.app). Turn eBay back on only with the owner (repository variable `FIGURE_EBAY=on` plus a share agreed with
+TCG Prices). To pause again: pause the Vercel project, disable the workflows except ci.yml, and put "figure" back in the paused
+lists (TCGEmpire PAUSED_FAMILY_SITES and HQ, Compare Empire /network, CamCompare and BrickCompare /our-sites).
 
 # Working in this repo
 
@@ -17,8 +16,8 @@ stores in the US, UK, Canada, Australia, New Zealand, Europe and Singapore. A Co
 
 ## A fully static site: data in GitHub, pages on Vercel's CDN
 
-- The import (`.github/workflows/import.yml`: `scripts/import.ts`, then `scripts/ebay-import.ts`; WEEKLY, Mondays, since 2026-11-19: the site is idle) writes
-  `data/public/*.json` and commits it to `main` with `[deploy]` in the subject: the one production build a week.
+- The import (`.github/workflows/import.yml`: `scripts/import.ts`, then `scripts/ebay-import.ts` when `FIGURE_EBAY` is on; DAILY again since
+  2026-12-18) writes `data/public/*.json` and commits it to `main` with `[deploy]` in the subject: the one production build a day.
 - Every page is prerendered at that build (`generateStaticParams` + `dynamicParams = false`): a visit is a static
   file, never a function. No database, no middleware, no ISR timer, no page reads cookies, headers or `searchParams`,
   every `next/link` has `prefetch={false}`, image optimisation is off. `tests/cost-rules.test.ts` pins all of it.
@@ -107,7 +106,9 @@ Previews build only with `[preview]`, when the owner asks. `claude/*` branches n
   country's own (a credential works only for its own account's tags; AU is the fallback). Amazon refuses a store
   until its account has 10 qualifying sales in 30 days; the ops check "Amazon ASINs" shows that.
   `tests/amazon-api.test.ts` pins it.
-- No pop-ups, no interstitials (family pop-up policy). No ads beside a buy button.
+- No ads beside a buy button. Pop-ups: only the family's takeover (`lib/takeover-kit.ts`, the same file on every site; owner,
+  2026-12-16 "All sites should have popups", here since 2026-12-18): eBay searches only, Funko Pop and Pop Mart first
+  (`lib/takeover-tiles.ts`, static `/takeover/<region>`), never Amazon; the corner deals card stays off. No interstitial else.
 
 ## Design
 

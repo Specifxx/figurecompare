@@ -24,6 +24,7 @@ jobs:
       - env:
           NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          FIGURE_EBAY: ${{ vars.FIGURE_EBAY }}
         run: npx tsx scripts/ops-monitor.ts
       # Empire HQ (riftcompare.com/admin/hq) and the Monday report read this file
       # from the public `ops-status` branch: one orphan commit, force-pushed, so the

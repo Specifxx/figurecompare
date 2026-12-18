@@ -43,16 +43,15 @@ async function get(p: string) {
   return r;
 }
 
-/** The import runs once a week (owner, 2026-11-19: FigureCompare idle, weekly import and release), so every age
- *  check allows one week plus a day before amber and nine days before red. */
-const WEEK_H = 7 * 24;
-const IDLE_OK_H = WEEK_H + 30;
-const IDLE_RED_H = WEEK_H + 54;
+/** The import runs daily again since 2026-12-18 (owner: FigureCompare unpaused for a 4-week trial on the Dex look), so every
+ *  age check allows a day and six hours before amber and two days and six hours before red. */
+const IDLE_OK_H = 30;
+const IDLE_RED_H = 54;
 
 export function judgeFreshness(updatedAt: string, now = Date.now()): Omit<Result, "name"> {
   const h = (now - Date.parse(updatedAt)) / 3_600_000;
   if (h < IDLE_OK_H) return { status: "ok", detail: `${h.toFixed(1)}h old` };
-  return { status: h < IDLE_RED_H ? "warn" : "fail", detail: `prices are ${h.toFixed(0)}h old: check the Import prices workflow (weekly)` };
+  return { status: h < IDLE_RED_H ? "warn" : "fail", detail: `prices are ${h.toFixed(0)}h old: check the Import prices workflow (daily)` };
 }
 
 /** The fewest products a healthy read of these stores sees. */
@@ -138,6 +137,9 @@ async function main() {
     }),
     check("Amazon ASINs", () => judgeAmazon(Object.fromEntries((["US", "UK", "CA", "EU", "AU"] as RegionCode[]).map((r) => [r, readAsinStatus(r)])))),
     check("eBay listings", () => {
+      // Off on purpose since 2026-12-09: this site's keyset (API4) now serves TCG Prices and WargameCompare; the import skips eBay
+      // unless the repository variable FIGURE_EBAY is "on", which needs the owner (a share of that keyset).
+      if (process.env.FIGURE_EBAY !== "on") return { status: "ok", detail: "off: the keyset's calls are TCG Prices' and WargameCompare's (FIGURE_EBAY not on)" };
       if (!process.env.EBAY_CLIENT_ID) return { status: "warn", detail: "EBAY_CLIENT_ID not set in GitHub secrets: no eBay listings yet" };
       if (!meta.ebay) return { status: "warn", detail: "no eBay run recorded yet" };
       const age = (Date.now() - Date.parse(meta.ebay.at)) / 3_600_000;

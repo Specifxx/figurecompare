@@ -25,6 +25,7 @@ import { BottomNav } from "@/components/BottomNav";
 import { BOTTOM_NAV } from "@/lib/bottom-nav";
 import { PhoneEbayDock } from "@/components/PhoneEbayDock";
 import { SideRails } from "@/components/SideRails";
+import { SiteTakeover } from "@/components/SiteTakeover";
 
 
 // Fonts (2026-11-18, "Speed up sites on mobile"): the latin files of the same variable fonts, bundled through next/font
@@ -88,6 +89,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <RateCard />
         {/* Black Friday and after: real Amazon and eBay products in a corner card, once a visit (owner, 2026-11-28). */}
         <DealsPopup />
+        {/* The takeover pop-up (owner, 2026-12-18): Funko Pop and Pop Mart first, eBay searches, browser only (SiteTakeover.tsx). */}
+        <SiteTakeover />
         <Analytics />
         <ShareArrival />
         {/* The phone bottom nav (components/BottomNav.tsx, lib/bottom-nav.ts): browser only, phones only, BOTTOM_NAV is its switch. */}
