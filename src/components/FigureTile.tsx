@@ -47,6 +47,7 @@ export function FigureTile({ f, i = 0, region }: { f: Figure; i?: number; region
           {/* The Dex engine's card foot (2026-12-18): the stock pill, "From <best price>", then a "Compare N prices" cue. */}
           {regions.map((r) => {
             const b = bestIn(f, r.code);
+            // Stores that can sell it now (in stock or pre-order): the pill and the cue count the same thing, never sold-out rows.
             const n = (f.offers[r.code] ?? []).filter((o) => o.st !== "out").length;
             return (
               <div key={r.code} className={cls(r.code)}>
@@ -55,7 +56,7 @@ export function FigureTile({ f, i = 0, region }: { f: Figure; i?: number; region
                     <span
                       className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold leading-4 ${b.offer.st === "pre" ? "bg-sky-pale text-sky" : "bg-mint-pale text-mint"}`}>
                       <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-current" />
-                      {b.offer.st === "pre" ? "Pre-order" : "In stock"} · {b.stores} store{b.stores === 1 ? "" : "s"}
+                      {b.offer.st === "pre" ? "Pre-order" : "In stock"} · {n} store{n === 1 ? "" : "s"}
                     </span>
                     <p className="mt-1.5 leading-none">
                       <span className="text-xs text-soft">From </span>
