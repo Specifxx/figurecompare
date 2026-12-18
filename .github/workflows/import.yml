@@ -24,7 +24,8 @@ permissions:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    # Runs take 3h 20m to 3h 50m (store reads, one at a time per store); a timeout loses the whole day's commit, so leave room (GitHub max 360).
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with:
