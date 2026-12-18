@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-07T21:09:11.391Z",
+ "generatedAt": "2026-12-18T04:20:19.055Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -37,12 +37,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "US",
-   "title": "Nendoroid Komaro Michinoku",
-   "url": "https://figurecompare.com/figure/nendoroid-seitokai-ni-mo-ana-wa-aru-michinoku-komaro-3188",
-   "cents": 4300,
+   "title": "Nendoroid Astarion: Camp Clothes Ver. (Basic)",
+   "url": "https://figurecompare.com/figure/nendoroid-astarion-camp-clothes-ver-basic-3157",
+   "cents": 2890,
    "currency": "USD",
-   "store": "Good Game Anime",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232596269.jpg?v=1794990657&width=600"
+   "store": "Nekotwo",
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232591622.jpg?v=1795596850&width=600"
   },
   {
    "kind": "preorder",
@@ -59,23 +59,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "US",
-   "title": "Nendoroid Clannad - Tomoyo Sakagami",
-   "url": "https://figurecompare.com/figure/nendoroid-clannad-tomoyo-sakagami-3169",
-   "cents": 4600,
+   "title": "Nendoroid Clannad - Kyo Fujibayashi",
+   "url": "https://figurecompare.com/figure/nendoroid-clannad-kyo-fujibayashi-3191",
+   "cents": 4699,
    "currency": "USD",
-   "store": "Good Game Anime",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232596030.jpg?v=1794990269&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "US",
-   "title": "Nendoroid Reimu Hakurei: God-Summoning Shaman Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-touhou-lost-world-reimu-hakurei-god-summoning-shaman-ver",
-   "cents": 4600,
-   "currency": "USD",
-   "store": "Good Game Anime",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232595934.jpg?v=1794409931&width=600"
+   "store": "Good Smile US",
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232596689.jpg?v=1795596762&width=600"
   },
   {
    "kind": "preorder",
@@ -100,46 +89,29 @@
    "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232593053.jpg?v=1794990357&width=600"
   },
   {
-   "kind": "deal",
+   "kind": "preorder",
    "cluster": "hobby",
-   "region": "UK",
-   "title": "POP UP PARADE Kirby: Wheelie Rider Ver.",
-   "url": "https://figurecompare.com/figure/pop-up-parade-kirby-wheelie-rider-ver",
-   "cents": 4495,
-   "currency": "GBP",
-   "store": "Gamersheek",
-   "image": "https://cdn.shopify.com/s/files/1/0467/3083/8169/files/31c3efcc-abf6-4a51-999f-8e8dffe1aea0.png?v=1792597658&width=600",
-   "refCents": 7595,
-   "refLabel": "dearest store",
-   "savingPct": 41
+   "region": "US",
+   "title": "POP UP PARADE Berserk - Femto L Size",
+   "url": "https://figurecompare.com/figure/pop-up-parade-femto-l-size-berserk",
+   "cents": 5500,
+   "currency": "USD",
+   "store": "Good Game Anime",
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/berserk-pop-up-parade-femto-l-size_1.jpg?v=1794530377&width=600"
   },
   {
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Hatsune Miku: The Vampire Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-the-vampire-ver-2239",
-   "cents": 4795,
+   "title": "POP UP PARADE Inuyasha",
+   "url": "https://figurecompare.com/figure/pop-up-parade-inuyasha",
+   "cents": 1769,
    "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/35_8dfb8e2c-98cd-44e7-87a0-4e0c1331a2b8.png?v=1790752443&width=600",
-   "refCents": 8195,
+   "store": "Loaded Dice",
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/40E43F46-55D2-11EF-A5FB-272E661BFA1B-S.png?v=1742752839&width=600",
+   "refCents": 3750,
    "refLabel": "dearest store",
-   "savingPct": 41
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid Gintama - Ginpachi Sakata - Arts Shanghai",
-   "url": "https://figurecompare.com/figure/nendoroid-gintama-ginpachi-sakata-arts-shanghai-2898",
-   "cents": 4495,
-   "currency": "GBP",
-   "store": "Gamersheek",
-   "image": "https://cdn.shopify.com/s/files/1/0005/5122/3414/files/4580828665378-TB.webp?v=1763772299&width=600",
-   "refCents": 7499,
-   "refLabel": "dearest store",
-   "savingPct": 40
+   "savingPct": 53
   },
   {
    "kind": "deal",
@@ -152,6 +124,20 @@
    "store": "Hobby Figures",
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/18_509d2d23-a21d-4c24-9d7b-2491e487af6b.png?v=1788421193&width=600",
    "refCents": 7495,
+   "refLabel": "dearest store",
+   "savingPct": 40
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Nendoroid Delicious in Dungeon - Action Senshi 10 cm",
+   "url": "https://figurecompare.com/figure/nendoroid-senshi-2415",
+   "cents": 4895,
+   "currency": "GBP",
+   "store": "Hobby Figures",
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/delicious-in-dungeon-nendoroid-senshi-1.jpg?v=1709245503&width=600",
+   "refCents": 8095,
    "refLabel": "dearest store",
    "savingPct": 40
   },
@@ -173,15 +159,51 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Spy x Family - Loid Forger",
-   "url": "https://figurecompare.com/figure/nendoroid-spy-x-family-loid-forger-1901",
+   "title": "Nendoroid Roy Mustang",
+   "url": "https://figurecompare.com/figure/nendoroid-fullmetal-alchemist-brotherhood-roy-mustang-823",
+   "cents": 4395,
+   "currency": "GBP",
+   "store": "Hobby Figures",
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580828675759.png?v=1773149795&width=600",
+   "refCents": 7195,
+   "refLabel": "dearest store",
+   "savingPct": 39
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "POP UP PARADE Kirby: Wheelie Rider Ver.",
+   "url": "https://figurecompare.com/figure/pop-up-parade-kirby-wheelie-rider-ver",
+   "cents": 4795,
+   "currency": "GBP",
+   "store": "Hobby Figures",
+   "image": "https://cdn.shopify.com/s/files/1/0467/3083/8169/files/31c3efcc-abf6-4a51-999f-8e8dffe1aea0.png?v=1792597658&width=600",
+   "refCents": 7595,
+   "refLabel": "dearest store",
+   "savingPct": 37
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Nendoroid Marcille",
+   "url": "https://figurecompare.com/figure/nendoroid-delicious-in-dungeonre-marcille-2385",
    "cents": 4495,
    "currency": "GBP",
-   "store": "Gamersheek",
-   "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/shopping_85609a24-48e6-47db-a42e-2b89ea9b03e3.webp?v=1689823279&width=600",
-   "refCents": 7200,
-   "refLabel": "dearest store",
-   "savingPct": 38
+   "store": "Hobby Figures",
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/17_b55e6472-8448-482f-a6c5-5f1b9d9a0641.png?v=1788421185&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Nendoroid Nezuko Kamado",
+   "url": "https://figurecompare.com/figure/nendoroid-nezuko-kamado-1194",
+   "cents": 4495,
+   "currency": "GBP",
+   "store": "Hobby Figures",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/Nendoroid-Nezuko-Kamado1.png?v=1773799004&width=600"
   },
   {
    "kind": "preorder",
@@ -198,45 +220,23 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "UK",
-   "title": "POP UP PARADE Blue Archive - PVC Statue Airi (Band): Event KV Ver. 18 cm",
-   "url": "https://figurecompare.com/figure/pop-up-parade-blue-archiv-airi-band-event-kv-ver",
-   "cents": 4495,
-   "currency": "GBP",
-   "store": "Gamersheek",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/4_0b43f740-28ea-4e5a-ba18-4018f876ac96.png?v=1783329868&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid Hatsune Miku Pierretta Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-pierretta-ver-3054",
-   "cents": 4895,
+   "title": "Nendoroid Demon Slayer - Zenitsu Agatsuma",
+   "url": "https://figurecompare.com/figure/nendoroid-demon-slayer-kimetsu-no-yaiba-zenitsu-agatsuma-1334-63220",
+   "cents": 4795,
    "currency": "GBP",
    "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/hatsune-miku-project-nendoroid-pierretta-version_1.jpg?v=1777020336&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/Nendoroid-Zenitsu-Agatsuma1.png?v=1773798937&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Blue Archive - Action Seia Yurizono 10 cm",
-   "url": "https://figurecompare.com/figure/nendoroid-seia-yurizono-2990",
-   "cents": 4995,
-   "currency": "GBP",
-   "store": "Gamersheek",
-   "image": "https://cdn.shopify.com/s/files/1/0261/9795/0486/files/DISOUNT_InstagramPost_-2026-10-07T121216.118.png?v=1791389543&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid Dandadan - Momo",
-   "url": "https://figurecompare.com/figure/nendoroid-momo-2701",
+   "title": "Nendoroid Honkai: Star Rail - Hyacine",
+   "url": "https://figurecompare.com/figure/nendoroid-hyacine-2953",
    "cents": 5495,
    "currency": "GBP",
-   "store": "Gamersheek",
-   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4580590203273.png?v=1773016314&width=600"
+   "store": "Hobby Figures",
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/25_2706e2b4-ce7e-461c-83cb-c63b57bd7506.png?v=1790752852&width=600"
   },
   {
    "kind": "preorder",
@@ -250,66 +250,10 @@
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/88_4d178696-0a19-4d96-a690-50a7aa54521c.png?v=1794992789&width=600"
   },
   {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "CA",
-   "title": "Funko Pop! Games: Astro Bot - Machine Hunter Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-astro-bot-machine-hunter-vinyl",
-   "cents": 999,
-   "currency": "CAD",
-   "store": "A & C Games",
-   "image": "https://cdn.shopify.com/s/files/1/0013/2975/8304/files/FUN93673-Astro-Bot-Astro-as-Aloy-Horizon-Zero-Dawn-Pop-01.jpg?v=1782032800&width=600",
-   "refCents": 2499,
-   "refLabel": "dearest store",
-   "savingPct": 60
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "CA",
-   "title": "Funko Pop! One Piece Nami Crying (2024) - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-one-piece-nami-1772",
-   "cents": 999,
-   "currency": "CAD",
-   "store": "Hobbiesville",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/FUN80366--One-Piece-Nami-Sitting-Crying-Pop_-02.jpg?v=1736393570&width=600",
-   "refCents": 2499,
-   "refLabel": "dearest store",
-   "savingPct": 60
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "CA",
-   "title": "Pop Mart Zsiga Take It Slow Series Figures",
-   "url": "https://figurecompare.com/figure/pop-mart-zsiga-take-it-slow-series-figures",
-   "cents": 1000,
-   "currency": "CAD",
-   "store": "Springer",
-   "image": "https://cdn.shopify.com/s/files/1/0063/4971/7559/files/Untitled_b99ec859-8923-42c5-848d-e90497e01b01.png?v=1763763686&width=600",
-   "refCents": 2499,
-   "refLabel": "dearest store",
-   "savingPct": 60
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "CA",
-   "title": "POP UP PARADE My Hero Academia - Tomura Shigaraki",
-   "url": "https://figurecompare.com/figure/pop-up-parade-my-hero-academia-tomura-shigaraki",
-   "cents": 3000,
-   "currency": "CAD",
-   "store": "Torchlight Games and Hobbies",
-   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/products/961aceba059c88956cf782cf04e18bed-510x680-1.jpg?v=1688622375&width=600",
-   "refCents": 6999,
-   "refLabel": "dearest store",
-   "savingPct": 57
-  },
-  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "CA",
-   "title": "POP UP PARADE hololive production - Yukihana Lamy",
+   "title": "POP UP PARADE Yukihana Lamy",
    "url": "https://figurecompare.com/figure/pop-up-parade-yukihana-lamy",
    "cents": 8800,
    "currency": "CAD",
@@ -326,17 +270,6 @@
    "currency": "CAD",
    "store": "Navito World",
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/41_a3085e6e-d6b3-45bb-9203-a1b284bbc549.png?v=1790752546&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "CA",
-   "title": "Nendoroid Agnes Tachyon",
-   "url": "https://figurecompare.com/figure/nendoroid-agnes-tachyon-2512",
-   "cents": 11100,
-   "currency": "CAD",
-   "store": "Navito World",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580828678231.png?v=1785919204&width=600"
   },
   {
    "kind": "preorder",
@@ -364,6 +297,17 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "CA",
+   "title": "Nendoroid Hatsune Miku: Decomiku (Lightness)",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-decomiku-lightness-3006",
+   "cents": 12300,
+   "currency": "CAD",
+   "store": "Navito World",
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/181_dec0a1f8-4fa7-4585-bde5-96130887905a.png?v=1795411926&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "CA",
    "title": "POP UP PARADE Alya Sometimes Hides Her Feelings in Russian - Alisa Mikhailovna Kujou L Size",
    "url": "https://figurecompare.com/figure/pop-up-parade-alya-sometimes-hides-her-feelings-in-russian-alisa-mikhailovna-kuj",
    "cents": 13500,
@@ -386,20 +330,6 @@
    "savingPct": 60
   },
   {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "AU",
-   "title": "Nendoroid Princess Sakuna",
-   "url": "https://figurecompare.com/figure/nendoroid-princess-sakuna-1674",
-   "cents": 4900,
-   "currency": "AUD",
-   "store": "Animeworks",
-   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/GSC01893_1.jpg?v=1728015393&width=600",
-   "refCents": 11499,
-   "refLabel": "dearest store",
-   "savingPct": 57
-  },
-  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
@@ -408,7 +338,7 @@
    "cents": 2499,
    "currency": "AUD",
    "store": "Gametraders Chermside",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/jujutsu_kaisen_satoru_gojo_with_glasses_pop_vinyl_04681.jpg?v=1779434076&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Jujutsu_Kaisen_Satoru_Gojo_with_glasses_US_Exclusive_Pop_Vinyl_RS.jpg?v=1788848058&width=600"
   },
   {
    "kind": "preorder",
@@ -419,7 +349,7 @@
    "cents": 2499,
    "currency": "AUD",
    "store": "POPin Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/pokemon_charizard_pastel_pop_vinyl_f210c.jpg?v=1785133663&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Pokemon_Charizard_Pastel_Pop_Vinyl.jpg?v=1778197431&width=600"
   },
   {
    "kind": "preorder",
@@ -430,7 +360,7 @@
    "cents": 2499,
    "currency": "AUD",
    "store": "Filmsmen",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/PokemonGengarPop_Vinyl_01.jpg?v=1769648848&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/FUN80311--Pokemon-Gengar-Pop_-RS-03.jpg?v=1763787990&width=600"
   },
   {
    "kind": "preorder",
@@ -553,35 +483,21 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "EU",
-   "title": "POP UP PARADE Skip and Loafer - Sousuke Shima",
-   "url": "https://figurecompare.com/figure/pop-up-parade-skip-and-loafer-sousuke-shima",
-   "cents": 2190,
+   "title": "Nendoroid Grandpa and Grandma Turn Young Again - Grandma",
+   "url": "https://figurecompare.com/figure/nendoroid-jiisan-baasan-wakagaeru-saitou-ine-2494",
+   "cents": 2490,
    "currency": "EUR",
    "store": "fictionary world",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/skip-and-loafer-pop-up-parade-sousuke-shima-1.jpg?v=1708129304&width=600",
-   "refCents": 4990,
+   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/5b412576-1e6d-11ef-aeae-0242ac120005.jpg?v=1717064058&width=600",
+   "refCents": 6000,
    "refLabel": "dearest store",
-   "savingPct": 56
+   "savingPct": 59
   },
   {
    "kind": "deal",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Strike the Blood - Yukina Himeragi",
-   "url": "https://figurecompare.com/figure/nendoroid-strike-the-blood-himeragi-yukina-2484",
-   "cents": 2990,
-   "currency": "EUR",
-   "store": "fictionary world",
-   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/631c325e-2967-11ef-b1a5-0242ac120005.jpg?v=1718270965&width=600",
-   "refCents": 6590,
-   "refLabel": "dearest store",
-   "savingPct": 55
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "Nendoroid Tokino Sora",
+   "title": "Nendoroid hololive production - Tokino Sora",
    "url": "https://figurecompare.com/figure/nendoroid-hololive-production-tokino-sora-1707",
    "cents": 5000,
    "currency": "EUR",
@@ -590,48 +506,6 @@
    "refCents": 10995,
    "refLabel": "dearest store",
    "savingPct": 55
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "POP UP PARADE hololive production - Tokino Sora",
-   "url": "https://figurecompare.com/figure/pop-up-parade-hololive-production-tokino-sora",
-   "cents": 5000,
-   "currency": "EUR",
-   "store": "Nendo Addicts",
-   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4545784043424_3a5344728f6938fc1ece44a006545e67__59056.1661397900_1.jpg?v=1730174826&width=600",
-   "refCents": 10995,
-   "refLabel": "dearest store",
-   "savingPct": 55
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "Nendoroid Miroku",
-   "url": "https://figurecompare.com/figure/nendoroid-inuyasha-miroku-1735",
-   "cents": 2980,
-   "currency": "EUR",
-   "store": "Yorokonde",
-   "image": "https://cdn.shopify.com/s/files/1/0428/3347/7798/products/STL215192.jpg?v=1762450032&width=600",
-   "refCents": 6499,
-   "refLabel": "dearest store",
-   "savingPct": 54
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "Nendoroid Noripro - Inuyama Tamaki",
-   "url": "https://figurecompare.com/figure/nendoroid-noripro-inuyama-tamaki-2613",
-   "cents": 4190,
-   "currency": "EUR",
-   "store": "fictionary world",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580590200302.png?v=1727700394&width=600",
-   "refCents": 9099,
-   "refLabel": "dearest store",
-   "savingPct": 54
   },
   {
    "kind": "preorder",
@@ -648,56 +522,56 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Ace Attorney - Action Miles Edgeworth 10 cm",
-   "url": "https://figurecompare.com/figure/nendoroid-ace-attorney-miles-edgeworth-1762",
-   "cents": 5890,
+   "title": "Nendoroid Attack on Titan - Jean Kirstein",
+   "url": "https://figurecompare.com/figure/nendoroid-attack-on-titan-jean-kirstein-1383",
+   "cents": 5499,
    "currency": "EUR",
-   "store": "Yorokonde",
-   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/7d126062-231a-4cf1-bc98-2135a520344c.jpg?v=1789362949&width=600"
+   "store": "Figuya",
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/products/om-G17243-1.jpg?v=1671135484&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Ace Attorney - Action Phoenix Wright 10 cm",
-   "url": "https://figurecompare.com/figure/nendoroid-ace-attorney-phoenix-wright-1761",
-   "cents": 5890,
+   "title": "Nendoroid Attack on Titan - Reiner Braun",
+   "url": "https://figurecompare.com/figure/nendoroid-attack-on-titan-reiner-braun-1893",
+   "cents": 5499,
    "currency": "EUR",
-   "store": "Yorokonde",
-   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/92acccd8-0d44-472f-8445-ffafe4913944.jpg?v=1789363062&width=600"
+   "store": "Figuya",
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/attack-on-titan-nendoroid-reiner-braun_1.jpg?v=1789100814&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Clannad - Nagisa Furukawa",
-   "url": "https://figurecompare.com/figure/nendoroid-clannad-nagisa-furukawa-869",
-   "cents": 6199,
-   "currency": "EUR",
-   "store": "AniMuchuu",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232584082.png?v=1780495879&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "Nendoroid Frieren",
-   "url": "https://figurecompare.com/figure/nendoroid-frieren-2367",
-   "cents": 6300,
+   "title": "Nendoroid Satoru Gojo: Tokyo Jujutsu High School Ver.",
+   "url": "https://figurecompare.com/figure/nendoroid-jujutsu-kaisen-gojo-satoru-jusen-ver-2205",
+   "cents": 6100,
    "currency": "EUR",
    "store": "Amuzzi",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/frieren_beyond_journeys_end_nendoroid_frieren_cb36b.jpg?v=1778299475&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/93_3235c393-721b-433b-ad23-5eb9fa8521e1.png?v=1795025302&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Attack on Titan - Action Annie Leonhart 10 cm",
-   "url": "https://figurecompare.com/figure/nendoroid-annie-leonhart-1385",
-   "cents": 7799,
+   "title": "Nendoroid Hatsune Miku: Glasses x Café Ver.",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-glasses-x-cafe-ver-3057",
+   "cents": 6499,
    "currency": "EUR",
    "store": "AniMuchuu",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/products/om-G17276-1.jpg?v=1674157328&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232581968.png?v=1785919172&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "EU",
+   "title": "Nendoroid Anaxa",
+   "url": "https://figurecompare.com/figure/nendoroid-honkai-star-rail-anaxa-2969",
+   "cents": 7699,
+   "currency": "EUR",
+   "store": "AniMuchuu",
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/honkai-star-rail-nendoroid-anaxa_1.jpg?v=1781851182&width=600"
   },
   {
    "kind": "deal",
@@ -773,34 +647,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid Chainsaw Man - The Movie: Reze Arc - Denji: Kawaii~!! Ver. [Basic]",
-   "url": "https://figurecompare.com/figure/nendoroid-chainsaw-man-the-movie-reze-arc-denji-kawaii-ver-basic-3223",
-   "cents": 4500,
-   "currency": "SGD",
-   "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/7fa81e06-400e-4471-86f7-a4e3eb2c082a-L.png?v=1796419990&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "SG",
    "title": "Nendoroid Danganronpa 1.2 Reload - Nagito Komaeda",
    "url": "https://figurecompare.com/figure/nendoroid-danganronpa-1-2-reload-nagito-komaeda-2580",
    "cents": 6769,
    "currency": "SGD",
    "store": "Otaku House",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/a0e5cb5d-f2b7-4f32-9a1e-8bef41db1adf-L.png?v=1792708597&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "SG",
-   "title": "Nendoroid Jujutsu Kaisen - Toji Fushiguro",
-   "url": "https://figurecompare.com/figure/nendoroid-jujutsu-kaisen-toji-fushiguro-2280",
-   "cents": 7000,
-   "currency": "SGD",
-   "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/b80e1629-7e0e-49e9-a9c4-3793b8e79d4d-L.png?v=1796419951&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/danganronpa-1-2-reload-nendoroid-nagito-komaeda-1.jpg?v=1724991031&width=600"
   },
   {
    "kind": "preorder",
@@ -817,23 +669,45 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid Hatsune Miku NT",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-nt-1701",
+   "title": "Nendoroid HATSUNE MIKU: COLORFUL STAGE! - Asahina Mafuyu",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-colorful-stage-asahina-mafuyu-3205",
    "cents": 7500,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/8af6531b-ef8d-4be1-a70c-46002eaf7f61-L.png?v=1796419966&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/19bac2f1-217d-4156-9fe3-040539d1d6b9-L.png?v=1796957553&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid Jujutsu Kaisen - Naoya Zen'in",
-   "url": "https://figurecompare.com/figure/nendoroid-jujutsu-kaisen-naoya-zenin-3208",
-   "cents": 7800,
+   "title": "Nendoroid Berserk: The Golden Age Arc - Memorial Edition - Femto",
+   "url": "https://figurecompare.com/figure/nendoroid-berserk-the-golden-age-arc-memorial-edition-femto-3101",
+   "cents": 8000,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/ee02f7d5-01d6-474f-b345-59f51a9d447d-L.png?v=1796419977&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/15d33fab-e563-4564-8d0b-d0c56f8fb94e-L.png?v=1796957559&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "SG",
+   "title": "Nendoroid Drunken Goddess Reflux - Femme Soule",
+   "url": "https://figurecompare.com/figure/nendoroid-drunken-goddess-reflux-femme-soule-3224",
+   "cents": 8200,
+   "currency": "SGD",
+   "store": "ToyCoin",
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/9603efcf-bf67-4c7a-8635-f19f6b00a15b-L.png?v=1797294464&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "SG",
+   "title": "Nendoroid hololive production - Ouro Kronii",
+   "url": "https://figurecompare.com/figure/nendoroid-hololive-production-ouro-kronii-3212",
+   "cents": 9200,
+   "currency": "SGD",
+   "store": "ToyCoin",
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/f4b7a2e2-dd4b-4f98-9625-e9f9aa3aee78-L.png?v=1796957548&width=600"
   }
  ]
 }
