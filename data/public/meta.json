@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-18T14:51:05.946Z",
- "figures": 2911,
- "merged": 7142,
+ "updatedAt": "2026-12-19T14:10:16.772Z",
+ "figures": 2955,
+ "merged": 7330,
  "stores": {
   "blacklistcards": {
    "ok": true,
@@ -12,8 +12,8 @@
     "accessory": 24
    },
    "noJan": 80,
-   "ms": 1064,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1181,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "collectorscompany": {
    "ok": true,
@@ -23,21 +23,21 @@
     "not-a-line": 259
    },
    "noJan": 0,
-   "ms": 3831,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3498,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gameology": {
    "ok": true,
-   "listings": 477,
-   "matched": 250,
+   "listings": 478,
+   "matched": 251,
    "refused": {
     "accessory": 37,
     "damaged": 1,
     "not-a-line": 184
    },
    "noJan": 5,
-   "ms": 9055,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 11049,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "vault-collectables": {
    "ok": true,
@@ -50,8 +50,8 @@
     "bundle": 2
    },
    "noJan": 15,
-   "ms": 12831,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 15364,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gamerholic": {
    "ok": true,
@@ -64,23 +64,23 @@
     "damaged": 1
    },
    "noJan": 28,
-   "ms": 6057,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 6302,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gametraderschermside": {
    "ok": true,
-   "listings": 719,
-   "matched": 684,
+   "listings": 707,
+   "matched": 673,
    "refused": {
     "damaged": 2,
-    "not-a-line": 22,
+    "not-a-line": 21,
     "accessory": 8,
     "bundle": 1,
     "pre-owned": 1
    },
    "noJan": 1,
-   "ms": 7816,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 7687,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gaminggrounds": {
    "ok": true,
@@ -90,8 +90,8 @@
     "not-a-line": 274
    },
    "noJan": 0,
-   "ms": 2425,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2861,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "generalgames": {
    "ok": true,
@@ -102,8 +102,8 @@
     "accessory": 24
    },
    "noJan": 5,
-   "ms": 10313,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 10422,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gametradersseaford": {
    "ok": true,
@@ -117,8 +117,8 @@
     "bundle": 2
    },
    "noJan": 0,
-   "ms": 19999,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 19876,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "hobbykitz": {
    "ok": true,
@@ -126,8 +126,8 @@
    "matched": 12,
    "refused": {},
    "noJan": 0,
-   "ms": 3416,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3427,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "metrohobbies": {
    "ok": true,
@@ -138,20 +138,8 @@
     "accessory": 6
    },
    "noJan": 0,
-   "ms": 7450,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "goodgames": {
-   "ok": true,
-   "listings": 2734,
-   "matched": 346,
-   "refused": {
-    "not-a-line": 2217,
-    "accessory": 169
-   },
-   "noJan": 2,
-   "ms": 18349,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 8982,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "pokebox": {
    "ok": true,
@@ -162,8 +150,20 @@
     "accessory": 5
    },
    "noJan": 0,
-   "ms": 3623,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3642,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "goodgames": {
+   "ok": true,
+   "listings": 2734,
+   "matched": 346,
+   "refused": {
+    "not-a-line": 2217,
+    "accessory": 169
+   },
+   "noJan": 2,
+   "ms": 19368,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "thefinalbosscollectables": {
    "ok": true,
@@ -173,8 +173,8 @@
     "not-a-line": 16
    },
    "noJan": 0,
-   "ms": 2551,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2786,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "401games": {
    "ok": true,
@@ -186,23 +186,23 @@
     "accessory": 3
    },
    "noJan": 0,
-   "ms": 7227,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 8517,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "acgamesonline": {
    "ok": true,
-   "listings": 2750,
-   "matched": 1273,
+   "listings": 2782,
+   "matched": 1272,
    "refused": {
     "not-a-line": 773,
     "accessory": 83,
     "bundle": 4,
-    "pre-owned": 508,
+    "pre-owned": 541,
     "damaged": 6
    },
    "noJan": 103,
-   "ms": 25797,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 25455,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animeotakuhobby": {
    "ok": true,
@@ -215,8 +215,8 @@
     "damaged": 1
    },
    "noJan": 3,
-   "ms": 4348,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 4230,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "bentogaming": {
    "ok": true,
@@ -226,17 +226,17 @@
     "not-a-line": 15
    },
    "noJan": 0,
-   "ms": 1249,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1950,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "cardcastergames": {
    "ok": true,
-   "listings": 27,
-   "matched": 25,
+   "listings": 26,
+   "matched": 24,
    "refused": {},
    "noJan": 2,
-   "ms": 850,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 664,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "derpycards": {
    "ok": true,
@@ -246,8 +246,8 @@
     "not-a-line": 18
    },
    "noJan": 3,
-   "ms": 3116,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2332,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "emmettstoystop": {
    "ok": true,
@@ -259,21 +259,21 @@
     "damaged": 2
    },
    "noJan": 6,
-   "ms": 10799,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 11291,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "exorgames": {
    "ok": true,
-   "listings": 748,
+   "listings": 750,
    "matched": 424,
    "refused": {
-    "not-a-line": 308,
+    "not-a-line": 310,
     "accessory": 14,
     "damaged": 1
    },
    "noJan": 1,
-   "ms": 6509,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 6592,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "hobbiesville": {
    "ok": true,
@@ -286,8 +286,8 @@
     "bundle": 1
    },
    "noJan": 241,
-   "ms": 10557,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 13258,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "lamoodcomics": {
    "ok": true,
@@ -299,22 +299,22 @@
     "pre-owned": 1
    },
    "noJan": 6,
-   "ms": 4385,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 7072,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "pandahobby": {
    "ok": true,
-   "listings": 1925,
+   "listings": 1926,
    "matched": 530,
    "refused": {
-    "not-a-line": 1319,
+    "not-a-line": 1320,
     "accessory": 46,
     "pre-owned": 1,
     "damaged": 1
    },
    "noJan": 28,
-   "ms": 27978,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 24223,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "pokejeux": {
    "ok": true,
@@ -325,21 +325,21 @@
     "accessory": 1
    },
    "noJan": 0,
-   "ms": 9198,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 9481,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "shopverse": {
    "ok": true,
-   "listings": 756,
-   "matched": 538,
+   "listings": 754,
+   "matched": 536,
    "refused": {
     "not-a-line": 130,
     "accessory": 65,
     "bundle": 1
    },
    "noJan": 22,
-   "ms": 8244,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 14620,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "skyfoxgames": {
    "ok": true,
@@ -350,8 +350,8 @@
     "accessory": 8
    },
    "noJan": 5,
-   "ms": 18055,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 17540,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "torchlightgh": {
    "ok": true,
@@ -363,8 +363,8 @@
     "accessory": 15
    },
    "noJan": 209,
-   "ms": 14347,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 13656,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "toysnowman": {
    "ok": true,
@@ -374,32 +374,8 @@
     "not-a-line": 1
    },
    "noJan": 0,
-   "ms": 580,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "trinityhobby": {
-   "ok": true,
-   "listings": 704,
-   "matched": 207,
-   "refused": {
-    "not-a-line": 489,
-    "accessory": 7
-   },
-   "noJan": 1,
-   "ms": 10112,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "untouchables": {
-   "ok": true,
-   "listings": 712,
-   "matched": 443,
-   "refused": {
-    "not-a-line": 68,
-    "accessory": 28
-   },
-   "noJan": 173,
-   "ms": 4785,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 504,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "popincollectables": {
    "ok": true,
@@ -412,8 +388,32 @@
     "bundle": 69
    },
    "noJan": 227,
-   "ms": 171334,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 170819,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "untouchables": {
+   "ok": true,
+   "listings": 712,
+   "matched": 443,
+   "refused": {
+    "not-a-line": 68,
+    "accessory": 28
+   },
+   "noJan": 173,
+   "ms": 5218,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "trinityhobby": {
+   "ok": true,
+   "listings": 704,
+   "matched": 207,
+   "refused": {
+    "not-a-line": 489,
+    "accessory": 7
+   },
+   "noJan": 1,
+   "ms": 12049,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gamestimeaversa": {
    "ok": true,
@@ -424,8 +424,8 @@
     "not-a-line": 28
    },
    "noJan": 38,
-   "ms": 3649,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3497,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "playx": {
    "ok": true,
@@ -435,8 +435,8 @@
     "not-a-line": 436
    },
    "noJan": 0,
-   "ms": 3277,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3153,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "popstop": {
    "ok": true,
@@ -448,8 +448,8 @@
     "lucky-bag": 1
    },
    "noJan": 2,
-   "ms": 17846,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 17666,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "theavidcollectors": {
    "ok": true,
@@ -460,8 +460,32 @@
     "accessory": 3
    },
    "noJan": 17,
-   "ms": 2558,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2305,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "cgc-emporium": {
+   "ok": true,
+   "listings": 459,
+   "matched": 335,
+   "refused": {
+    "not-a-line": 29,
+    "accessory": 55
+   },
+   "noJan": 40,
+   "ms": 4907,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "japan2uk": {
+   "ok": true,
+   "listings": 77,
+   "matched": 68,
+   "refused": {
+    "not-a-line": 6,
+    "accessory": 1
+   },
+   "noJan": 2,
+   "ms": 1126,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "otakumart": {
    "ok": true,
@@ -474,20 +498,8 @@
     "damaged": 2
    },
    "noJan": 23,
-   "ms": 46684,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "japan2uk": {
-   "ok": true,
-   "listings": 77,
-   "matched": 68,
-   "refused": {
-    "not-a-line": 6,
-    "accessory": 1
-   },
-   "noJan": 2,
-   "ms": 941,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 34641,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "koolthings": {
    "ok": true,
@@ -500,19 +512,8 @@
     "damaged": 1
    },
    "noJan": 1,
-   "ms": 2214,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "livingrealms": {
-   "ok": true,
-   "listings": 282,
-   "matched": 4,
-   "refused": {
-    "not-a-line": 278
-   },
-   "noJan": 0,
-   "ms": 5165,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2374,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "collect": {
    "ok": true,
@@ -523,8 +524,30 @@
     "not-a-line": 94
    },
    "noJan": 0,
-   "ms": 2510,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2609,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "livingrealms": {
+   "ok": true,
+   "listings": 282,
+   "matched": 4,
+   "refused": {
+    "not-a-line": 278
+   },
+   "noJan": 0,
+   "ms": 5169,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "tokyotoys": {
+   "ok": true,
+   "listings": 70,
+   "matched": 52,
+   "refused": {
+    "not-a-line": 18
+   },
+   "noJan": 0,
+   "ms": 1060,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "thecardvault": {
    "ok": true,
@@ -537,31 +560,8 @@
     "not-a-line": 91
    },
    "noJan": 7,
-   "ms": 9864,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "tokyotoys": {
-   "ok": true,
-   "listings": 70,
-   "matched": 52,
-   "refused": {
-    "not-a-line": 18
-   },
-   "noJan": 0,
-   "ms": 719,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "cgc-emporium": {
-   "ok": true,
-   "listings": 459,
-   "matched": 335,
-   "refused": {
-    "not-a-line": 29,
-    "accessory": 55
-   },
-   "noJan": 40,
-   "ms": 98527,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 11199,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "allaccesscardshop": {
    "ok": true,
@@ -571,8 +571,8 @@
     "not-a-line": 52
    },
    "noJan": 0,
-   "ms": 3673,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1025,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animeislandca": {
    "ok": true,
@@ -582,8 +582,8 @@
     "not-a-line": 475
    },
    "noJan": 0,
-   "ms": 2250,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3410,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "boardwipe": {
    "ok": false,
@@ -592,218 +592,8 @@
    "matched": 0,
    "refused": {},
    "noJan": 0,
-   "ms": 225,
+   "ms": 223,
    "lastOkAt": "2026-12-07T20:53:05.841Z"
-  },
-  "collectorstore": {
-   "ok": true,
-   "listings": 406,
-   "matched": 1,
-   "refused": {
-    "not-a-line": 94,
-    "accessory": 5
-   },
-   "noJan": 306,
-   "ms": 333059,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "dxgamesllc": {
-   "ok": true,
-   "listings": 51,
-   "matched": 24,
-   "refused": {
-    "not-a-line": 23,
-    "accessory": 4
-   },
-   "noJan": 0,
-   "ms": 29055,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "galactictoys": {
-   "ok": true,
-   "listings": 294,
-   "matched": 29,
-   "refused": {
-    "not-a-line": 247,
-    "damaged": 2,
-    "accessory": 16
-   },
-   "noJan": 0,
-   "ms": 4589,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "gamersngeeks": {
-   "ok": true,
-   "listings": 12,
-   "matched": 0,
-   "refused": {
-    "not-a-line": 12
-   },
-   "noJan": 0,
-   "ms": 424,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "gamescape": {
-   "ok": true,
-   "listings": 14,
-   "matched": 0,
-   "refused": {
-    "not-a-line": 14
-   },
-   "noJan": 0,
-   "ms": 572,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "ginzamkt": {
-   "ok": true,
-   "listings": 34,
-   "matched": 0,
-   "refused": {
-    "not-a-line": 32,
-    "accessory": 2
-   },
-   "noJan": 0,
-   "ms": 618,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "heroesandgames": {
-   "ok": true,
-   "listings": 21,
-   "matched": 0,
-   "refused": {
-    "not-a-line": 21
-   },
-   "noJan": 0,
-   "ms": 495,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "hypercollectiblestcg": {
-   "ok": true,
-   "listings": 50,
-   "matched": 2,
-   "refused": {
-    "not-a-line": 47,
-    "accessory": 1
-   },
-   "noJan": 0,
-   "ms": 521,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "impactgamingcenter": {
-   "ok": true,
-   "listings": 87,
-   "matched": 82,
-   "refused": {
-    "damaged": 1,
-    "accessory": 4
-   },
-   "noJan": 0,
-   "ms": 89501,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "joshscards": {
-   "ok": true,
-   "listings": 724,
-   "matched": 669,
-   "refused": {
-    "accessory": 22,
-    "not-a-line": 26
-   },
-   "noJan": 7,
-   "ms": 129263,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "lspbstore": {
-   "ok": true,
-   "listings": 6,
-   "matched": 3,
-   "refused": {
-    "not-a-line": 3
-   },
-   "noJan": 0,
-   "ms": 3795,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "mantisgamestudio": {
-   "ok": true,
-   "listings": 54,
-   "matched": 0,
-   "refused": {
-    "not-a-line": 54
-   },
-   "noJan": 0,
-   "ms": 827,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "millenniumgames": {
-   "ok": true,
-   "listings": 73,
-   "matched": 1,
-   "refused": {
-    "not-a-line": 70,
-    "accessory": 1
-   },
-   "noJan": 1,
-   "ms": 788,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "n4ytcg": {
-   "ok": true,
-   "listings": 19,
-   "matched": 1,
-   "refused": {
-    "not-a-line": 18
-   },
-   "noJan": 0,
-   "ms": 606,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "nerdzoic": {
-   "ok": true,
-   "listings": 2,
-   "matched": 1,
-   "refused": {
-    "not-a-line": 1
-   },
-   "noJan": 0,
-   "ms": 1732,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "nxtlegacigaming": {
-   "ok": true,
-   "listings": 30,
-   "matched": 10,
-   "refused": {
-    "accessory": 1,
-    "not-a-line": 18
-   },
-   "noJan": 1,
-   "ms": 2942,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "pcatoys": {
-   "ok": true,
-   "listings": 91,
-   "matched": 58,
-   "refused": {
-    "not-a-line": 20,
-    "accessory": 2
-   },
-   "noJan": 11,
-   "ms": 50797,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "robohunters": {
-   "ok": true,
-   "listings": 390,
-   "matched": 85,
-   "refused": {
-    "accessory": 52,
-    "not-a-line": 253
-   },
-   "noJan": 0,
-   "ms": 34455,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
   },
   "zatu": {
    "ok": true,
@@ -815,13 +605,223 @@
     "damaged": 2
    },
    "noJan": 15,
-   "ms": 848190,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 13161,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "collectorstore": {
+   "ok": true,
+   "listings": 405,
+   "matched": 1,
+   "refused": {
+    "not-a-line": 93,
+    "accessory": 5
+   },
+   "noJan": 306,
+   "ms": 2579,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "dxgamesllc": {
+   "ok": true,
+   "listings": 51,
+   "matched": 24,
+   "refused": {
+    "not-a-line": 23,
+    "accessory": 4
+   },
+   "noJan": 0,
+   "ms": 4189,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "gamersngeeks": {
+   "ok": true,
+   "listings": 12,
+   "matched": 0,
+   "refused": {
+    "not-a-line": 12
+   },
+   "noJan": 0,
+   "ms": 524,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "gamescape": {
+   "ok": true,
+   "listings": 14,
+   "matched": 0,
+   "refused": {
+    "not-a-line": 14
+   },
+   "noJan": 0,
+   "ms": 698,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "ginzamkt": {
+   "ok": true,
+   "listings": 35,
+   "matched": 0,
+   "refused": {
+    "not-a-line": 33,
+    "accessory": 2
+   },
+   "noJan": 0,
+   "ms": 636,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "galactictoys": {
+   "ok": true,
+   "listings": 290,
+   "matched": 28,
+   "refused": {
+    "not-a-line": 245,
+    "damaged": 2,
+    "accessory": 15
+   },
+   "noJan": 0,
+   "ms": 4909,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "heroesandgames": {
+   "ok": true,
+   "listings": 21,
+   "matched": 0,
+   "refused": {
+    "not-a-line": 21
+   },
+   "noJan": 0,
+   "ms": 702,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "hypercollectiblestcg": {
+   "ok": true,
+   "listings": 50,
+   "matched": 2,
+   "refused": {
+    "not-a-line": 47,
+    "accessory": 1
+   },
+   "noJan": 0,
+   "ms": 581,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "impactgamingcenter": {
+   "ok": true,
+   "listings": 76,
+   "matched": 71,
+   "refused": {
+    "damaged": 1,
+    "accessory": 4
+   },
+   "noJan": 0,
+   "ms": 1263,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "lspbstore": {
+   "ok": true,
+   "listings": 6,
+   "matched": 3,
+   "refused": {
+    "not-a-line": 3
+   },
+   "noJan": 0,
+   "ms": 487,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "mantisgamestudio": {
+   "ok": true,
+   "listings": 54,
+   "matched": 0,
+   "refused": {
+    "not-a-line": 54
+   },
+   "noJan": 0,
+   "ms": 769,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "millenniumgames": {
+   "ok": true,
+   "listings": 73,
+   "matched": 1,
+   "refused": {
+    "not-a-line": 70,
+    "accessory": 1
+   },
+   "noJan": 1,
+   "ms": 681,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "n4ytcg": {
+   "ok": true,
+   "listings": 19,
+   "matched": 1,
+   "refused": {
+    "not-a-line": 18
+   },
+   "noJan": 0,
+   "ms": 734,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "nerdzoic": {
+   "ok": true,
+   "listings": 2,
+   "matched": 1,
+   "refused": {
+    "not-a-line": 1
+   },
+   "noJan": 0,
+   "ms": 2346,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "nxtlegacigaming": {
+   "ok": true,
+   "listings": 30,
+   "matched": 10,
+   "refused": {
+    "accessory": 1,
+    "not-a-line": 18
+   },
+   "noJan": 1,
+   "ms": 810,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "joshscards": {
+   "ok": true,
+   "listings": 724,
+   "matched": 669,
+   "refused": {
+    "accessory": 22,
+    "not-a-line": 26
+   },
+   "noJan": 7,
+   "ms": 7329,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "pcatoys": {
+   "ok": true,
+   "listings": 91,
+   "matched": 58,
+   "refused": {
+    "not-a-line": 20,
+    "accessory": 2
+   },
+   "noJan": 11,
+   "ms": 1527,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "robohunters": {
+   "ok": true,
+   "listings": 390,
+   "matched": 85,
+   "refused": {
+    "accessory": 52,
+    "not-a-line": 253
+   },
+   "noJan": 0,
+   "ms": 5499,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "solarisjapan": {
    "ok": true,
    "listings": 6639,
-   "matched": 4036,
+   "matched": 4511,
    "refused": {
     "accessory": 826,
     "not-a-line": 403,
@@ -830,66 +830,66 @@
     "lucky-bag": 19,
     "damaged": 3
    },
-   "noJan": 547,
-   "ms": 519163,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 72,
+   "ms": 580686,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "superanimestore": {
    "ok": true,
    "listings": 3516,
-   "matched": 1638,
+   "matched": 2500,
    "refused": {
     "not-a-line": 854,
     "accessory": 122,
     "lucky-bag": 11,
     "damaged": 1
    },
-   "noJan": 890,
-   "ms": 422526,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 28,
+   "ms": 990104,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animateusa": {
    "ok": true,
-   "listings": 310,
-   "matched": 279,
+   "listings": 295,
+   "matched": 266,
    "refused": {
     "accessory": 20,
     "damaged": 1,
     "lucky-bag": 1
    },
-   "noJan": 9,
-   "ms": 2507,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 7,
+   "ms": 2602,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animepopshop": {
    "ok": true,
    "listings": 1749,
-   "matched": 45,
+   "matched": 47,
    "refused": {
     "not-a-line": 1695,
     "accessory": 7
    },
-   "noJan": 2,
-   "ms": 10899,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 0,
+   "ms": 13711,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animeseki": {
    "ok": true,
    "listings": 79,
-   "matched": 30,
+   "matched": 34,
    "refused": {
     "not-a-line": 11,
     "accessory": 2,
     "no-price": 1
    },
-   "noJan": 35,
-   "ms": 2140,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 31,
+   "ms": 14148,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "atlantiscomics": {
    "ok": true,
-   "listings": 807,
-   "matched": 84,
+   "listings": 806,
+   "matched": 323,
    "refused": {
     "accessory": 2,
     "bundle": 1,
@@ -897,9 +897,9 @@
     "pre-owned": 1,
     "damaged": 2
    },
-   "noJan": 716,
-   "ms": 9070,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 476,
+   "ms": 276870,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "chibichopshop": {
    "ok": true,
@@ -914,8 +914,8 @@
     "lucky-bag": 1
    },
    "noJan": 126,
-   "ms": 108775,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 119515,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "cosmicdestroyers": {
    "ok": true,
@@ -927,21 +927,21 @@
     "bundle": 1
    },
    "noJan": 268,
-   "ms": 2165,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2644,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "exfigure": {
    "ok": true,
-   "listings": 1834,
+   "listings": 1836,
    "matched": 954,
    "refused": {
-    "not-a-line": 651,
-    "accessory": 92,
+    "not-a-line": 652,
+    "accessory": 93,
     "damaged": 1
    },
    "noJan": 136,
-   "ms": 15420,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 15713,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "goodgameanime": {
    "ok": true,
@@ -953,41 +953,41 @@
     "damaged": 1
    },
    "noJan": 73,
-   "ms": 939,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1026,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "goodsmileus": {
    "ok": true,
-   "listings": 1555,
-   "matched": 423,
+   "listings": 1571,
+   "matched": 425,
    "refused": {
-    "not-a-line": 1009,
+    "not-a-line": 1023,
     "accessory": 82,
     "no-price": 6,
     "damaged": 2
    },
    "noJan": 33,
-   "ms": 7732,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 8242,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gundamplanet": {
    "ok": true,
-   "listings": 2084,
+   "listings": 2096,
    "matched": 1384,
    "refused": {
-    "not-a-line": 485,
+    "not-a-line": 491,
     "bundle": 1,
     "accessory": 121,
     "damaged": 2
    },
-   "noJan": 91,
-   "ms": 12191,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 97,
+   "ms": 14794,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "undiscoveredrealm": {
    "ok": true,
    "listings": 15262,
-   "matched": 6,
+   "matched": 645,
    "refused": {
     "accessory": 777,
     "damaged": 3598,
@@ -997,23 +997,23 @@
     "bootleg": 1,
     "no-price": 1
    },
-   "noJan": 10567,
-   "ms": 265222,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 9928,
+   "ms": 974680,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "kappahobby": {
    "ok": true,
-   "listings": 2029,
+   "listings": 2046,
    "matched": 1331,
    "refused": {
+    "not-a-line": 465,
     "accessory": 167,
-    "not-a-line": 460,
     "damaged": 1,
     "bundle": 5
    },
-   "noJan": 65,
-   "ms": 10770,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 77,
+   "ms": 12289,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "kollectkorner": {
    "ok": true,
@@ -1024,8 +1024,8 @@
     "accessory": 3
    },
    "noJan": 27,
-   "ms": 408,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 448,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "japanfigure": {
    "ok": true,
@@ -1038,12 +1038,12 @@
     "damaged": 3
    },
    "noJan": 46,
-   "ms": 113942,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 116507,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "ohayopop": {
    "ok": true,
-   "listings": 244,
+   "listings": 245,
    "matched": 63,
    "refused": {
     "accessory": 22,
@@ -1051,9 +1051,9 @@
     "bundle": 3,
     "damaged": 3
    },
-   "noJan": 116,
-   "ms": 1605,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 117,
+   "ms": 1992,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "nekotwo": {
    "ok": true,
@@ -1066,22 +1066,22 @@
     "damaged": 2
    },
    "noJan": 505,
-   "ms": 34141,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 35195,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "ozziecollectables": {
    "ok": true,
-   "listings": 9221,
+   "listings": 9210,
    "matched": 2,
    "refused": {
     "not-a-line": 947,
     "bundle": 114,
     "damaged": 19,
-    "accessory": 606
+    "accessory": 603
    },
-   "noJan": 7533,
-   "ms": 60598,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 7525,
+   "ms": 63822,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "shumistore": {
    "ok": true,
@@ -1092,8 +1092,8 @@
     "accessory": 90
    },
    "noJan": 1706,
-   "ms": 50114,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 49601,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "sugoimart": {
    "ok": true,
@@ -1103,8 +1103,8 @@
     "not-a-line": 30
    },
    "noJan": 0,
-   "ms": 538,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 634,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "spiedagames": {
    "ok": true,
@@ -1115,37 +1115,37 @@
     "accessory": 28
    },
    "noJan": 126,
-   "ms": 52637,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 57702,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "theanimethrone": {
    "ok": true,
-   "listings": 570,
+   "listings": 578,
    "matched": 342,
    "refused": {
-    "not-a-line": 123,
+    "not-a-line": 126,
     "accessory": 20,
     "damaged": 1
    },
-   "noJan": 84,
-   "ms": 5242,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 89,
+   "ms": 4942,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "tohoanimation": {
    "ok": true,
-   "listings": 89,
+   "listings": 90,
    "matched": 21,
    "refused": {
     "accessory": 7,
     "not-a-line": 59
    },
-   "noJan": 2,
-   "ms": 823,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 3,
+   "ms": 1069,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "toyarena": {
    "ok": true,
-   "listings": 1973,
+   "listings": 1976,
    "matched": 1600,
    "refused": {
     "not-a-line": 174,
@@ -1153,9 +1153,9 @@
     "accessory": 82,
     "pre-owned": 5
    },
-   "noJan": 109,
-   "ms": 17391,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 112,
+   "ms": 16888,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "toynk": {
    "ok": true,
@@ -1169,19 +1169,19 @@
     "damaged": 1
    },
    "noJan": 2084,
-   "ms": 15492,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 18597,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "toyshnip": {
    "ok": true,
-   "listings": 874,
-   "matched": 816,
+   "listings": 875,
+   "matched": 817,
    "refused": {
     "accessory": 55
    },
    "noJan": 3,
-   "ms": 8545,
-   "lastOkAt": "2026-12-18T14:51:04.110Z",
+   "ms": 12145,
+   "lastOkAt": "2026-12-19T14:10:15.072Z",
    "mirrorOf": "superanimestore"
   },
   "ultimasupply": {
@@ -1193,34 +1193,8 @@
     "accessory": 1
    },
    "noJan": 19,
-   "ms": 2988,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "usagundamstore": {
-   "ok": true,
-   "listings": 4007,
-   "matched": 2618,
-   "refused": {
-    "not-a-line": 1078,
-    "accessory": 242,
-    "damaged": 3
-   },
-   "noJan": 66,
-   "ms": 50082,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "utopiatoys": {
-   "ok": true,
-   "listings": 647,
-   "matched": 67,
-   "refused": {
-    "bundle": 4,
-    "not-a-line": 242,
-    "accessory": 3
-   },
-   "noJan": 331,
-   "ms": 5631,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3103,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "sweetsandgeeks": {
    "ok": true,
@@ -1236,8 +1210,34 @@
     "bootleg": 1
    },
    "noJan": 17157,
-   "ms": 155761,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 146937,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "utopiatoys": {
+   "ok": true,
+   "listings": 646,
+   "matched": 67,
+   "refused": {
+    "bundle": 4,
+    "not-a-line": 241,
+    "accessory": 3
+   },
+   "noJan": 331,
+   "ms": 5481,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "usagundamstore": {
+   "ok": true,
+   "listings": 4015,
+   "matched": 2618,
+   "refused": {
+    "not-a-line": 1082,
+    "accessory": 242,
+    "damaged": 3
+   },
+   "noJan": 70,
+   "ms": 53442,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "hobbybee": {
    "ok": true,
@@ -1250,8 +1250,8 @@
     "damaged": 2
    },
    "noJan": 566,
-   "ms": 61644,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 60646,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animecity": {
    "ok": true,
@@ -1259,8 +1259,8 @@
    "matched": 3,
    "refused": {},
    "noJan": 4,
-   "ms": 3824,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3801,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "chonkycollectibles": {
    "ok": true,
@@ -1271,19 +1271,19 @@
     "accessory": 7
    },
    "noJan": 65,
-   "ms": 867,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1238,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gamezilla": {
    "ok": true,
-   "listings": 89,
-   "matched": 3,
+   "listings": 83,
+   "matched": 2,
    "refused": {
-    "not-a-line": 86
+    "not-a-line": 81
    },
    "noJan": 0,
-   "ms": 5717,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 5982,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "geekandco": {
    "ok": true,
@@ -1293,21 +1293,21 @@
     "not-a-line": 10
    },
    "noJan": 81,
-   "ms": 1907,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1886,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "nabema": {
    "ok": true,
-   "listings": 4927,
-   "matched": 1122,
+   "listings": 4929,
+   "matched": 1125,
    "refused": {
     "accessory": 142,
     "bundle": 82,
     "not-a-line": 32
    },
-   "noJan": 3549,
-   "ms": 37671,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 3548,
+   "ms": 40378,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "oomomo": {
    "ok": true,
@@ -1318,8 +1318,8 @@
     "accessory": 32
    },
    "noJan": 0,
-   "ms": 4453,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 4107,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "nendoworld": {
    "ok": true,
@@ -1333,8 +1333,8 @@
     "not-a-line": 215
    },
    "noJan": 3472,
-   "ms": 134275,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 135696,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "camdenanime": {
    "ok": true,
@@ -1347,8 +1347,8 @@
     "accessory": 18
    },
    "noJan": 126,
-   "ms": 1651,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2311,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "charmingsushi": {
    "ok": true,
@@ -1359,8 +1359,8 @@
     "accessory": 3
    },
    "noJan": 0,
-   "ms": 869,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 939,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "curibo": {
    "ok": true,
@@ -1372,20 +1372,20 @@
     "accessory": 2
    },
    "noJan": 200,
-   "ms": 6282,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 4370,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "prexhobby": {
    "ok": true,
-   "listings": 1557,
+   "listings": 1571,
    "matched": 0,
    "refused": {
-    "not-a-line": 1538,
+    "not-a-line": 1552,
     "accessory": 19
    },
    "noJan": 0,
-   "ms": 20378,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 20014,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "loadeddice": {
    "ok": true,
@@ -1397,34 +1397,34 @@
     "not-a-line": 10
    },
    "noJan": 133,
-   "ms": 5708,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 5424,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "oshoppu": {
    "ok": true,
-   "listings": 717,
-   "matched": 334,
+   "listings": 756,
+   "matched": 363,
    "refused": {
-    "not-a-line": 312,
+    "not-a-line": 319,
     "accessory": 38,
     "damaged": 1
    },
-   "noJan": 32,
-   "ms": 6409,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 35,
+   "ms": 7734,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "sincitycomics": {
    "ok": true,
-   "listings": 289,
-   "matched": 257,
+   "listings": 288,
+   "matched": 256,
    "refused": {
     "not-a-line": 5,
     "accessory": 9,
     "damaged": 2
    },
    "noJan": 16,
-   "ms": 2542,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2585,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "forbiddenplanet": {
    "ok": true,
@@ -1436,34 +1436,48 @@
     "not-a-line": 313
    },
    "noJan": 225,
-   "ms": 7458,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 7806,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "aniimeshop": {
    "ok": true,
-   "listings": 503,
+   "listings": 502,
    "matched": 82,
    "refused": {
-    "not-a-line": 130,
+    "not-a-line": 129,
     "accessory": 17
    },
    "noJan": 274,
-   "ms": 3623,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 5105,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "elbenwald": {
    "ok": true,
-   "listings": 670,
+   "listings": 673,
    "matched": 22,
    "refused": {
-    "accessory": 114,
-    "not-a-line": 42,
+    "accessory": 116,
+    "not-a-line": 41,
     "bundle": 4,
     "damaged": 1
    },
-   "noJan": 487,
-   "ms": 11287,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 489,
+   "ms": 12560,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "hobbyfigures": {
+   "ok": true,
+   "listings": 5891,
+   "matched": 2700,
+   "refused": {
+    "not-a-line": 2337,
+    "accessory": 769,
+    "damaged": 2,
+    "lucky-bag": 1
+   },
+   "noJan": 82,
+   "ms": 61362,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "fictionaryworld": {
    "ok": true,
@@ -1476,8 +1490,8 @@
     "damaged": 1
    },
    "noJan": 178,
-   "ms": 24115,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 22604,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "jumpichiban": {
    "ok": true,
@@ -1487,22 +1501,8 @@
     "not-a-line": 6
    },
    "noJan": 0,
-   "ms": 4801,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "hobbyfigures": {
-   "ok": true,
-   "listings": 5888,
-   "matched": 2701,
-   "refused": {
-    "not-a-line": 2337,
-    "accessory": 769,
-    "damaged": 2,
-    "lucky-bag": 1
-   },
-   "noJan": 78,
-   "ms": 69197,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 5080,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "orbitopia": {
    "ok": true,
@@ -1513,20 +1513,20 @@
     "accessory": 13
    },
    "noJan": 108,
-   "ms": 6504,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 6921,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "hobbyco": {
    "ok": true,
-   "listings": 838,
+   "listings": 836,
    "matched": 39,
    "refused": {
-    "not-a-line": 663,
+    "not-a-line": 661,
     "accessory": 8
    },
    "noJan": 128,
-   "ms": 9232,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 7685,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "japantoys": {
    "ok": true,
@@ -1538,47 +1538,47 @@
     "pre-owned": 1
    },
    "noJan": 6,
-   "ms": 7394,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 7125,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "nendoaddicts": {
    "ok": true,
-   "listings": 693,
-   "matched": 581,
+   "listings": 689,
+   "matched": 577,
    "refused": {
     "accessory": 71,
     "damaged": 1,
     "not-a-line": 13
    },
    "noJan": 27,
-   "ms": 33789,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 33377,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "sugoishop": {
    "ok": true,
-   "listings": 1679,
-   "matched": 1208,
+   "listings": 1701,
+   "matched": 1207,
    "refused": {
     "accessory": 174,
     "damaged": 1,
-    "not-a-line": 206
+    "not-a-line": 214
    },
-   "noJan": 90,
-   "ms": 22912,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 105,
+   "ms": 26513,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "raptorgames": {
    "ok": true,
-   "listings": 16687,
+   "listings": 16689,
    "matched": 5,
    "refused": {
-    "not-a-line": 16598,
+    "not-a-line": 16600,
     "bundle": 1,
     "damaged": 3
    },
    "noJan": 80,
-   "ms": 93136,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 91321,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "figurecentral": {
    "ok": true,
@@ -1591,8 +1591,8 @@
     "accessory": 8
    },
    "noJan": 20,
-   "ms": 523,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 817,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "popculturetengoku": {
    "ok": true,
@@ -1603,46 +1603,44 @@
     "accessory": 6
    },
    "noJan": 3,
-   "ms": 2502,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2646,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "treasuretrip": {
-   "ok": true,
-   "listings": 94,
-   "matched": 69,
-   "refused": {
-    "accessory": 5,
-    "not-a-line": 12
-   },
-   "noJan": 8,
-   "ms": 6908,
+   "ok": false,
+   "error": "https://treasuretrip.co.nz/wp-json/wc/store/v1/products?per_page=100&page=1&search=nendoroid: HTTP 403 {\n\t\"message\": \"Access denied by Imunify360 bot-protection. IPs used for automation should be whit",
+   "listings": 0,
+   "matched": 0,
+   "refused": {},
+   "noJan": 0,
+   "ms": 315,
    "lastOkAt": "2026-12-18T14:51:04.110Z"
   },
   "otakuhouse": {
    "ok": true,
-   "listings": 1252,
+   "listings": 1250,
    "matched": 56,
    "refused": {
-    "not-a-line": 1094,
+    "not-a-line": 1092,
     "accessory": 10
    },
    "noJan": 92,
-   "ms": 9401,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 12184,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "toycoin": {
    "ok": true,
-   "listings": 2570,
+   "listings": 2571,
    "matched": 1589,
    "refused": {
-    "not-a-line": 375,
+    "not-a-line": 376,
     "no-price": 3,
     "accessory": 226,
     "pre-owned": 297
    },
    "noJan": 80,
-   "ms": 22925,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 23800,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animeworks": {
    "ok": true,
@@ -1654,8 +1652,8 @@
     "no-price": 1
    },
    "noJan": 0,
-   "ms": 11874,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 12058,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "wonderlandgames": {
    "ok": true,
@@ -1666,48 +1664,20 @@
     "accessory": 1
    },
    "noJan": 33,
-   "ms": 121591,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 121043,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "onestopanime": {
    "ok": true,
-   "listings": 98,
+   "listings": 101,
    "matched": 58,
    "refused": {
-    "not-a-line": 25,
+    "not-a-line": 28,
     "accessory": 15
    },
    "noJan": 0,
-   "ms": 1250,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "navitoworld": {
-   "ok": true,
-   "listings": 8844,
-   "matched": 4130,
-   "refused": {
-    "not-a-line": 3493,
-    "accessory": 1166,
-    "damaged": 2,
-    "bundle": 5,
-    "lucky-bag": 1
-   },
-   "noJan": 47,
-   "ms": 51501,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "dokidokiland": {
-   "ok": true,
-   "listings": 702,
-   "matched": 343,
-   "refused": {
-    "not-a-line": 319,
-    "accessory": 28,
-    "lucky-bag": 1
-   },
-   "noJan": 11,
-   "ms": 6670,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1388,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "megaculture": {
    "ok": true,
@@ -1721,8 +1691,36 @@
     "bundle": 1
    },
    "noJan": 76,
-   "ms": 74327,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 61932,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "navitoworld": {
+   "ok": true,
+   "listings": 8848,
+   "matched": 4131,
+   "refused": {
+    "not-a-line": 3496,
+    "accessory": 1166,
+    "damaged": 2,
+    "bundle": 5,
+    "lucky-bag": 1
+   },
+   "noJan": 47,
+   "ms": 46881,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "dokidokiland": {
+   "ok": true,
+   "listings": 702,
+   "matched": 343,
+   "refused": {
+    "not-a-line": 319,
+    "accessory": 28,
+    "lucky-bag": 1
+   },
+   "noJan": 11,
+   "ms": 5504,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "manganim": {
    "ok": true,
@@ -1733,8 +1731,8 @@
     "not-a-line": 1
    },
    "noJan": 7,
-   "ms": 5961,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 6021,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animuchuu": {
    "ok": true,
@@ -1746,37 +1744,37 @@
     "damaged": 1
    },
    "noJan": 80,
-   "ms": 11433,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 11389,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "amuzzi": {
    "ok": true,
-   "listings": 2784,
-   "matched": 237,
+   "listings": 2889,
+   "matched": 236,
    "refused": {
-    "accessory": 251,
-    "not-a-line": 245,
+    "accessory": 281,
+    "not-a-line": 255,
     "bundle": 16,
     "bootleg": 1,
     "no-price": 1,
     "lucky-bag": 1
    },
-   "noJan": 2032,
-   "ms": 38599,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 2098,
+   "ms": 37357,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "finanime": {
    "ok": true,
-   "listings": 2775,
+   "listings": 2777,
    "matched": 1045,
    "refused": {
     "accessory": 413,
     "damaged": 2,
     "not-a-line": 193
    },
-   "noJan": 1122,
-   "ms": 71055,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 1124,
+   "ms": 70542,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "toyorgame": {
    "ok": true,
@@ -1788,8 +1786,8 @@
     "bundle": 1
    },
    "noJan": 514,
-   "ms": 4698,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 5467,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animecha": {
    "ok": true,
@@ -1799,20 +1797,20 @@
     "not-a-line": 96
    },
    "noJan": 2,
-   "ms": 1096,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1145,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "chroniclesinc": {
    "ok": true,
-   "listings": 117,
+   "listings": 116,
    "matched": 33,
    "refused": {
     "not-a-line": 22,
     "accessory": 7
    },
-   "noJan": 55,
-   "ms": 1054,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 54,
+   "ms": 955,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "kinokuniya": {
    "ok": true,
@@ -1823,13 +1821,13 @@
     "not-a-line": 139
    },
    "noJan": 0,
-   "ms": 3633,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3925,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "candytoyo": {
    "ok": true,
-   "listings": 3432,
-   "matched": 2933,
+   "listings": 3435,
+   "matched": 2935,
    "refused": {
     "accessory": 288,
     "not-a-line": 25,
@@ -1837,35 +1835,36 @@
     "no-price": 1,
     "damaged": 1
    },
-   "noJan": 179,
-   "ms": 26625,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
-  },
-  "hlj": {
-   "ok": true,
-   "listings": 489,
-   "matched": 261,
-   "refused": {
-    "accessory": 44,
-    "not-a-line": 6,
-    "not-orderable": 170
-   },
-   "noJan": 8,
-   "ms": 521467,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 180,
+   "ms": 25913,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "goodsmile-global": {
    "ok": true,
-   "listings": 261,
+   "listings": 259,
    "matched": 22,
    "refused": {
-    "accessory": 34,
+    "accessory": 32,
     "not-a-line": 6,
     "not-orderable": 199
    },
    "noJan": 0,
-   "ms": 615212,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 629436,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
+  },
+  "hlj": {
+   "ok": true,
+   "listings": 1083,
+   "matched": 328,
+   "refused": {
+    "accessory": 205,
+    "not-orderable": 529,
+    "damaged": 1,
+    "not-a-line": 8
+   },
+   "noJan": 12,
+   "ms": 709451,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "kurogami": {
    "ok": true,
@@ -1878,34 +1877,31 @@
     "damaged": 2
    },
    "noJan": 9,
-   "ms": 1362085,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1141766,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "figuya": {
    "ok": true,
-   "listings": 2574,
-   "matched": 1932,
+   "listings": 3643,
+   "matched": 2706,
    "refused": {
-    "accessory": 428,
-    "not-a-line": 99,
+    "accessory": 549,
+    "not-a-line": 210,
     "bundle": 2,
     "no-data": 51
    },
-   "noJan": 62,
-   "ms": 2498162,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 125,
+   "ms": 2464073,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "mangatori": {
-   "ok": true,
-   "listings": 834,
-   "matched": 657,
-   "refused": {
-    "accessory": 73,
-    "not-a-line": 70,
-    "no-data": 2
-   },
-   "noJan": 31,
-   "ms": 1496393,
+   "ok": false,
+   "error": "The operation was aborted due to timeout",
+   "listings": 0,
+   "matched": 0,
+   "refused": {},
+   "noJan": 0,
+   "ms": 76475,
    "lastOkAt": "2026-12-18T14:51:04.110Z"
   },
   "cardcollective": {
@@ -1918,24 +1914,24 @@
     "not-a-line": 2
    },
    "noJan": 54,
-   "ms": 10099,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 11205,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "infinitycollectables": {
    "ok": true,
-   "listings": 4013,
+   "listings": 4016,
    "matched": 312,
    "refused": {
-    "accessory": 609,
+    "accessory": 611,
     "damaged": 8,
     "not-a-line": 11,
     "bundle": 1,
     "bootleg": 1,
     "lucky-bag": 1
    },
-   "noJan": 3070,
-   "ms": 46655,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 3071,
+   "ms": 49279,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "animeimports": {
    "ok": true,
@@ -1949,21 +1945,21 @@
     "pre-owned": 3
    },
    "noJan": 3648,
-   "ms": 30556,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 30903,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "sccg": {
    "ok": true,
-   "listings": 289,
-   "matched": 257,
+   "listings": 288,
+   "matched": 256,
    "refused": {
     "not-a-line": 5,
     "accessory": 9,
     "damaged": 2
    },
    "noJan": 16,
-   "ms": 2903,
-   "lastOkAt": "2026-12-18T14:51:04.110Z",
+   "ms": 2487,
+   "lastOkAt": "2026-12-19T14:10:15.072Z",
    "mirrorOf": "sincitycomics"
   },
   "papajoeys": {
@@ -1976,8 +1972,8 @@
     "accessory": 2
    },
    "noJan": 7,
-   "ms": 585,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 515,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "stateofcomics": {
    "ok": true,
@@ -1989,13 +1985,13 @@
     "bundle": 3
    },
    "noJan": 124,
-   "ms": 3653,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 6674,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "mypops": {
    "ok": true,
-   "listings": 7028,
-   "matched": 153,
+   "listings": 7033,
+   "matched": 154,
    "refused": {
     "not-a-line": 251,
     "accessory": 311,
@@ -2003,9 +1999,9 @@
     "damaged": 10,
     "no-price": 11
    },
-   "noJan": 6246,
-   "ms": 55062,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 6250,
+   "ms": 64244,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "lakehartwellcollectibles": {
    "ok": true,
@@ -2017,8 +2013,8 @@
     "accessory": 13
    },
    "noJan": 558,
-   "ms": 3571,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3420,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "collecteebles": {
    "ok": true,
@@ -2030,20 +2026,20 @@
     "damaged": 2
    },
    "noJan": 937,
-   "ms": 6194,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 7493,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "fastbreakcollectables": {
    "ok": true,
-   "listings": 1158,
+   "listings": 1157,
    "matched": 31,
    "refused": {
-    "not-a-line": 1102,
+    "not-a-line": 1101,
     "accessory": 8
    },
    "noJan": 17,
-   "ms": 6903,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 6667,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gothamcentralcomics": {
    "ok": true,
@@ -2055,20 +2051,20 @@
     "damaged": 1
    },
    "noJan": 1276,
-   "ms": 8584,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 8787,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "topcutcomics": {
    "ok": true,
-   "listings": 825,
+   "listings": 826,
    "matched": 34,
    "refused": {
-    "not-a-line": 90,
+    "not-a-line": 94,
     "accessory": 17
    },
-   "noJan": 684,
-   "ms": 3890,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 681,
+   "ms": 4741,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "geekaboo": {
    "ok": true,
@@ -2078,8 +2074,8 @@
     "not-a-line": 7
    },
    "noJan": 0,
-   "ms": 4438,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 5258,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "boomloot": {
    "ok": true,
@@ -2091,33 +2087,33 @@
     "damaged": 20
    },
    "noJan": 9389,
-   "ms": 54495,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 66176,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "bananagames": {
    "ok": true,
-   "listings": 326,
+   "listings": 327,
    "matched": 20,
    "refused": {
-    "not-a-line": 292,
+    "not-a-line": 293,
     "accessory": 14
    },
    "noJan": 0,
-   "ms": 4591,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 4616,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "keyitemscollect": {
    "ok": true,
-   "listings": 673,
+   "listings": 681,
    "matched": 24,
    "refused": {
-    "not-a-line": 212,
+    "not-a-line": 211,
     "accessory": 18,
     "bundle": 1
    },
-   "noJan": 418,
-   "ms": 3891,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 427,
+   "ms": 4974,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "thecollectorsmith": {
    "ok": true,
@@ -2128,8 +2124,8 @@
     "accessory": 8
    },
    "noJan": 355,
-   "ms": 3531,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 4743,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "kanzengames": {
    "ok": true,
@@ -2140,23 +2136,23 @@
     "damaged": 2
    },
    "noJan": 142,
-   "ms": 2434,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2558,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "toysngeek": {
    "ok": true,
-   "listings": 1882,
+   "listings": 1880,
    "matched": 1,
    "refused": {
     "bundle": 3,
-    "accessory": 340,
+    "accessory": 339,
     "damaged": 4,
     "bootleg": 1,
     "not-a-line": 2
    },
-   "noJan": 1531,
-   "ms": 17134,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 1530,
+   "ms": 17702,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "awesomeccg": {
    "ok": true,
@@ -2167,8 +2163,8 @@
     "accessory": 20
    },
    "noJan": 212,
-   "ms": 31407,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 34609,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "crystalcollectablestcg": {
    "ok": true,
@@ -2176,8 +2172,8 @@
    "matched": 0,
    "refused": {},
    "noJan": 34,
-   "ms": 1976,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1939,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "entoyment": {
    "ok": true,
@@ -2188,21 +2184,21 @@
     "accessory": 1
    },
    "noJan": 321,
-   "ms": 7685,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 7111,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "fanofthesport": {
    "ok": true,
-   "listings": 732,
+   "listings": 729,
    "matched": 0,
    "refused": {
-    "not-a-line": 280,
+    "not-a-line": 278,
     "accessory": 3,
     "damaged": 1
    },
-   "noJan": 448,
-   "ms": 5591,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 447,
+   "ms": 5447,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "lost4toys": {
    "ok": true,
@@ -2215,8 +2211,8 @@
     "damaged": 1
    },
    "noJan": 329,
-   "ms": 2415,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3154,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "nexuslgs": {
    "ok": true,
@@ -2228,8 +2224,8 @@
     "bundle": 5
    },
    "noJan": 73,
-   "ms": 583,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 765,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "popcollectibles": {
    "ok": true,
@@ -2241,20 +2237,20 @@
     "bundle": 18
    },
    "noJan": 320,
-   "ms": 20080,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 20318,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "prohobbies": {
    "ok": true,
-   "listings": 677,
+   "listings": 671,
    "matched": 0,
    "refused": {
     "accessory": 82,
     "not-a-line": 38
    },
-   "noJan": 557,
-   "ms": 7103,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 551,
+   "ms": 5537,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "themightyhobby": {
    "ok": true,
@@ -2266,8 +2262,8 @@
     "bundle": 16
    },
    "noJan": 1237,
-   "ms": 17115,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 15868,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "thevaultsportscards": {
    "ok": true,
@@ -2275,19 +2271,19 @@
    "matched": 0,
    "refused": {},
    "noJan": 44,
-   "ms": 551,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 549,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "tkotoyco": {
    "ok": true,
-   "listings": 51,
+   "listings": 52,
    "matched": 0,
    "refused": {
     "not-a-line": 7
    },
-   "noJan": 44,
-   "ms": 1588,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 45,
+   "ms": 1508,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "toytreasure": {
    "ok": true,
@@ -2297,8 +2293,8 @@
     "accessory": 6
    },
    "noJan": 36,
-   "ms": 681,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1147,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "trademarksportscards": {
    "ok": true,
@@ -2306,21 +2302,21 @@
    "matched": 0,
    "refused": {},
    "noJan": 17,
-   "ms": 446,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 551,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "ajtoys": {
    "ok": true,
-   "listings": 1347,
+   "listings": 1343,
    "matched": 0,
    "refused": {
     "bundle": 2,
     "accessory": 14,
     "damaged": 1
    },
-   "noJan": 1330,
-   "ms": 6794,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 1326,
+   "ms": 7040,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "revcollectibles": {
    "ok": true,
@@ -2331,8 +2327,8 @@
     "not-a-line": 1
    },
    "noJan": 55,
-   "ms": 506,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 554,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "thecollectibleslounge": {
    "ok": true,
@@ -2343,21 +2339,21 @@
     "accessory": 5
    },
    "noJan": 147,
-   "ms": 1990,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 2273,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "thehobhub": {
    "ok": true,
-   "listings": 910,
+   "listings": 912,
    "matched": 0,
    "refused": {
     "accessory": 34,
     "damaged": 1,
     "not-a-line": 3
    },
-   "noJan": 872,
-   "ms": 5786,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 874,
+   "ms": 5185,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "troveofcollectibles": {
    "ok": true,
@@ -2367,21 +2363,21 @@
     "accessory": 85
    },
    "noJan": 22,
-   "ms": 695,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 961,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "lennies": {
    "ok": true,
-   "listings": 137,
+   "listings": 131,
    "matched": 0,
    "refused": {
     "accessory": 11,
     "bundle": 1,
     "not-a-line": 2
    },
-   "noJan": 123,
-   "ms": 3837,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 117,
+   "ms": 4148,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "springerhobbies": {
    "ok": true,
@@ -2392,33 +2388,33 @@
     "accessory": 85
    },
    "noJan": 11,
-   "ms": 9986,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 13143,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "thetoytemple": {
    "ok": true,
-   "listings": 184,
+   "listings": 183,
    "matched": 13,
    "refused": {
     "bundle": 33,
-    "accessory": 4,
-    "not-a-line": 1
+    "not-a-line": 1,
+    "accessory": 4
    },
-   "noJan": 133,
-   "ms": 1337,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 132,
+   "ms": 1648,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "hobbysag": {
    "ok": true,
-   "listings": 1354,
+   "listings": 1353,
    "matched": 0,
    "refused": {
     "accessory": 83,
     "not-a-line": 6
    },
-   "noJan": 1265,
-   "ms": 19879,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 1264,
+   "ms": 19989,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "underpaidcollectibles": {
    "ok": true,
@@ -2426,12 +2422,12 @@
    "matched": 1,
    "refused": {},
    "noJan": 72,
-   "ms": 546,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 728,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "epictradingcollectibles": {
    "ok": true,
-   "listings": 599,
+   "listings": 594,
    "matched": 0,
    "refused": {
     "not-a-line": 1,
@@ -2439,21 +2435,21 @@
     "damaged": 1,
     "pre-owned": 1
    },
-   "noJan": 584,
-   "ms": 6221,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 579,
+   "ms": 4307,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "funtimetoysandgifts": {
    "ok": true,
-   "listings": 9904,
+   "listings": 9901,
    "matched": 3,
    "refused": {
-    "not-a-line": 9436,
+    "not-a-line": 9433,
     "accessory": 22
    },
    "noJan": 443,
-   "ms": 51809,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 54160,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "metagames": {
    "ok": true,
@@ -2463,20 +2459,20 @@
     "damaged": 5
    },
    "noJan": 51,
-   "ms": 580,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 839,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "rocketcitytoys": {
    "ok": true,
-   "listings": 7604,
+   "listings": 7575,
    "matched": 0,
    "refused": {
-    "not-a-line": 7583,
+    "not-a-line": 7554,
     "accessory": 9
    },
    "noJan": 12,
-   "ms": 40715,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 56972,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "balancegamingfl": {
    "ok": true,
@@ -2484,8 +2480,8 @@
    "matched": 0,
    "refused": {},
    "noJan": 11,
-   "ms": 1105,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 529,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "peeblescomicsandgames": {
    "ok": true,
@@ -2495,22 +2491,22 @@
     "not-a-line": 116
    },
    "noJan": 10,
-   "ms": 815,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 967,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "thegeekinme": {
    "ok": true,
-   "listings": 1334,
+   "listings": 1332,
    "matched": 0,
    "refused": {
-    "pre-owned": 846,
+    "pre-owned": 845,
     "accessory": 37,
     "bundle": 17,
     "not-a-line": 13
    },
-   "noJan": 421,
-   "ms": 23321,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 420,
+   "ms": 23139,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "labubuau": {
    "ok": true,
@@ -2521,8 +2517,8 @@
     "accessory": 58
    },
    "noJan": 124,
-   "ms": 1686,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 1731,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "toyqube": {
    "ok": true,
@@ -2532,8 +2528,8 @@
     "not-a-line": 568
    },
    "noJan": 0,
-   "ms": 3574,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 3619,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "yorokonde": {
    "ok": true,
@@ -2545,19 +2541,19 @@
     "damaged": 1
    },
    "noJan": 1687,
-   "ms": 6410604,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "ms": 6223832,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "gamersheek": {
    "ok": true,
-   "listings": 545,
-   "matched": 304,
+   "listings": 543,
+   "matched": 312,
    "refused": {
-    "name-price": 99
+    "name-price": 83
    },
-   "noJan": 142,
-   "ms": 1009261,
-   "lastOkAt": "2026-12-18T14:51:04.110Z"
+   "noJan": 148,
+   "ms": 948206,
+   "lastOkAt": "2026-12-19T14:10:15.072Z"
   },
   "bigbadtoystore": {
    "ok": false,
@@ -2566,7 +2562,7 @@
    "matched": 0,
    "refused": {},
    "noJan": 0,
-   "ms": 679
+   "ms": 637
   }
  },
  "ebay": {

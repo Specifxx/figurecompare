@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-18T14:51:07.119Z",
+ "generatedAt": "2026-12-19T14:10:18.017Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -33,17 +33,6 @@
   }
  },
  "items": [
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "US",
-   "title": "Nendoroid Astarion: Camp Clothes Ver. (Basic)",
-   "url": "https://figurecompare.com/figure/nendoroid-astarion-camp-clothes-ver-basic-3157",
-   "cents": 2890,
-   "currency": "USD",
-   "store": "Nekotwo",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232591622.jpg?v=1795596850&width=600"
-  },
   {
    "kind": "preorder",
    "cluster": "hobby",
@@ -81,6 +70,17 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "US",
+   "title": "POP UP PARADE Berserk - Femto L Size",
+   "url": "https://figurecompare.com/figure/pop-up-parade-femto-l-size-berserk",
+   "cents": 5500,
+   "currency": "USD",
+   "store": "Good Game Anime",
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/berserk-pop-up-parade-femto-l-size_1.jpg?v=1794530377&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "US",
    "title": "POP UP PARADE Witch Hat Atelier - Coco L Size",
    "url": "https://figurecompare.com/figure/pop-up-parade-witch-hat-atelier-coco-l-size",
    "cents": 6500,
@@ -98,20 +98,6 @@
    "currency": "USD",
    "store": "Japan Figure Store",
    "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/kasane-teto-pop-up-parade-kasane-teto-synthesizer-v-ai-version-l-size_1.jpg?v=1792126062&width=600"
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "POP UP PARADE Inuyasha",
-   "url": "https://figurecompare.com/figure/pop-up-parade-inuyasha",
-   "cents": 1769,
-   "currency": "GBP",
-   "store": "Loaded Dice",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/40E43F46-55D2-11EF-A5FB-272E661BFA1B-S.png?v=1742752839&width=600",
-   "refCents": 3750,
-   "refLabel": "dearest store",
-   "savingPct": 53
   },
   {
    "kind": "deal",
@@ -184,6 +170,31 @@
    "savingPct": 39
   },
   {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Nendoroid Roy Mustang",
+   "url": "https://figurecompare.com/figure/nendoroid-fullmetal-alchemist-brotherhood-roy-mustang-823",
+   "cents": 4395,
+   "currency": "GBP",
+   "store": "Hobby Figures",
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580828675759.png?v=1773149795&width=600",
+   "refCents": 7195,
+   "refLabel": "dearest store",
+   "savingPct": 39
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Nendoroid Hatsune Miku: Unshuttered Sekai Ver.",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-unshuttered-sekai-ver-2904",
+   "cents": 4495,
+   "currency": "GBP",
+   "store": "Gamersheek",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/NendoroidHatsuneMikuUnshutteredSEKAIVer._01.jpg?v=1773896971&width=600"
+  },
+  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "UK",
@@ -220,12 +231,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Demon Slayer - Zenitsu Agatsuma",
-   "url": "https://figurecompare.com/figure/nendoroid-demon-slayer-kimetsu-no-yaiba-zenitsu-agatsuma-1334-63220",
-   "cents": 4795,
+   "title": "Nendoroid Magic Knight Rayearth - Fuu Hououji",
+   "url": "https://figurecompare.com/figure/nendoroid-magic-knight-rayearth-fuu-hououji-3162",
+   "cents": 5295,
    "currency": "GBP",
    "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/Nendoroid-Zenitsu-Agatsuma1.png?v=1773798937&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/083f8f46-5d87-47b7-a0fd-095991025dd7-L.png?v=1796062532&width=600"
   },
   {
    "kind": "preorder",
@@ -237,17 +248,6 @@
    "currency": "GBP",
    "store": "Hobby Figures",
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/25_2706e2b4-ce7e-461c-83cb-c63b57bd7506.png?v=1790752852&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid STEEL BALL RUN JoJo's Bizarre Adventure - Johnny Joestar",
-   "url": "https://figurecompare.com/figure/nendoroid-steel-ball-run-jojos-bizarre-adventure-johnny-joestar-3196",
-   "cents": 5495,
-   "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4573699569173.jpg?v=1794990632&width=600"
   },
   {
    "kind": "preorder",
@@ -497,7 +497,7 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid hololive production - Tokino Sora",
+   "title": "Nendoroid Tokino Sora",
    "url": "https://figurecompare.com/figure/nendoroid-hololive-production-tokino-sora-1707",
    "cents": 5000,
    "currency": "EUR",
@@ -520,6 +520,20 @@
    "refCents": 10995,
    "refLabel": "dearest store",
    "savingPct": 55
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "EU",
+   "title": "Nendoroid Miroku",
+   "url": "https://figurecompare.com/figure/nendoroid-inuyasha-miroku-1735",
+   "cents": 2980,
+   "currency": "EUR",
+   "store": "Yorokonde",
+   "image": "https://cdn.shopify.com/s/files/1/0428/3347/7798/products/STL215192.jpg?v=1762450032&width=600",
+   "refCents": 6499,
+   "refLabel": "dearest store",
+   "savingPct": 54
   },
   {
    "kind": "preorder",
@@ -547,23 +561,34 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Attack on Titan - Reiner Braun",
-   "url": "https://figurecompare.com/figure/nendoroid-attack-on-titan-reiner-braun-1893",
-   "cents": 5499,
+   "title": "Nendoroid Clannad - Nagisa Furukawa",
+   "url": "https://figurecompare.com/figure/nendoroid-clannad-nagisa-furukawa-869",
+   "cents": 6199,
    "currency": "EUR",
-   "store": "Figuya",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/attack-on-titan-nendoroid-reiner-braun_1.jpg?v=1789100814&width=600"
+   "store": "AniMuchuu",
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232584082.png?v=1780495879&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Satoru Gojo: Tokyo Jujutsu High School Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-jujutsu-kaisen-gojo-satoru-jusen-ver-2205",
-   "cents": 6100,
+   "title": "Nendoroid Frieren",
+   "url": "https://figurecompare.com/figure/nendoroid-frieren-2367",
+   "cents": 6300,
    "currency": "EUR",
    "store": "Amuzzi",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/93_3235c393-721b-433b-ad23-5eb9fa8521e1.png?v=1795025302&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/frieren_beyond_journeys_end_nendoroid_frieren_cb36b.jpg?v=1778299475&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "EU",
+   "title": "Nendoroid Ace Attorney - Miles Edgeworth",
+   "url": "https://figurecompare.com/figure/nendoroid-ace-attorney-miles-edgeworth-1762",
+   "cents": 7399,
+   "currency": "EUR",
+   "store": "AniMuchuu",
+   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/7d126062-231a-4cf1-bc98-2135a520344c.jpg?v=1789362949&width=600"
   },
   {
    "kind": "preorder",
@@ -575,17 +600,6 @@
    "currency": "EUR",
    "store": "AniMuchuu",
    "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/honkai-star-rail-nendoroid-anaxa_1.jpg?v=1781851182&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "Nendoroid Celestia Ludenberg",
-   "url": "https://figurecompare.com/figure/nendoroid-celestia-ludenberg-3112",
-   "cents": 7899,
-   "currency": "EUR",
-   "store": "AniMuchuu",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/danganronpa-nendoroid-celestia-ludenberg_1.jpg?v=1785481189&width=600"
   },
   {
    "kind": "deal",
@@ -694,6 +708,17 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
+   "title": "Nendoroid HATSUNE MIKU: COLORFUL STAGE! - Otori Emu",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-colorful-stage-otori-emu",
+   "cents": 7500,
+   "currency": "SGD",
+   "store": "ToyCoin",
+   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/e453b77d-9197-4057-8a18-39f7cdc1142d.jpg?v=1797587121&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "SG",
    "title": "Nendoroid Berserk: The Golden Age Arc - Memorial Edition - Femto",
    "url": "https://figurecompare.com/figure/nendoroid-berserk-the-golden-age-arc-memorial-edition-femto-3101",
    "cents": 8000,
@@ -711,17 +736,6 @@
    "currency": "SGD",
    "store": "ToyCoin",
    "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/9603efcf-bf67-4c7a-8635-f19f6b00a15b-L.png?v=1797294464&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "SG",
-   "title": "Nendoroid hololive production - Ouro Kronii",
-   "url": "https://figurecompare.com/figure/nendoroid-hololive-production-ouro-kronii-3212",
-   "cents": 9200,
-   "currency": "SGD",
-   "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/f4b7a2e2-dd4b-4f98-9625-e9f9aa3aee78-L.png?v=1796957548&width=600"
   }
  ]
 }
