@@ -26,6 +26,7 @@ import { BottomNav } from "@/components/BottomNav";
 import { BOTTOM_NAV } from "@/lib/bottom-nav";
 import { PhoneEbayDock } from "@/components/PhoneEbayDock";
 import { SideRails } from "@/components/SideRails";
+import { NoPopupsForPremium } from "@/components/Premium";
 import { SiteTakeover } from "@/components/SiteTakeover";
 
 
@@ -91,7 +92,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Black Friday and after: real Amazon and eBay products in a corner card, once a visit (owner, 2026-11-28). */}
         <DealsPopup />
         {/* The takeover pop-up (owner, 2026-12-18): Funko Pop and Pop Mart first, eBay searches, browser only (SiteTakeover.tsx). */}
-        <SiteTakeover />
+        <NoPopupsForPremium>
+          <SiteTakeover />
+        </NoPopupsForPremium>
         <Analytics />
         <ShareArrival />
         {/* The phone bottom nav (components/BottomNav.tsx, lib/bottom-nav.ts): browser only, phones only, BOTTOM_NAV is its switch. */}
