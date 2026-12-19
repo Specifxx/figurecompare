@@ -14,7 +14,8 @@ import type { RegionCode } from "@/site";
 import type { TakeoverTile } from "@/lib/takeover-tiles";
 
 /** The kill switch for this site. */
-export const SITE_TAKEOVER_ON = true;
+// Off since 19 Dec 2026 (owner: "Tone it down"; the pop-up retention read found eBay-only pop-ups earn almost nothing). Kit k3.
+export const SITE_TAKEOVER_ON = false;
 
 type RegionJson = { tiles: TakeoverTile[]; all: string | null };
 
