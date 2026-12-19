@@ -6,6 +6,7 @@ import { ThemeToggle } from "./ThemeToggle";
 import { MobileMenu } from "./MobileMenu";
 import { EbayNavBox } from "./EbayStrip";
 import { CartHeaderLink } from "./cart/CartHeaderLink";
+import { AccountHeaderLink } from "./Premium";
 import { HeaderMenus } from "./HeaderMenus";
 import type { HeaderMenu, NavGroup } from "@/lib/nav";
 
@@ -24,6 +25,7 @@ export function Header({ groups, menus }: { groups: NavGroup[]; menus: HeaderMen
           <SearchBox />
         </div>
         <div className="ml-auto flex items-center gap-2">
+          <AccountHeaderLink />
           <RegionPicker compact />
           <ThemeToggle />
           {/* The cart list (components/cart, owner 2026-11-06); below md it sits beside the search. */}
