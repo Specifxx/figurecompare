@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "site": "figurecompare.com",
+ "at": "2026-12-19T05:47:29.143Z",
+ "overall": "warn",
+ "checks": [
+  {
+   "name": "Live site",
+   "status": "ok",
+   "detail": "HTTP 200"
+  },
+  {
+   "name": "Search index",
+   "status": "ok",
+   "detail": "2911 figures live"
+  },
+  {
+   "name": "Daily price import",
+   "status": "ok",
+   "detail": "14.9h old"
+  },
+  {
+   "name": "Store imports",
+   "status": "warn",
+   "detail": "boardwipe: https://boardwipe.com/collections/anime-figures/products.json?limit=250&page=1&country=US: HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Typ; bigbadtoystore: https://www.bigbadtoystore.com/sitemap-index.xml: HTTP 403; hlj: only 489 products seen (expected 1000+): its paging may have changed"
+  },
+  {
+   "name": "Catalogue",
+   "status": "ok",
+   "detail": "2911 figures"
+  },
+  {
+   "name": "Data size",
+   "status": "ok",
+   "detail": "6.1 MB"
+  },
+  {
+   "name": "Family feed (sister sites)",
+   "status": "ok",
+   "detail": "14.9h old"
+  },
+  {
+   "name": "Yen exchange rates",
+   "status": "ok",
+   "detail": "ECB 2026-12-17"
+  },
+  {
+   "name": "Hype lists",
+   "status": "ok",
+   "detail": "14 stores' best-seller lists in use, 4 live seeds"
+  },
+  {
+   "name": "Amazon ASINs",
+   "status": "ok",
+   "detail": "US 1359 ASINs (0 waiting); UK 717 ASINs (125 waiting); CA 0 ASINs (356 waiting); EU 0 ASINs (132 waiting); AU 0 ASINs (349 waiting)"
+  },
+  {
+   "name": "eBay listings",
+   "status": "ok",
+   "detail": "off: the keyset's calls are TCG Prices' and WargameCompare's (FIGURE_EBAY not on)"
+  }
+ ]
+}
