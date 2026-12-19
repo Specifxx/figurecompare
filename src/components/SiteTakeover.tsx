@@ -1,4 +1,5 @@
 "use client";
+import { POPUPS_ON } from "@/lib/traffic-gate";
 // The takeover pop-up (owner, 2026-12-16: "All sites should have popups"; 2026-12-18: FigureCompare back on the Dex engine's look,
 // boxes first). The family's takeover (lib/takeover-kit.ts has the rules, the same file on every site that runs it), on this
 // site's one programme: eBay searches (no TCGplayer for figures, never Amazon in a pop-up). It overrides the family's no-pop-up
@@ -15,7 +16,7 @@ import type { TakeoverTile } from "@/lib/takeover-tiles";
 
 /** The kill switch for this site. */
 // Off since 19 Dec 2026 (owner: "Tone it down"; the pop-up retention read found eBay-only pop-ups earn almost nothing). Kit k3.
-export const SITE_TAKEOVER_ON = false;
+export const SITE_TAKEOVER_ON = (false) && POPUPS_ON; // traffic gate (owner, 19 Dec 2026)
 
 type RegionJson = { tiles: TakeoverTile[]; all: string | null };
 

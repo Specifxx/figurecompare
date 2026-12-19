@@ -1,3 +1,4 @@
+import { ADS_ON } from "@/lib/traffic-gate";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/react";
@@ -83,7 +84,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </div>
         <Footer updated={meta ? niceDate(meta.updatedAt) : null} />
         {/* Ad cards in the gutters from 1600px (owner, 2026-12-06): fixed, so they never move the page. */}
-        <SideRails />
+        {ADS_ON && <SideRails />}
         <QuickView />
         {/* Rate us (owner, 2026-11-03): the corner card, asking only after real use; RiftCompare keeps the ratings. */}
         <RateCard />
