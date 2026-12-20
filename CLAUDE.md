@@ -118,6 +118,15 @@ mascot, sparkles, kaomoji or emoji decoration. The anime touch stays light: the 
 Never use character art, official logos or anime screenshots as decoration; product photos are the stores' own,
 hotlinked. Respect `prefers-reduced-motion`. The link preview is drawn by `scripts/og/render.mjs` from real data.
 
+## Guide and blog thumbnails: a real product photo, always (owner, 2026-12-18)
+
+"Make sure all the guides we output have an image thumbnail of an actual product or card or item ... a requirement for any guide
+or blog we write in the future." Every post names its lines in `POST_LINES` (`src/lib/blog-photos.ts`); its picture is the stores'
+own photos of the most-stocked figure of each line in today's data (`postPhotos`, drawn by `PostThumb`, hotlinked): its card on
+the home page and /blog, its header picture, og:image and JSON-LD image. Never a drawn text-only cover, a generic illustration or AI
+art. `tests/blog-photos.test.ts` fails a post without one. The home page's guides row sits right after the figure shelves and
+shows on phones (owner, 2026-12-20).
+
 ## The site watches itself
 
 `ops-monitor.yml` runs `scripts/ops-monitor.ts` every three hours; a failing check fails the run and GitHub emails

@@ -15,6 +15,7 @@ import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
 import { CreatorsCornerBadge } from "@/components/creators/CreatorsCornerBadge";
 import { JsonLd, faqLd, siteLd } from "@/lib/seo";
 import { POSTS } from "@/content/blog";
+import { PostThumb } from "@/components/PostThumb";
 import { SiteReviews } from "@/components/site-reviews/SiteReviews";
 
 export const metadata: Metadata = {
@@ -128,6 +129,25 @@ export default function Home() {
           );
         })}
 
+        {/* Guides high on the page, on phones too (owner, 2026-12-20: "blogs and guides are our biggest lever to get visitors"):
+            right after the figure shelves, before the eBay strip, each with real figure photos (lib/blog-photos.ts). A
+            sideways row on a phone, a grid from sm up. Until then it sat near the bottom and was hidden on phones. */}
+        <Section title="Guides" href="/blog" more="All guides">
+          <ul role="list" className="-mx-4 flex snap-x gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
+            {[...POSTS].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6).map((p) => (
+              <li key={p.slug} className="w-[78%] shrink-0 snap-start sm:w-auto">
+                <Link prefetch={false} href={`/blog/${p.slug}`} className="sticker tile-hover group flex h-full flex-col overflow-hidden">
+                  <PostThumb slug={p.slug} title={p.title} />
+                  <span className="flex flex-1 flex-col p-4">
+                    <span className="font-semibold leading-snug group-hover:underline">{p.title}</span>
+                    <span className="mt-1.5 line-clamp-2 text-sm text-soft">{p.description}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+
         {/* The eBay strip sits under the figure shelves, never above them (2026-11-19: on a phone it was the first thing after
             the hero, an ad above the page's own content). */}
         <EbayStrip className="mt-10" placement="home" queries={SITE_QUERIES} figures={featuredPopular(30)} title="Collectibles on eBay" />
@@ -171,25 +191,6 @@ export default function Home() {
         </section>
 
         {/* The site's own star score and approved reviews (owner, 2026-11-03), loaded in the browser; nothing until there is a rating. */}
-        {/* Guides with thumbnails (owner, 2026-11-09): every post on the home page, server-rendered, below the figures. */}
-        <div className="hidden sm:block">
-        <Section title="Guides" href="/blog" more="All guides">
-          <ul role="list" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[...POSTS].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6).map((p) => (
-              <li key={p.slug}>
-                <Link prefetch={false} href={`/blog/${p.slug}`} className="sticker tile-hover group flex h-full flex-col overflow-hidden">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={p.image.src} alt={p.image.alt} width={1200} height={630} loading="lazy" decoding="async" className="aspect-[1200/630] w-full object-cover" />
-                  <span className="flex flex-1 flex-col p-4">
-                    <span className="font-semibold leading-snug group-hover:underline">{p.title}</span>
-                    <span className="mt-1.5 line-clamp-2 text-sm text-soft">{p.description}</span>
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </Section>
-        </div>
 
         <SiteReviews className="mt-14" />
 

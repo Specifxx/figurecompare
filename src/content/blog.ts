@@ -7,7 +7,7 @@ export interface Post {
   description: string;
   /** The real publication date (YYYY-MM-DD), never a backdate. */
   date: string;
-  /** The post's own thumbnail (public/blog/<slug>.jpg, 1200×630): its link preview and the picture on its card. */
+  /** The old drawn cover (public/blog/<slug>.jpg). No longer shown since 2026-12-20: a post's picture is real figure photos (lib/blog-photos.ts). */
   image: { src: string; alt: string };
 }
 

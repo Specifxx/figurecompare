@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { POSTS } from "@/content/blog";
+import { PostThumb } from "@/components/PostThumb";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
 import { PageHead } from "@/components/Section";
 import { niceDate } from "@/lib/format";
@@ -21,8 +22,7 @@ export default function Blog() {
         {POSTS.map((p) => (
           <li key={p.slug}>
             <Link prefetch={false} href={`/blog/${p.slug}`} className="sticker group flex h-full flex-col overflow-hidden">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={p.image.src} alt={p.image.alt} width={1200} height={630} loading="lazy" decoding="async" className="aspect-[1200/630] w-full object-cover" />
+              <PostThumb slug={p.slug} title={p.title} />
               <div className="flex flex-1 flex-col p-5">
                 <p className="text-xs text-soft">{niceDate(p.date)}</p>
                 <h2 className="h-display mt-1.5 text-xl leading-snug group-hover:text-pink-deep">{p.title}</h2>
