@@ -1724,3 +1724,12 @@ flagship sites ... can have those pop-up ads." Flagships (RiftCompare, DexCompar
   `&& ADS_ON`, every pop-up switch `&& POPUPS_ON` (`tests/traffic-gate.test.ts`). The gate only turns things off: a switch that
   is false stays false. Paid price rows, buy buttons and Premium are not ads here and are never gated.
 - The site switches on by itself at the first build after it crosses a line. Never hand-edit the JSON to force ads on.
+
+## Guides high on the home page, with real figure photos (owner, 2026-12-18 and 2026-12-20)
+
+Bill, 20 Dec: "blogs and guides are our biggest lever to get visitors ... I see a lot of sites putting it on the homepage." The
+home page's Guides row moves from near the bottom (and hidden on phones since 2026-11-19) to right after the figure shelves,
+before the eBay strip, as a sideways row on a phone. FigureCompare was paused when the 18 Dec photo rule rolled out, so its three
+posts still showed drawn text covers; now every post's card, header, og:image and JSON-LD image are real store photos of the
+most-stocked figure of each line it is about (`lib/blog-photos.ts`, `components/PostThumb.tsx`, `tests/blog-photos.test.ts`).
+The old covers stay in public/blog, unused.
