@@ -7,6 +7,10 @@
 import { useEffect, useState } from "react";
 import { useRegion } from "@/components/RegionPicker";
 import type { RailTile, Rails } from "@/lib/side-rails";
+import { ADS_ON } from "@/lib/traffic-gate";
+
+// Side rails OFF (owner, 2026-12-21: "too much of us, repels people"; 6-20 Dec they earned A$128 tagged). Flip to true to restore.
+export const SIDE_RAILS_ON = (false) && ADS_ON;
 
 const loaded = new Map<string, Promise<Rails | null>>();
 function load(region: string): Promise<Rails | null> {
@@ -25,13 +29,14 @@ function useRails(): Rails | null {
   const region = useRegion();
   const [rails, setRails] = useState<Rails | null>(null);
   useEffect(() => {
+    if (!SIDE_RAILS_ON) return;
     let live = true;
     load(region).then((r) => live && setRails(r));
     return () => {
       live = false;
     };
   }, [region]);
-  return rails?.region === region ? rails : null;
+  return SIDE_RAILS_ON && rails?.region === region ? rails : null;
 }
 
 function Rect({ tile }: { tile: RailTile }) {
