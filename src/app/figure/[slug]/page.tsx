@@ -16,6 +16,7 @@ import { RegionTabs } from "@/components/RegionPicker";
 import { TileGrid } from "@/components/FigureTile";
 import { OutLink } from "@/components/OutLink";
 import { PaidAlt } from "@/components/PaidAlt";
+import { BuyBarReveal } from "@/components/BuyBarReveal";
 import { paidAlternativeFor } from "@/lib/paid-alternative";
 import { ShareButton } from "@/components/ShareButton";
 import { shareTexts } from "@/lib/share-texts";
@@ -248,7 +249,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
       </section>
 
       <section className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-        <div>
+        <div data-price-table>
           <h2 className="h-display mb-3 text-2xl">Every store&apos;s price</h2>
           {REGIONS.map((r) => (
             <div key={r.code} className={`rp rp-${r.code}`}>
@@ -327,54 +328,33 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
         <Faq f={f} regions={regions} />
       </section>
 
-      {/* Phone buy bar: the region's cheapest orderable store, always in reach. */}
+      {/* Phone buy bar: the region's cheapest, slid up only once the visitor has scrolled past the price table (owner,
+          2026-12-22: calmer pages). One line, one button: no second eBay button and no paid-alternative line in it. */}
       {REGIONS.map((r) => {
         const low = lowestOrderable(f.offers[r.code]);
-        const alt = low ? paidAlternativeFor(f, r.code, "buybar_alt") : null;
+        if (!low) return null;
         const pick = ebay[r.code];
-        const ebayBest = r.code !== "JP" && !!pick && pick.p > 0 && !!low && pick.p < low.p && pick.p >= low.p * 0.75;
-        const buyHref = low ? storeUrl(low.s, low.u) : "";
-        const buyCheckout = !!low && isCheckoutLink(buyHref);
+        const ebayBest = r.code !== "JP" && !!pick && pick.p > 0 && pick.p < low.p && pick.p >= low.p * 0.75;
+        const buyHref = storeUrl(low.s, low.u);
+        const buyCheckout = isCheckoutLink(buyHref);
         const ebayHref = pick ? ebayAffiliateUrl(pick.u, subId(r.code, "buybar", f.jan)) : "";
         return (
           <div key={r.code} className={`rp rp-${r.code}`}>
-            {/* data-buybar: the phone bottom nav yields to it (BottomNav.tsx); without it the nav sat on top of this bar (2026-12-07). */}
-            <div data-buybar className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-end gap-2 border-t border-line bg-card/95 px-3 py-2 backdrop-blur md:hidden">
-              {/* One line each, nothing squeezed: the price steps aside on the narrowest phones so both buttons always fit. */}
-              <div className="min-w-0 flex-1 max-[359px]:hidden">
-                {low ? (
-                  <>
-                    <p className="truncate text-xs leading-snug text-soft">{ebayBest ? "eBay" : storeName(low.s)}</p>
-                    <p className="h-display whitespace-nowrap text-base text-pink-deep">{ebayBest && pick ? money(pick.p, r.code) : money(low.p, r.code)}</p>
-                    {alt && (
-                      <PaidAlt
-                        className="text-xs"
-                        price={money(alt.c.p, r.code)}
-                        name={alt.c.name}
-                        pctMore={alt.pctMore}
-                        href={alt.c.href}
-                        at={alt.c.at}
-                        event={{ source: alt.c.source, region: r.code, placement: "buybar_alt", jan: f.jan }}
-                      />
-                    )}
-                  </>
-                ) : (
-                  <p className="text-sm text-soft">No store {r.phrase} has it in stock</p>
-                )}
-              </div>
-              {!ebayBest && <EbayButton f={f} region={r.code} pick={ebay[r.code]} placement="buybar_ebay" className="shrink-0 whitespace-nowrap px-2 py-2 text-[11px]" />}
+            {/* data-buybar (set by BuyBarReveal): the phone bottom nav yields to it while it shows (BottomNav.tsx). */}
+            <BuyBarReveal className="fixed inset-x-0 bottom-0 z-30 flex items-center gap-2 border-t border-line bg-card/95 px-3 py-1.5 backdrop-blur md:hidden">
+              <p className="min-w-0 flex-1 truncate text-sm text-soft">
+                <span className="h-display text-base text-pink-deep">{ebayBest && pick ? money(pick.p, r.code) : money(low.p, r.code)}</span> at {ebayBest ? "eBay" : storeName(low.s)}
+              </p>
               {ebayBest && pick ? (
-                <OutLink href={ebayHref} event={{ source: "ebay", region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop shrink-0 whitespace-nowrap bg-buy text-white">
+                <OutLink href={ebayHref} event={{ source: "ebay", region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop shrink-0 whitespace-nowrap bg-buy px-3 py-1.5 text-sm text-white">
                   Buy on eBay
                 </OutLink>
               ) : (
-                low && (
-                  <OutLink href={buyHref} event={{ source: low.s, region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop shrink-0 whitespace-nowrap bg-buy px-3 text-sm text-white">
-                    {buyCheckout ? "Go to checkout" : "Buy"}
-                  </OutLink>
-                )
+                <OutLink href={buyHref} event={{ source: low.s, region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop shrink-0 whitespace-nowrap bg-buy px-3 py-1.5 text-sm text-white">
+                  {buyCheckout ? "Go to checkout" : "Buy"}
+                </OutLink>
               )}
-            </div>
+            </BuyBarReveal>
           </div>
         );
       })}
