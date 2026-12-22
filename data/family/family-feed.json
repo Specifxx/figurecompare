@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-21T16:19:37.218Z",
+ "generatedAt": "2026-12-22T16:07:27.626Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -264,6 +264,20 @@
    "savingPct": 60
   },
   {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "CA",
+   "title": "Funko Pop! One Piece Nami Crying (2024) - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-one-piece-nami-1772",
+   "cents": 999,
+   "currency": "CAD",
+   "store": "Hobbiesville",
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/FUN80366--One-Piece-Nami-Sitting-Crying-Pop_-02.jpg?v=1736393570&width=600",
+   "refCents": 2499,
+   "refLabel": "dearest store",
+   "savingPct": 60
+  },
+  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "CA",
@@ -300,23 +314,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "CA",
-   "title": "Nendoroid Hatsune Miku: Decomiku (Darkness)",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-decomiku-darkness-3007",
+   "title": "Nendoroid Hatsune Miku V3",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-v3-2360",
    "cents": 12300,
    "currency": "CAD",
    "store": "Navito World",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/182.png?v=1795411912&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "CA",
-   "title": "Nendoroid Hatsune Miku: Decomiku (Lightness)",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-decomiku-lightness-3006",
-   "cents": 12300,
-   "currency": "CAD",
-   "store": "Navito World",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/181_dec0a1f8-4fa7-4585-bde5-96130887905a.png?v=1795411926&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/100_510aab23-74b1-46e0-b6d4-9bb92fc56bb5.png?v=1794992543&width=600"
   },
   {
    "kind": "preorder",
@@ -328,6 +331,17 @@
    "currency": "CAD",
    "store": "Navito World",
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/144_4896915b-61f9-413f-b8ca-cbcf074fd3cc.png?v=1795392960&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "CA",
+   "title": "Nendoroid Changli",
+   "url": "https://figurecompare.com/figure/nendoroid-long-range-collectible-figurine-and-stand-2856",
+   "cents": 13900,
+   "currency": "CAD",
+   "store": "Navito World",
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/107_09fae4f3-e91a-45dd-904a-88adefe17477.png?v=1795025727&width=600"
   },
   {
    "kind": "deal",
@@ -353,17 +367,6 @@
    "currency": "AUD",
    "store": "POPin Collectables",
    "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/pokemon_charizard_pastel_pop_vinyl_f210c.jpg?v=1785133663&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "AU",
-   "title": "Funko Pop! Pokemon Gengar - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-games-pokemon-gengar-vinyl-1031",
-   "cents": 2499,
-   "currency": "AUD",
-   "store": "Filmsmen",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/PokemonGengarPop_Vinyl_01.jpg?v=1769648848&width=600"
   },
   {
    "kind": "preorder",
@@ -397,6 +400,17 @@
    "currency": "AUD",
    "store": "JapanToys",
    "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/umamusume-pretty-derby-nendoroid-gold-ship-re-run--137516_f8d2f.jpg?v=1795396170&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "AU",
+   "title": "Nendoroid Trigun Maximum - Vash the Stampede",
+   "url": "https://figurecompare.com/figure/nendoroid-trigun-maximum-vash-the-stampede",
+   "cents": 12145,
+   "currency": "AUD",
+   "store": "Gameology",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/trigun_maximum_nendoroid_vash_the_stampede_4680c.jpg?v=1785558996&width=600"
   },
   {
    "kind": "preorder",
@@ -622,12 +636,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Anaxa",
-   "url": "https://figurecompare.com/figure/nendoroid-honkai-star-rail-anaxa-2969",
-   "cents": 7699,
+   "title": "Nendoroid Annie Leonhart",
+   "url": "https://figurecompare.com/figure/nendoroid-annie-leonhart-1385",
+   "cents": 7799,
    "currency": "EUR",
    "store": "AniMuchuu",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/honkai-star-rail-nendoroid-anaxa_1.jpg?v=1781851182&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/products/om-G17276-1.jpg?v=1674157328&width=600"
   },
   {
    "kind": "deal",
@@ -717,6 +731,17 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
+   "title": "Nendoroid Choso (Basic)",
+   "url": "https://figurecompare.com/figure/nendoroid-jujutsu-kaisen-choso-2290-basic",
+   "cents": 4200,
+   "currency": "SGD",
+   "store": "ToyCoin",
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/2d244b51-8513-4a87-9ac2-5dd9acc8d274-L.png?v=1797791985&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "SG",
    "title": "Nendoroid Danganronpa 1.2 Reload - Nagito Komaeda",
    "url": "https://figurecompare.com/figure/nendoroid-danganronpa-1-2-reload-nagito-komaeda-2580",
    "cents": 6769,
@@ -739,23 +764,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid Femto",
-   "url": "https://figurecompare.com/figure/nendoroid-berserk-the-golden-age-arc-memorial-edition-femto-3101",
-   "cents": 8000,
+   "title": "Nendoroid Asahina Mafuyu",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-colorful-stage-asahina-mafuyu-3205",
+   "cents": 7500,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/15d33fab-e563-4564-8d0b-d0c56f8fb94e-L.png?v=1796957559&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "SG",
-   "title": "Nendoroid Femme Soule",
-   "url": "https://figurecompare.com/figure/nendoroid-drunken-goddess-reflux-femme-soule-3224",
-   "cents": 8200,
-   "currency": "SGD",
-   "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/9603efcf-bf67-4c7a-8635-f19f6b00a15b-L.png?v=1797294464&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/19bac2f1-217d-4156-9fe3-040539d1d6b9-L.png?v=1796957553&width=600"
   },
   {
    "kind": "preorder",
