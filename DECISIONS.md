@@ -1776,3 +1776,15 @@ any of these pages. The same change went to every sister site on 22 December; th
   gap; on a sale page the day follows in one short sentence, and what the sale is stands under the figures.
 - The figure page's "Cheapest in the US" says the day of the check beside it.
 - eBay, Amazon and converted yen are never the price. No title, heading, description or link changed (Google freeze to 25 December).
+
+## 2026-12-23: The home page's link picture shows real figures
+
+Reddit, Discord, X and WhatsApp show this picture with a link to the home page and with every page that has no picture of its own. It was a
+typed price table from October: no figure on it, only Nendoroids, and prices that had gone out of date. Now it is one product of each of the
+site's five lines on a white shelf, Funko Pop and Pop Mart first (owner, 2026-12-18: a real product photo, never a text cover).
+
+- One fixed file (owner, 2026-10-14). TCG Prices' `docs/share-image/` draws it, as it does for the card sites; its README says how to draw it
+  again. `scripts/og/` is gone.
+- No price on it. The one count is rounded well down: 135 shops have a figure in stock today and it says "over 100".
+- Reddit keeps the picture a link had when it was posted, so old posts do not change.
+- `tests/home-picture.test.ts`: the declared shape, sharp enough, and under the 600 KB WhatsApp shows.

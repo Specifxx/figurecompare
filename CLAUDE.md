@@ -116,7 +116,8 @@ Professional and unisex, for teens and adults (owner, 2026-10-28: the first cand
 one red accent (`--pink` in `globals.css`, kept as a name), green for savings, Inter, flat cards with thin borders, no
 mascot, sparkles, kaomoji or emoji decoration. The anime touch stays light: the star in the logo, a フィギュア kicker.
 Never use character art, official logos or anime screenshots as decoration; product photos are the stores' own,
-hotlinked. Respect `prefers-reduced-motion`. The link preview is drawn by `scripts/og/render.mjs` from real data.
+hotlinked. Respect `prefers-reduced-motion`. The home page's link picture (`src/app/opengraph-image.jpg`) is one fixed file with real
+figures on it, drawn by TCG Prices' `docs/share-image/` (`Specifxx/tcgcompare`).
 
 ## Guide and blog thumbnails: a real product photo, always (owner, 2026-12-18)
 
