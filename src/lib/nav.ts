@@ -5,6 +5,7 @@
 // navigation on every new site). Static links to pages that exist.
 // No data import here: the client menus import isActive from this file.
 import { saleStrip } from "@/lib/black-friday";
+import { CORE_SALES, salesInSeason } from "@/lib/sale-seasons";
 import { LINES, type LineKey } from "@/site";
 
 export type NavItem = { href: string; label: string; emoji: string; count?: number };
@@ -20,8 +21,11 @@ export interface MenuFacts {
 }
 
 function saleLinks(): NavItem[] {
-  const s = saleStrip(new Date().toISOString().slice(0, 10));
-  return s ? [{ href: s.href, label: `${s.name} deals`, emoji: "🛍️" }] : [];
+  const today = new Date().toISOString().slice(0, 10);
+  const s = saleStrip(today);
+  // Boxing Day, January sales and Lunar New Year in their season, the nearest one only (crawl audit, 2026-12-22).
+  const next = salesInSeason(CORE_SALES, today)[0];
+  return s ? [{ href: s.href, label: `${s.name} deals`, emoji: "🛍️" }] : next ? [{ href: `/${next.slug}`, label: next.linkLabel, emoji: "🛍️" }] : [];
 }
 
 export function navGroups(counts: Record<LineKey, number>, topSeries: { slug: string; name: string }[] = []): NavGroup[] {

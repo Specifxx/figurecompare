@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { CORE_SALES, salesInSeason } from "@/lib/sale-seasons";
 import { REGIONS } from "@/site";
 import { dealsIn, popular } from "@/lib/data";
 import { TileGrid } from "@/components/FigureTile";
@@ -20,6 +22,13 @@ export default function Deals() {
         title="Figure deals today"
         sub="In stock figures where the cheapest store is at least 10% under the dearest one in your region. Same barcode, same box, different price."
       />
+      {/* The seasonal sale pages in season: this page is their way in (crawl audit, 2026-12-22: only the sitemap led to them). */}
+      <p className="mb-6 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+        {salesInSeason(CORE_SALES, new Date().toISOString().slice(0, 10)).map((s) => (
+          <Link key={s.slug} href={`/${s.slug}`} prefetch={false} className="font-semibold text-accent underline-offset-2 hover:underline">{s.linkLabel}</Link>
+        ))}
+        <Link href="/is-this-a-good-price" prefetch={false} className="font-semibold text-accent underline-offset-2 hover:underline">Is this a good price?</Link>
+      </p>
       {REGIONS.map((r) => {
         const deals = dealsIn(r.code, 48).map((d) => d.f);
         return (
