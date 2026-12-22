@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { LINE_BY_KEY, type LineKey } from "@/site";
-import { figuresOfLine, hypePoints, storeCount } from "@/lib/data";
+import { figuresOfLine, getMeta, hypePoints, storeCount } from "@/lib/data";
+import { wantedLine } from "@/lib/answer-lines";
+import { AnswerLine } from "./AnswerLine";
 import { TileGrid } from "./FigureTile";
 import { PageHead } from "./Section";
 import { EbayStrip, lineQueries } from "./EbayStrip";
@@ -32,6 +34,7 @@ export function LineHub({ line, page }: { line: LineKey; page: number }) {
   const l = LINE_BY_KEY[line];
   const all = lineFigures(line);
   const pages = pageCount(line);
+  const checkedAt = getMeta()?.updatedAt;
   const list = all.slice((page - 1) * PER_PAGE, page * PER_PAGE);
   const href = (p: number) => (p === 1 ? `/${line}` : `/${line}/page/${p}`);
   return (
@@ -42,6 +45,8 @@ export function LineHub({ line, page }: { line: LineKey; page: number }) {
         title={`${l.name} prices${page > 1 ? ` (page ${page})` : ""}`}
         sub={
           <p>
+            {/* The line's most wanted figure and its price today open page 1 (AI answers, 2026-12-22; lib/answer-lines.ts). */}
+            {page === 1 && <AnswerLine say={(r) => wantedLine(all, r, checkedAt)} />}
             {l.about} {all.length.toLocaleString("en-US")} {l.name} figures compared across stores, matched by barcode. Prices show for your region; change it at the top.
           </p>
         }

@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { REGIONS } from "@/site";
-import { preorders, preordersIn } from "@/lib/data";
+import { getMeta, preorders, preordersIn } from "@/lib/data";
+import { preorderLine } from "@/lib/answer-lines";
+import { rankFigures } from "@/lib/home-demand";
+import { AnswerLine } from "@/components/AnswerLine";
 import { TileGrid } from "@/components/FigureTile";
 import { PageHead } from "@/components/Section";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
@@ -13,9 +16,19 @@ export const metadata: Metadata = {
 };
 
 export default function Preorders() {
+  const checkedAt = getMeta()?.updatedAt;
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead emoji="📅" title="Figure pre-orders" sub="Pre-orders open now, most stores first. Lock in the lowest pre-order price before it sells out." />
+      <PageHead
+        emoji="📅"
+        title="Figure pre-orders"
+        sub={
+          <>
+            <AnswerLine say={(r) => preorderLine(rankFigures(preordersIn(r, 96), r), r, checkedAt)} />
+            Pre-orders open now, most stores first. Lock in the lowest pre-order price before it sells out.
+          </>
+        }
+      />
       {REGIONS.map((r) => {
         const list = preordersIn(r.code, 96);
         return (

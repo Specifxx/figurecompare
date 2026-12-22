@@ -1,11 +1,14 @@
 import { ChristmasGuide } from "@/components/ChristmasGuide";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { LINES, REGIONS, SITE } from "@/site";
-import { activeStores, featuredDealsIn, featuredPopular, featuredPopularIn, featuredPreordersIn, getFigures, hotIn, getMeta, lineCounts } from "@/lib/data";
+import { LINES, REGIONS, SITE, type RegionCode } from "@/site";
+import { activeStores, featuredDealsIn, featuredPopular, featuredPopularIn, featuredPreordersIn, getFigures, hotIn, getMeta, lineCounts, popularIn } from "@/lib/data";
 import { ago } from "@/lib/format";
+import type { Figure } from "@/lib/types";
 import { LiveAgo } from "@/components/LiveAgo";
 import { rankFigures } from "@/lib/home-demand";
+import { wantedLine } from "@/lib/answer-lines";
+import { AnswerLine } from "@/components/AnswerLine";
 import { SearchBox } from "@/components/SearchBox";
 import { RegionChips } from "@/components/RegionPicker";
 import { TileGrid } from "@/components/FigureTile";
@@ -49,6 +52,12 @@ export default function Home() {
   const total = getFigures().length;
   const stores = Object.keys(activeStores()).length;
   const counts = lineCounts();
+  // The heading's own order: a Funko Pop or a Pop Mart first, then the anime lines; in both, what is hot, then what people open.
+  const wanted = (r: RegionCode) => {
+    const list = [...hotIn(r, 60), ...rankFigures(popularIn(r, 200), r)];
+    const lead = (f: Figure) => f.line === "funko-pop" || f.line === "pop-mart";
+    return [...list.filter(lead), ...list.filter((f) => !lead(f))];
+  };
   return (
     <>
       <section className="border-b border-line bg-card">
@@ -66,7 +75,9 @@ export default function Home() {
             Find the <span className="text-pink">lowest price</span> for any Funko Pop, Pop Mart or anime figure
           </h1>
           <p className="mt-3 max-w-2xl text-sm text-soft sm:mt-4 sm:text-lg">
-            Funko Pop, Pop Mart (Labubu, Skullpanda, Crybaby) and anime figure prices from {stores || "real"} collectible stores, matched by the barcode on the box and checked every day.
+            {/* The most wanted figure's price today, then what the site does (AI answers, 2026-12-22; lib/answer-lines.ts). */}
+            <AnswerLine say={(r) => wantedLine(wanted(r), r, meta?.updatedAt)} />
+            Funko Pop, Pop Mart (Labubu, Skullpanda, Crybaby) and anime figures at {stores || "real"} collectible stores, matched by the barcode on the box and checked every day.
           </p>
           <div className="hidden sm:block"><RegionChips className="mt-6" /></div>
           <div className="mt-4 hidden max-w-2xl sm:block">
