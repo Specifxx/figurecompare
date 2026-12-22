@@ -1755,3 +1755,8 @@ and the price table). `tests/buybar-reveal.test.ts`.
 Bill, 19 Dec: ordinary ad blocks only once a site has a steady 100 visitors a day; 22 Dec: growing new and returning visitors comes
 first, and annoying ads go. `EbayStrip` (one on nearly every page) was the one ad block not behind `ADS_ON`. It is now, so it draws
 nothing until the gate opens. Paid rows in price tables are unchanged.
+
+## 2026-12-22: Released the same day, on the owner's yes
+
+The owner asked for one urgent release of everything merged on 22 December ("When all pending tasks are done do an urgent deploys of all
+these changes"), rather than waiting for the next scheduled build. This entry is that release; no code changes with it.
