@@ -11,6 +11,7 @@
 // figure-<region>-<placement>-<jan|search> for the earnings reports. Never a
 // pop-up, never beside a store's buy button.
 import { type RegionCode } from "@/site";
+import { ADS_ON } from "@/lib/traffic-gate";
 import { ebayAffiliateUrl, ebaySearchUrl, ebayShopHost, subId } from "@/lib/affiliate";
 import { getEbay } from "@/lib/data";
 import { ACTIVE_REGIONS } from "@/lib/regions";
@@ -36,6 +37,8 @@ export function EbayStrip({
   title?: string;
   className?: string;
 }) {
+  // Behind the traffic gate like every other ad block (owner, 19 Dec 2026: ads only once a site has 100 visitors a day).
+  if (!ADS_ON) return null;
   const ebay = getEbay();
   return (
     <>

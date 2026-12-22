@@ -1733,3 +1733,9 @@ before the eBay strip, as a sideways row on a phone. FigureCompare was paused wh
 posts still showed drawn text covers; now every post's card, header, og:image and JSON-LD image are real store photos of the
 most-stocked figure of each line it is about (`lib/blog-photos.ts`, `components/PostThumb.tsx`, `tests/blog-photos.test.ts`).
 The old covers stay in public/blog, unused.
+
+## The eBay strip obeys the traffic gate (2026-12-22)
+
+Bill, 19 Dec: ordinary ad blocks only once a site has a steady 100 visitors a day; 22 Dec: growing new and returning visitors comes
+first, and annoying ads go. `EbayStrip` (one on nearly every page) was the one ad block not behind `ADS_ON`. It is now, so it draws
+nothing until the gate opens. Paid rows in price tables are unchanged.
