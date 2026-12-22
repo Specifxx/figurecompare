@@ -1742,3 +1742,9 @@ product pages: it no longer covers the hero or the price table. `BuyBarReveal` s
 above the top of the screen; hidden, it is `data-buybar="hidden"`, aria-hidden and inert. It is one line and one button (the
 cheapest price, the store, its button): the paid-alternative line and any second eBay button left the bar (they stay in the hero
 and the price table). `tests/buybar-reveal.test.ts`.
+
+## The eBay strip obeys the traffic gate (2026-12-22)
+
+Bill, 19 Dec: ordinary ad blocks only once a site has a steady 100 visitors a day; 22 Dec: growing new and returning visitors comes
+first, and annoying ads go. `EbayStrip` (one on nearly every page) was the one ad block not behind `ADS_ON`. It is now, so it draws
+nothing until the gate opens. Paid rows in price tables are unchanged.

@@ -126,6 +126,7 @@ test("eBay strips on every page but the legal ones, labelled and sponsored (owne
   }
   const strip = fs.readFileSync("src/components/EbayStrip.tsx", "utf8");
   assert.match(strip, /Ad · Paid link/);
+  assert.match(strip, /if \(!ADS_ON\) return null;/, "behind the traffic gate (22 Dec 2026)");
   assert.ok((strip.match(/<OutLink/g) ?? []).length === (strip.match(/<OutLink[^>]*\bpaid\b/gs) ?? []).length, "every eBay link is paid (rel sponsored)");
   assert.ok(!fs.readFileSync("src/app/layout.tsx", "utf8").includes("<EbayStrip"), "no site-wide banner: one strip per page, below the content");
   assert.ok(!fs.readFileSync("src/app/not-found.tsx", "utf8").includes("<EbayStrip"), "the root not-found rides in every page's payload: no strip there");
