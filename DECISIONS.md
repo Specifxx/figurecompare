@@ -1725,6 +1725,13 @@ flagship sites ... can have those pop-up ads." Flagships (RiftCompare, DexCompar
   is false stays false. Paid price rows, buy buttons and Premium are not ads here and are never gated.
 - The site switches on by itself at the first build after it crosses a line. Never hand-edit the JSON to force ads on.
 
+## 2026-12-22: Crawl audit: pages Google can read whole, and reach
+
+Bill: "I want fully optimised for crawling", and visitors first. From a crawl of the network's sites as phone and desktop Google.
+
+- **Long lists are sent once.** A list drawn by a server component goes out twice: as HTML, then again as React's data. Google reads only the first 2 MB (uncompressed) of a page. /preorders was 2.8 MB and is now 1.47 MB; the sale and deals pages shrank the same way. The rows are now a `"use client"` component fed plain values: the server still writes the same HTML, but the data is only the values. Keep long lists that way; `tests/long-lists.test.ts`.
+- **The seasonal pages have a way in.** /boxing-day, /january-sales and /lunar-new-year were in the sitemap with no followed link to them. The deals page and the menu links whichever is in season (`salesInSeason`), as one quiet text line. The deals page also links /is-this-a-good-price.
+
 ## Guides high on the home page, with real figure photos (owner, 2026-12-18 and 2026-12-20)
 
 Bill, 20 Dec: "blogs and guides are our biggest lever to get visitors ... I see a lot of sites putting it on the homepage." The
