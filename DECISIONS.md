@@ -1733,3 +1733,12 @@ before the eBay strip, as a sideways row on a phone. FigureCompare was paused wh
 posts still showed drawn text covers; now every post's card, header, og:image and JSON-LD image are real store photos of the
 most-stocked figure of each line it is about (`lib/blog-photos.ts`, `components/PostThumb.tsx`, `tests/blog-photos.test.ts`).
 The old covers stay in public/blog, unused.
+
+
+## 2026-12-22: The phone buy bar waits until the price table has scrolled away (owner: "make it better")
+
+After "I want all the intrusive stuff removed", the owner took our recommendation for the buy bar stuck to the bottom of phone
+product pages: it no longer covers the hero or the price table. `BuyBarReveal` slides it up only once the price table has gone
+above the top of the screen; hidden, it is `data-buybar="hidden"`, aria-hidden and inert. It is one line and one button (the
+cheapest price, the store, its button): the paid-alternative line and any second eBay button left the bar (they stay in the hero
+and the price table). `tests/buybar-reveal.test.ts`.

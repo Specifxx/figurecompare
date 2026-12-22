@@ -134,7 +134,8 @@ test("eBay strips on every page but the legal ones, labelled and sponsored (owne
 test("eBay sits beside every buy button and first in every price list (owner, 2026-10-28)", async () => {
   const fs = await import("node:fs");
   const page = fs.readFileSync("src/app/figure/[slug]/page.tsx", "utf8");
-  assert.ok(page.includes('placement="hero_ebay"') && page.includes('placement="buybar_ebay"'), "hero and phone buy bar carry an eBay button");
+  assert.ok(page.includes('placement="hero_ebay"'), "the hero carries an eBay button");
+  assert.ok(!page.includes('placement="buybar_ebay"'), "the phone buy bar is one line, one button (owner, 2026-12-22)");
   const table = fs.readFileSync("src/components/PriceTable.tsx", "utf8");
   assert.ok(table.indexOf('source: "ebay"') < table.indexOf("offers.map"), "the eBay row comes before the stores");
   // Owner, 2026-10-30: no wording about the order; the row is simply first.
