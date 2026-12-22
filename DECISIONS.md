@@ -1760,3 +1760,19 @@ nothing until the gate opens. Paid rows in price tables are unchanged.
 
 The owner asked for one urgent release of everything merged on 22 December ("When all pending tasks are done do an urgent deploys of all
 these changes"), rather than waiting for the next scheduled build. This entry is that release; no code changes with it.
+
+## 2026-12-22: The home, line, compare, deals, pre-order and sale pages open with a price, a store and a day (AI answers)
+
+Free ChatGPT answers from a page's title and about the first 200 characters from its heading on. Those held no price and no day on
+any of these pages. The same change went to every sister site on 22 December; this is ScentCompare's version (its #220).
+
+- **The line** (`src/lib/answer-lines.ts`, `AnswerLine.tsx`): "Cheapest Funko Pop! One Piece - Luffy Gear Five in the US on
+  21 December 2026: US$12.99 at Toy Temple." One sentence a region, all in the HTML, CSS shows the visitor's, like every price here.
+- **Which figure:** the first of the page's own order whose price is safe to say: in stock at its cheapest store, with a second store
+  at most a fifth dearer. Never the lowest number on the page: the likeliest wrong one. No figure passes (Labubu today, Funko Pop in
+  Europe): no line for that region. The home page follows its heading: a Funko Pop or a Pop Mart first, then the anime lines.
+- **"in the US", never "in US stores":** Solaris Japan ships from Japan and is in the US list because it charges US dollars.
+- The pre-order page names a pre-order and calls it one. The deals and sale pages name the two most wanted deals, never the widest
+  gap; on a sale page the day follows in one short sentence, and what the sale is stands under the figures.
+- The figure page's "Cheapest in the US" says the day of the check beside it.
+- eBay, Amazon and converted yen are never the price. No title, heading, description or link changed (Google freeze to 25 December).

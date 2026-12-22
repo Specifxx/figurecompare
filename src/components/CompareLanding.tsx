@@ -6,12 +6,16 @@
 // own .rp block, as on /deals.
 import Link from "next/link";
 import { REGION_BY_CODE } from "@/site";
+import { AnswerLine } from "./AnswerLine";
 import { TileGrid } from "./FigureTile";
 import { PageHead, Section } from "./Section";
 import { EbayStrip, SITE_QUERIES, lineQueries } from "./EbayStrip";
 import { Crumbs, JsonLd, faqLd } from "@/lib/seo";
 import { SITE } from "@/site";
-import { compareLineLinks, type ComparePageData } from "@/lib/compare-pages";
+import { compareFigures, compareLineLinks, type ComparePageData } from "@/lib/compare-pages";
+import { wantedLine } from "@/lib/answer-lines";
+import { getMeta } from "@/lib/data";
+import { rankFigures } from "@/lib/home-demand";
 
 function itemListLd(page: ComparePageData) {
   const us = page.sections.find((s) => s.region === "US");
@@ -27,6 +31,8 @@ function itemListLd(page: ComparePageData) {
 export function CompareLanding({ page }: { page: ComparePageData }) {
   const { def, stats, sections, faq } = page;
   const lines = compareLineLinks();
+  const figures = compareFigures(def.scope);
+  const checkedAt = getMeta()?.updatedAt;
   const itemList = itemListLd(page);
   const regionPhrase = (code: string) => REGION_BY_CODE[code as keyof typeof REGION_BY_CODE].phrase;
   // The eBay strip's searches, per page (owner rule: an eBay strip on every page but the legal ones).
@@ -50,6 +56,7 @@ export function CompareLanding({ page }: { page: ComparePageData }) {
         title={def.h1}
         sub={
           <p>
+            <AnswerLine say={(r) => wantedLine(rankFigures(figures, r), r, checkedAt)} />
             {def.about} {stats.total.toLocaleString("en-US")} {def.keyword} compared across {stats.stores} real stores
             {stats.regions.length > 0 &&
               `, ${stats.regions.map((c) => `${stats.inStockByRegion[c]?.toLocaleString("en-US")} in stock ${regionPhrase(c)}`).join(", ")}`}

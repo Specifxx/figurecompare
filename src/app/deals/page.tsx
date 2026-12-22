@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CORE_SALES, salesInSeason } from "@/lib/sale-seasons";
 import { REGIONS } from "@/site";
-import { dealsIn, popular } from "@/lib/data";
+import { dealsIn, getMeta, popular } from "@/lib/data";
+import { dealsLine } from "@/lib/answer-lines";
+import { rankFigures } from "@/lib/home-demand";
+import { AnswerLine } from "@/components/AnswerLine";
 import { TileGrid } from "@/components/FigureTile";
 import { PageHead } from "@/components/Section";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
@@ -15,12 +18,19 @@ export const metadata: Metadata = {
 };
 
 export default function Deals() {
+  const checkedAt = getMeta()?.updatedAt;
   return (
     <div className="mx-auto max-w-6xl px-4">
       <PageHead
         emoji="💸"
         title="Figure deals today"
-        sub="In stock figures where the cheapest store is at least 10% under the dearest one in your region. Same barcode, same box, different price."
+        sub={
+          <>
+            {/* The two most wanted deals first, never the widest gap (AI answers, 2026-12-22; lib/answer-lines.ts). */}
+            <AnswerLine say={(r) => dealsLine(rankFigures(dealsIn(r, 48).map((d) => d.f), r), r, checkedAt)} />
+            In stock figures where the cheapest store is at least 10% under the dearest one in your region.
+          </>
+        }
       />
       {/* The seasonal sale pages in season: this page is their way in (crawl audit, 2026-12-22: only the sitemap led to them). */}
       <p className="mb-6 flex flex-wrap gap-x-4 gap-y-1 text-sm">

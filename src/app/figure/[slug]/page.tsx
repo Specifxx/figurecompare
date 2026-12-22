@@ -61,6 +61,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
   const line = LINE_BY_KEY[f.line];
   const regions = regionsOf(f);
   const meta = getMeta();
+  const checkedAt = meta?.updatedAt;
   const ebay = getEbay()[f.jan] ?? {};
   const history = getHistory()[f.jan] ?? {};
   const today = dayNumber(new Date().toISOString().slice(0, 10));
@@ -160,7 +161,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
                 {b ? (
                   <div className="sticker relative overflow-hidden bg-card p-4">
                     <p className="text-sm font-bold text-soft">
-                      Cheapest {r.phrase} {b.offer.st === "pre" ? "(pre-order)" : ""}
+                      Cheapest {b.offer.st === "pre" ? "pre-order " : ""}{r.phrase}{checkedAt ? ` on ${niceDate(checkedAt)}` : ""}
                     </p>
                     <p className="h-display relative text-4xl text-pink-deep">
                       {ebayBest && pick ? money(pick.p, r.code) : money(b.offer.p, r.code)}
@@ -253,12 +254,12 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
           <h2 className="h-display mb-3 text-2xl">Every store&apos;s price</h2>
           {REGIONS.map((r) => (
             <div key={r.code} className={`rp rp-${r.code}`}>
-              <PriceTable f={f} region={r.code} ebay={ebay[r.code]} checkedAt={meta?.updatedAt} />
+              <PriceTable f={f} region={r.code} ebay={ebay[r.code]} checkedAt={checkedAt} />
               {r.code !== "JP" && f.offers.JP?.length ? (
                 <div className="mt-6">
                   <h3 className="h-display mb-1 text-lg">🇯🇵 Or import from Japan</h3>
                   <p className="mb-2 text-xs text-soft">{fxNote(r.code)}</p>
-                  <PriceTable f={f} region="JP" placement="japan" view={r.code} checkedAt={meta?.updatedAt} />
+                  <PriceTable f={f} region="JP" placement="japan" view={r.code} checkedAt={checkedAt} />
                 </div>
               ) : null}
             </div>
