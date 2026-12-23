@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-22T16:07:27.626Z",
+ "generatedAt": "2026-12-23T15:49:57.231Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -372,23 +372,45 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Nendoroid Berserk - Guts",
-   "url": "https://figurecompare.com/figure/nendoroid-berserk-guts",
-   "cents": 8795,
+   "title": "Funko Pop! One Piece - Kuro - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-one-piece-kuro-vinyl-2225",
+   "cents": 2499,
    "currency": "AUD",
-   "store": "Gameology",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/berserk_nendoroid_guts_re_run__c68e1.jpg?v=1782448195&width=600"
+   "store": "POPin Collectables",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/one_piece_kuro_pop_vinyl_dbed4.jpg?v=1783490009&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Nendoroid Final Fantasy XIV - Y'shtola",
-   "url": "https://figurecompare.com/figure/nendoroid-final-fantasy-xiv-14-yshtola-3070",
-   "cents": 8795,
+   "title": "Funko Pop! One Piece - Luffy D. Luffy (with Flag) US Exclusive - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-one-piece-monkey-d-luffy-with-flag-vinyl",
+   "cents": 2499,
    "currency": "AUD",
-   "store": "Gameology",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/final_fantasy_xiv_nendoroid_y_shtola_5edc8.jpg?v=1781766714&width=600"
+   "store": "POPin Collectables",
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/One_Piece_-_Luffy_D._Luffy_with_Flag_Pop_Vinyl.jpg?v=1773121394&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "AU",
+   "title": "Funko Pop! Scream - Ghostface Devil Face US Exclusive Metallic - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-scream-ghostface-devil-face-metallic-us-exclusive-vinyl",
+   "cents": 2499,
+   "currency": "AUD",
+   "store": "POPin Collectables",
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Scream_Ghostface_Devil_Face_US_Exclusive_Metallic_Pop_Vinyl.webp?v=1796176975&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "AU",
+   "title": "Funko Pop! Pokemon - Venusaur - Premium",
+   "url": "https://figurecompare.com/figure/funko-pop-pokemon-venusaur-premium-1158",
+   "cents": 3999,
+   "currency": "AUD",
+   "store": "Ozzie Collectables",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/pokemon_venusaur_pop_premium_7cb09.jpg?v=1794549646&width=600"
   },
   {
    "kind": "preorder",
@@ -400,28 +422,6 @@
    "currency": "AUD",
    "store": "JapanToys",
    "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/umamusume-pretty-derby-nendoroid-gold-ship-re-run--137516_f8d2f.jpg?v=1795396170&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "AU",
-   "title": "Nendoroid Trigun Maximum - Vash the Stampede",
-   "url": "https://figurecompare.com/figure/nendoroid-trigun-maximum-vash-the-stampede",
-   "cents": 12145,
-   "currency": "AUD",
-   "store": "Gameology",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/trigun_maximum_nendoroid_vash_the_stampede_4680c.jpg?v=1785558996&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "AU",
-   "title": "Nendoroid Goddess of Victory Nikke - Guren",
-   "url": "https://figurecompare.com/figure/nendoroid-goddess-of-victory-nikke-guren",
-   "cents": 13345,
-   "currency": "AUD",
-   "store": "Gameology",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/goddess_of_victory_nikke_nendoroid_guren_2aea3.jpg?v=1782448258&width=600"
   },
   {
    "kind": "deal",
@@ -694,7 +694,7 @@
    "cents": 5000,
    "currency": "SGD",
    "store": "Ani Mecha",
-   "image": "https://cdn.shopify.com/s/files/1/0024/8617/3749/products/4580590129085-1.jpg?v=1651736884&width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4580590129085_528f75a944e1336b1fd290b6ffa34eaa__54218.1668744399_1.jpg?v=1727924227&width=600",
    "refCents": 9000,
    "refLabel": "dearest store",
    "savingPct": 44
@@ -775,23 +775,23 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
+   "title": "Nendoroid Goddess of Victory: Nikke - Velvet",
+   "url": "https://figurecompare.com/figure/nendoroid-goddess-of-victory-nikke-velvet",
+   "cents": 8500,
+   "currency": "SGD",
+   "store": "ToyCoin",
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/674d57a6-5892-4b14-ae2e-a3ff2ad065c4-L.png?v=1797903885&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "SG",
    "title": "Nendoroid Beatrice",
    "url": "https://figurecompare.com/figure/nendoroid-beatrice-3232",
    "cents": 8500,
    "currency": "SGD",
    "store": "ToyCoin",
    "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/86c2bbb7-84a6-436f-abf8-9be1e8e49826-L.png?v=1797468764&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "SG",
-   "title": "Nendoroid Evelynn: K/DA Firestarter Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-no-3216-evelynn-k-da-firestarter-ver-3216",
-   "cents": 8500,
-   "currency": "SGD",
-   "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/8d5d0b0f-0241-4de9-be2b-0d1dc94d5f8c-L.png?v=1796957557&width=600"
   }
  ]
 }
