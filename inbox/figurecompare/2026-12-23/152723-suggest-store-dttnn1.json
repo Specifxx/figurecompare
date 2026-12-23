@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "at": "2026-12-23T15:27:23Z",
+ "site": "figurecompare",
+ "kind": "suggest-store",
+ "page": "/list-your-store",
+ "product": null,
+ "store": "HALLO POP-e",
+ "storeUrl": "hallopope.com",
+ "region": "US",
+ "shown": null,
+ "actual": null,
+ "issue": "owner",
+ "note": "Store owner request. Platform: shopify. Chicago-based US shop. Figures at https://hallopope.com/collections/figures. Please list in-stock items at the full public price. Include preorders only if clearly marked as preorders at full price. A 10% deposit is never the item price.",
+ "key": "suggest-store|hallopope.com||us",
+ "ref": "DTTNN1"
+}
