@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-23T15:49:57.231Z",
+ "generatedAt": "2026-12-24T16:14:15.946Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -159,20 +159,6 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Funko Pop! Movies Blade Runner 2049 Sapper Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-movies-blade-runner-2049-sapper-vinyl-480",
-   "cents": 799,
-   "currency": "GBP",
-   "store": "Infinity Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/1031/4315/products/STL064245.jpg?v=1513642513&width=600",
-   "refCents": 1300,
-   "refLabel": "dearest store",
-   "savingPct": 39
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "UK",
    "title": "Nendoroid Frieren: Apprentice Era Ver.",
    "url": "https://figurecompare.com/figure/nendoroid-frieren-apprentice-era-ver-2986",
    "cents": 4295,
@@ -180,6 +166,20 @@
    "store": "Hobby Figures",
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/47_44047bf1-7de0-42a2-8e4a-0988872aecb8.png?v=1790830422&width=600",
    "refCents": 6995,
+   "refLabel": "dearest store",
+   "savingPct": 39
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Nendoroid Roy Mustang",
+   "url": "https://figurecompare.com/figure/nendoroid-fullmetal-alchemist-brotherhood-roy-mustang-823",
+   "cents": 4395,
+   "currency": "GBP",
+   "store": "Hobby Figures",
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580828675759.png?v=1773149795&width=600",
+   "refCents": 7195,
    "refLabel": "dearest store",
    "savingPct": 39
   },
@@ -347,15 +347,15 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Funko Pop! Kingdom Hearts III - Goofy (Monsters, Inc) - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-kingdom-hearts-iii-goofy-monsters-inc-vinyl-409",
-   "cents": 999,
+   "title": "Funko Pop! Invincible - Conquest (Normal) - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-invincible-conquest-chase-vinyl",
+   "cents": 2499,
    "currency": "AUD",
-   "store": "Filmsmen",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/s-l500.webp?v=1756110824&width=600",
-   "refCents": 2499,
+   "store": "Gametraders Chermside",
+   "image": "https://cdn.shopify.com/s/files/1/0013/2975/8304/files/FUN93083-Invincible-ConquestPop-01.jpg?v=1777708505&width=600",
+   "refCents": 5999,
    "refLabel": "dearest store",
-   "savingPct": 60
+   "savingPct": 58
   },
   {
    "kind": "preorder",
@@ -394,6 +394,17 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
+   "title": "Funko Pop! Pokemon Ninetales - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-pokemon-ninetales-vinyl-1091",
+   "cents": 2499,
+   "currency": "AUD",
+   "store": "Ozzie Collectables",
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Nintales-Funko-pop-vinyl-figure-Pok_mon-summer-hill-Sydney-Australia-vault-collectables.jpg?v=1772328483&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "AU",
    "title": "Funko Pop! Scream - Ghostface Devil Face US Exclusive Metallic - Vinyl",
    "url": "https://figurecompare.com/figure/funko-pop-scream-ghostface-devil-face-metallic-us-exclusive-vinyl",
    "cents": 2499,
@@ -411,17 +422,6 @@
    "currency": "AUD",
    "store": "Ozzie Collectables",
    "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/pokemon_venusaur_pop_premium_7cb09.jpg?v=1794549646&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "AU",
-   "title": "Nendoroid Gold Ship",
-   "url": "https://figurecompare.com/figure/nendoroid-umamusume-pretty-derby-gold-ship-1783",
-   "cents": 9900,
-   "currency": "AUD",
-   "store": "JapanToys",
-   "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/umamusume-pretty-derby-nendoroid-gold-ship-re-run--137516_f8d2f.jpg?v=1795396170&width=600"
   },
   {
    "kind": "deal",
@@ -578,6 +578,20 @@
    "savingPct": 53
   },
   {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "EU",
+   "title": "POP UP PARADE Amane Kanata",
+   "url": "https://figurecompare.com/figure/pop-up-parade-hololive-production-amane-kanata",
+   "cents": 5590,
+   "currency": "EUR",
+   "store": "Finanime",
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/01_d2f30de9-4aa3-4d0c-a6f9-d92cfcbb8125.jpg?v=1743223525&width=600",
+   "refCents": 11895,
+   "refLabel": "dearest store",
+   "savingPct": 53
+  },
+  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
@@ -694,7 +708,7 @@
    "cents": 5000,
    "currency": "SGD",
    "store": "Ani Mecha",
-   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4580590129085_528f75a944e1336b1fd290b6ffa34eaa__54218.1668744399_1.jpg?v=1727924227&width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0024/8617/3749/products/4580590129085-1.jpg?v=1651736884&width=600",
    "refCents": 9000,
    "refLabel": "dearest store",
    "savingPct": 44
