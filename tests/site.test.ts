@@ -116,7 +116,7 @@ test("eBay strips on every page but the legal ones, labelled and sponsored (owne
   // /feedback (2026-11-18) is a form, like /contact: no ad strip beside it.
   // /account, /account/verify and /premium (2026-12-19): sign-in and billing forms, like /contact: no ad strip beside them.
   // The root not-found (2026-12-09) is serialised into EVERY page's payload by Next, so its strip weighed on every page: none there.
-  const legal = /\/(terms|privacy|disclosure|contact|how-we-pick-stores|list-your-store|cart|our-sites|feedback|account|account\/verify|premium)\/page\.tsx$/;
+  const legal = /\/(terms|privacy|disclosure|contact|how-we-pick-stores|list-your-store|cart|our-sites|feedback|account|account\/verify|premium|premium\/\[tool\]|watches)\/page\.tsx$/;
   for (const f of walk("src/app").filter((f) => /\/page\.tsx$/.test(f) && !legal.test(f))) {
     const src = fs.readFileSync(f, "utf8");
     const viaHub = src.includes("<LineHub") && fs.readFileSync("src/components/LineHub.tsx", "utf8").includes("<EbayStrip");

@@ -7,6 +7,7 @@ import { MobileMenu } from "./MobileMenu";
 import { EbayNavBox } from "./EbayStrip";
 import { CartHeaderLink } from "./cart/CartHeaderLink";
 import { AccountHeaderLink } from "./Premium";
+import { PremiumMenu } from "./plans/PremiumMenu";
 import { HeaderMenus } from "./HeaderMenus";
 import type { HeaderMenu, NavGroup } from "@/lib/nav";
 
@@ -25,6 +26,8 @@ export function Header({ groups, menus }: { groups: NavGroup[]; menus: HeaderMen
           <SearchBox />
         </div>
         <div className="ml-auto flex items-center gap-2">
+          {/* Premium (owner, 2026-12-25: a drop-down with every feature, on every site): in the header from xl, in the menu below it. */}
+          <PremiumMenu className="hidden xl:block" />
           <AccountHeaderLink />
           <RegionPicker compact />
           <ThemeToggle />

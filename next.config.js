@@ -8,6 +8,12 @@ module.exports = {
   // Store photos are hotlinked from the stores' CDNs at the size we ask for;
   // Vercel image optimisation is billed per source image, so it stays off.
   images: { unoptimized: true },
+  async rewrites() {
+    return [
+      // The Gold tools' daily files (lib/gold-file.ts): this public repo's own main branch, so no function serves them. The path stays ours.
+      { source: "/api/gold/:market(US|UK|CA|AU|NZ|EU|SG)", destination: "https://raw.githubusercontent.com/Specifxx/figurecompare/main/data/gold/gold-:market.json" },
+    ];
+  },
   async headers() {
     return [
       {

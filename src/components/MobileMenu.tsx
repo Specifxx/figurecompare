@@ -11,6 +11,7 @@ import { isActive, type NavGroup } from "@/lib/nav";
 import { ACTIVE_REGIONS } from "@/lib/regions";
 import { setRegion, useRegion } from "./RegionPicker";
 import { Flag } from "./Flag";
+import { PremiumMenuList } from "./plans/PremiumMenu";
 
 export function MobileMenu({
   groups,
@@ -74,6 +75,9 @@ export function MobileMenu({
                 >
                   ✕
                 </button>
+              </div>
+              <div className="mb-3">
+                <PremiumMenuList onNavigate={() => setOpen(false)} />
               </div>
               <Link
                 href="/"
