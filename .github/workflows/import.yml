@@ -73,6 +73,12 @@ jobs:
         if: ${{ !cancelled() }}
         continue-on-error: true
         run: DEMAND_WRITE_ONLY=1 bash scripts/pull-demand.sh figure data/demand.json
+      # The Gold and Diamond tools' files (lib/gold-file.ts, 2026-12-25), from the store prices just written. Members' browsers read them
+      # from main, so they are new every day whatever day the site is released. Never fatal: a failed run keeps yesterday's files.
+      - name: Premium tool files
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: npx tsx scripts/gold.ts
       - name: Commit data (this commit is the daily release)
         run: |
           set -euo pipefail

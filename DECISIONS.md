@@ -1804,3 +1804,19 @@ convert to any money as none will be buying at this time", "We want to leverage 
 - Copy says only what is true: Boxing Day sales, our own prices today, TCGplayer's standing offer. No invented discount.
 - Undo: `if (d >= 24 && d <= 26)` back to `d === 26`, `OFFER_BAR_PHASES` back to the three sale days, the Christmas window back to
   26 December. Pinned by `tests/offer-calendar.test.ts` and the season tests.
+
+## 2026-12-25: Bronze, Silver, Gold and Diamond, and a Premium drop-down (owner)
+
+Bill, 25 Dec 2026: "It should be bronze. Bronze is free tier. Bronze, silver, gold, and then diamond ... diamond is the LGS functionality, and it
+should be quite a lot more expensive", "silver should start at our lowest price currently", "a drop-down menu of premium ... for all of our websites".
+
+- **Plans.** Silver is what Premium was (US$4.99 a month or 39.99 a year, 5.99 / 49.99 for new subscribers from 1 January 2027); Gold US$9.99 / 79.99;
+  Diamond, for stores, US$79.99 / 799.99. The shared account bills them; a member keeps what they pay for. Passes give Silver.
+- **/premium** is the shared plan page (`components/plans/`, the same files on every site; `lib/plan-config.ts` is this site's own words).
+- **Eleven tools** at `/premium/<tool>` (noindex): nine for Gold, two for Diamond. Everyone sees the first five rows.
+- **Data: independent stores' own prices only.** eBay's and Amazon's terms do not allow a paid tool built on their data, so their rows never reach
+  these files (`tests/gold.test.ts`). `scripts/gold.ts` folds each price update into `data/gold/store-history.json` and writes
+  `data/gold/gold-<MARKET>.json`; `lib/gold-source.ts` is where this site's products and stores come from. Seeded from the daily data files in git. A member's browser reads the day's file from `main` through the rewrite `/api/gold/<MARKET>`, so no function serves it. Japan's yen prices stay out.
+  The ops check "Premium tool files" is red when they are over four days old.
+- **The header and the phone menu** carry the Premium drop-down with every tool. The cheapest price and every price row stay free.
+- **Accounts here are the full ones now:** `lib/premium-member.ts` is ScentCompare's, `/watches` lists a member's alerts, and `/account` no longer sells anything: the plans are on `/premium`.
