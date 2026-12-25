@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-24T16:14:15.946Z",
+ "generatedAt": "2026-12-25T15:50:52.913Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -117,6 +117,20 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
+   "title": "Funko Pop! Breast Cancer Awareness: Catwoman",
+   "url": "https://figurecompare.com/figure/funko-pop-breast-cancer-awareness-catwoman",
+   "cents": 899,
+   "currency": "GBP",
+   "store": "Geek-Aboo",
+   "image": "https://cdn.shopify.com/s/files/1/1031/4315/products/STL193259_24f7e521-af77-46f9-9f35-1a187cc8ece6.jpg?v=1642507657&width=600",
+   "refCents": 1500,
+   "refLabel": "dearest store",
+   "savingPct": 40
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
    "title": "Nendoroid Gintama - Ginpachi Sakata - Arts Shanghai",
    "url": "https://figurecompare.com/figure/nendoroid-gintama-ginpachi-sakata-arts-shanghai-2898",
    "cents": 4495,
@@ -145,7 +159,7 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Delicious in Dungeon - Action Senshi 10 cm",
+   "title": "Nendoroid Senshi",
    "url": "https://figurecompare.com/figure/nendoroid-senshi-2415",
    "cents": 4895,
    "currency": "GBP",
@@ -166,20 +180,6 @@
    "store": "Hobby Figures",
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/47_44047bf1-7de0-42a2-8e4a-0988872aecb8.png?v=1790830422&width=600",
    "refCents": 6995,
-   "refLabel": "dearest store",
-   "savingPct": 39
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid Roy Mustang",
-   "url": "https://figurecompare.com/figure/nendoroid-fullmetal-alchemist-brotherhood-roy-mustang-823",
-   "cents": 4395,
-   "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580828675759.png?v=1773149795&width=600",
-   "refCents": 7195,
    "refLabel": "dearest store",
    "savingPct": 39
   },
@@ -242,12 +242,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Hyacine",
-   "url": "https://figurecompare.com/figure/nendoroid-hyacine-2953",
-   "cents": 5495,
+   "title": "Nendoroid Hatsune Miku: Kimagure Mercy Ver.",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-kimagure-mercy-ver-3181",
+   "cents": 5395,
    "currency": "GBP",
    "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/25_2706e2b4-ce7e-461c-83cb-c63b57bd7506.png?v=1790752852&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232595965.jpg?v=1796288238&width=600"
   },
   {
    "kind": "deal",
@@ -358,6 +358,20 @@
    "savingPct": 58
   },
   {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "AU",
+   "title": "Nendoroid Princess Sakuna",
+   "url": "https://figurecompare.com/figure/nendoroid-princess-sakuna-1674",
+   "cents": 4900,
+   "currency": "AUD",
+   "store": "Animeworks",
+   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/GSC01893_1.jpg?v=1728015393&width=600",
+   "refCents": 11499,
+   "refLabel": "dearest store",
+   "savingPct": 57
+  },
+  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
@@ -372,56 +386,56 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Funko Pop! One Piece - Kuro - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-one-piece-kuro-vinyl-2225",
-   "cents": 2499,
+   "title": "Nendoroid Berserk - Guts",
+   "url": "https://figurecompare.com/figure/nendoroid-berserk-guts",
+   "cents": 8795,
    "currency": "AUD",
-   "store": "POPin Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/one_piece_kuro_pop_vinyl_dbed4.jpg?v=1783490009&width=600"
+   "store": "Gameology",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/berserk_nendoroid_guts_re_run__c68e1.jpg?v=1782448195&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Funko Pop! One Piece - Luffy D. Luffy (with Flag) US Exclusive - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-one-piece-monkey-d-luffy-with-flag-vinyl",
-   "cents": 2499,
+   "title": "Nendoroid Final Fantasy XIV - Y'shtola",
+   "url": "https://figurecompare.com/figure/nendoroid-final-fantasy-xiv-14-yshtola-3070",
+   "cents": 8795,
    "currency": "AUD",
-   "store": "POPin Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/One_Piece_-_Luffy_D._Luffy_with_Flag_Pop_Vinyl.jpg?v=1773121394&width=600"
+   "store": "Gameology",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/final_fantasy_xiv_nendoroid_y_shtola_5edc8.jpg?v=1781766714&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Funko Pop! Pokemon Ninetales - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-pokemon-ninetales-vinyl-1091",
-   "cents": 2499,
+   "title": "Nendoroid Gold Ship",
+   "url": "https://figurecompare.com/figure/nendoroid-umamusume-pretty-derby-gold-ship-1783",
+   "cents": 9900,
    "currency": "AUD",
-   "store": "Ozzie Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Nintales-Funko-pop-vinyl-figure-Pok_mon-summer-hill-Sydney-Australia-vault-collectables.jpg?v=1772328483&width=600"
+   "store": "JapanToys",
+   "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/umamusume-pretty-derby-nendoroid-gold-ship-re-run--137516_f8d2f.jpg?v=1795396170&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Funko Pop! Scream - Ghostface Devil Face US Exclusive Metallic - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-scream-ghostface-devil-face-metallic-us-exclusive-vinyl",
-   "cents": 2499,
+   "title": "Nendoroid Trigun Maximum - Vash the Stampede",
+   "url": "https://figurecompare.com/figure/nendoroid-trigun-maximum-vash-the-stampede",
+   "cents": 12145,
    "currency": "AUD",
-   "store": "POPin Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Scream_Ghostface_Devil_Face_US_Exclusive_Metallic_Pop_Vinyl.webp?v=1796176975&width=600"
+   "store": "Gameology",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/trigun_maximum_nendoroid_vash_the_stampede_4680c.jpg?v=1785558996&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Funko Pop! Pokemon - Venusaur - Premium",
-   "url": "https://figurecompare.com/figure/funko-pop-pokemon-venusaur-premium-1158",
-   "cents": 3999,
+   "title": "Nendoroid Goddess of Victory Nikke - Guren",
+   "url": "https://figurecompare.com/figure/nendoroid-goddess-of-victory-nikke-guren",
+   "cents": 13345,
    "currency": "AUD",
-   "store": "Ozzie Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/pokemon_venusaur_pop_premium_7cb09.jpg?v=1794549646&width=600"
+   "store": "Gameology",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/goddess_of_victory_nikke_nendoroid_guren_2aea3.jpg?v=1782448258&width=600"
   },
   {
    "kind": "deal",
