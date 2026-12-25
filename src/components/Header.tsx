@@ -19,7 +19,7 @@ export function Header({ groups, menus }: { groups: NavGroup[]; menus: HeaderMen
     <header className="sticky top-0 z-40 border-b border-line bg-card/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2.5 xl:max-w-[1440px]">
         <Link href="/" prefetch={false} className="shrink-0" aria-label="FigureCompare home">
-          <Logo wordmark="hidden min-[400px]:inline" />
+          <Logo wordmark="hidden min-[520px]:inline" />
         </Link>
         <HeaderMenus menus={menus} />
         <div className="hidden min-w-0 flex-1 md:block">
