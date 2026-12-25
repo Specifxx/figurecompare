@@ -1804,3 +1804,13 @@ convert to any money as none will be buying at this time", "We want to leverage 
 - Copy says only what is true: Boxing Day sales, our own prices today, TCGplayer's standing offer. No invented discount.
 - Undo: `if (d >= 24 && d <= 26)` back to `d === 26`, `OFFER_BAR_PHASES` back to the three sale days, the Christmas window back to
   26 December. Pinned by `tests/offer-calendar.test.ts` and the season tests.
+
+## 2026-12-25: One full-screen hero, scroll motion and a lit stage
+
+Owner, 25 Dec: the hero should be "just one massive screen, and it filled up the entire screen", with "more scroll animations", graphics
+instead of one flat colour, and never a red block. The home page's hero (`components/home/Hero.tsx`) now fills the first screen: the
+same headline, answer line, search and regions, then the five hottest figures of the visitor's region on a lit turntable, fanned in 3D
+and opening as you scroll, and six ways in. Ads, the price check, shelves, guides and every heading are unchanged.
+
+All of the look is one block at the end of `globals.css` (`show:start` to `show:end`): delete it and Hero's use to undo. Motion is CSS
+scroll timelines only: transforms, nothing fades in or hides, no script, and all of it is off for reduced motion.

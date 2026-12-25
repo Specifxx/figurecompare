@@ -15,7 +15,7 @@ import { TileGrid } from "@/components/FigureTile";
 import { Section } from "@/components/Section";
 import { ACTIVE_REGIONS } from "@/lib/regions";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
-import { CreatorsCornerBadge } from "@/components/creators/CreatorsCornerBadge";
+import { Hero, HeroHand, WaysIn } from "@/components/home/Hero";
 import { JsonLd, faqLd, siteLd } from "@/lib/seo";
 import { POSTS } from "@/content/blog";
 import { PostThumb } from "@/components/PostThumb";
@@ -60,39 +60,40 @@ export default function Home() {
   };
   return (
     <>
-      <section className="border-b border-line bg-card">
-        <div className="relative mx-auto max-w-6xl px-4 pb-7 pt-6 sm:pb-10 sm:pt-10 md:pt-14">
-          {/* The creators hub, above the fold (owner, 2026-11-03): top-right corner from sm. Phone hero, 2026-11-19 (owner: "way
-              too much going on in the mobile version of the home page"): the headline, one line and the gift guide; the header
-              already has the search and the region, so the creators pill, region chips, second search and counts show from sm
-              up. Same HTML at every width. */}
-          <div className="hidden sm:contents"><CreatorsCornerBadge /></div>
-          <ChristmasGuide />
-          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-pink">
-            Collectibles price check
-          </p>
-          <h1 className="h-display max-w-3xl text-3xl leading-[1.08] sm:text-5xl sm:leading-[1.05] lg:text-6xl">
-            Find the <span className="text-pink">lowest price</span> for any Funko Pop, Pop Mart or anime figure
-          </h1>
-          <p className="mt-3 max-w-2xl text-sm text-soft sm:mt-4 sm:text-lg">
-            {/* The most wanted figure's price today, then what the site does (AI answers, 2026-12-22; lib/answer-lines.ts). */}
-            <AnswerLine say={(r) => wantedLine(wanted(r), r, meta?.updatedAt)} />
-            Funko Pop, Pop Mart (Labubu, Skullpanda, Crybaby) and anime figures at {stores || "real"} collectible stores, matched by the barcode on the box and checked every day.
-          </p>
-          <div className="hidden sm:block"><RegionChips className="mt-6" /></div>
-          <div className="mt-4 hidden max-w-2xl sm:block">
-            <SearchBox big />
+      {/* One full screen (owner, 2026-12-25; components/home/Hero.tsx): the same headline, answer, region chips and search, with what is
+          hot in the visitor's region in a hand under them (every region's is in the HTML, CSS shows one). On a phone the header has the
+          search and the region, so those two and the counts show from sm up (2026-11-19). */}
+      <Hero
+        hand={REGIONS.map((r) => (
+          <div key={r.code} className={`rp rp-${r.code}`}>
+            <HeroHand figures={wanted(r.code)} region={r.code} />
           </div>
-          <div className="mt-5 hidden flex-wrap items-center gap-x-5 gap-y-2 text-sm text-soft sm:flex">
-            <span><b className="text-ink">{total.toLocaleString("en-US")}</b> figures</span>
-            <span><b className="text-ink">{stores}</b> stores</span>
-            <span><b className="text-ink">{ACTIVE_REGIONS.length}</b> regions</span>
-            {meta && <span>Checked <LiveAgo iso={meta.updatedAt} initial={ago(meta.updatedAt)} /></span>}
-          </div>
+        ))}
+        ways={<WaysIn />}
+      >
+        <ChristmasGuide />
+        <p className="hero-pill">Collectibles price check</p>
+        <h1 className="hero-h1 hero-h1-long">
+          Find the <span className="show-ink">lowest price</span> for any Funko Pop, Pop Mart or anime figure
+        </h1>
+        <p className="hero-sub">
+          {/* The most wanted figure's price today, then what the site does (AI answers, 2026-12-22; lib/answer-lines.ts). */}
+          <AnswerLine say={(r) => wantedLine(wanted(r), r, meta?.updatedAt)} />
+          Funko Pop, Pop Mart (Labubu, Skullpanda, Crybaby) and anime figures at {stores || "real"} collectible stores, matched by the barcode on the box and checked every day.
+        </p>
+        <div className="hero-search hidden sm:block">
+          <SearchBox big />
         </div>
-      </section>
+        <div className="hidden sm:block"><RegionChips className="hero-markets" /></div>
+        <div className="hero-meta max-sm:!hidden">
+          <span><b className="text-ink">{total.toLocaleString("en-US")}</b> figures</span>
+          <span><b className="text-ink">{stores}</b> stores</span>
+          <span><b className="text-ink">{ACTIVE_REGIONS.length}</b> regions</span>
+          {meta && <span>Checked <LiveAgo iso={meta.updatedAt} initial={ago(meta.updatedAt)} /></span>}
+        </div>
+      </Hero>
 
-      <div className="mx-auto max-w-6xl px-4">
+      <div className="home-flow mx-auto max-w-6xl px-4">
         {/* The line tiles from sm up (2026-11-19): on a phone the chip row under the header names the same lines. */}
         <section className="mt-10 hidden gap-4 sm:grid sm:grid-cols-3 lg:grid-cols-5">
           {LINES.map((l) => (
