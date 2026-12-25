@@ -682,7 +682,7 @@ body { background-image: radial-gradient(56% 100% at 50% 0%, rgb(var(--show-1) /
 /* Kinds, makers or mounts, and the bar. */
 .deck-row { display: flex; gap: .5rem; margin: 1.25rem -1rem 0; padding: 2px 1rem; overflow-x: auto; scrollbar-width: none; }
 .deck-row::-webkit-scrollbar { display: none; }
-
+.type-pill, .deck-price { flex: none; display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; border-radius: 999px; border: 1px solid rgb(var(--line)); background: rgb(var(--card)); color: rgb(var(--ink)); font-size: .875rem; font-weight: 600; white-space: nowrap; transition: border-color .15s ease, background-color .15s ease; }
 .type-pill { padding: .25rem 1rem .25rem .625rem; }
 .deck-price { min-height: 2.5rem; padding: 0 .875rem; font-size: .8125rem; color: rgb(var(--soft)); }
 .deck-search svg { flex: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
