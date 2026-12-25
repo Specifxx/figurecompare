@@ -6,7 +6,10 @@ import { dealsIn, getMeta, popular } from "@/lib/data";
 import { dealsLine } from "@/lib/answer-lines";
 import { rankFigures } from "@/lib/home-demand";
 import { AnswerLine } from "@/components/AnswerLine";
-import { TileGrid } from "@/components/FigureTile";
+import { faceOf } from "@/components/FigureTile";
+import { FigureWall } from "@/components/list/FigureWall";
+import { LinePills } from "@/components/list/LinePills";
+import { fanOf } from "@/lib/line-list";
 import { PageHead } from "@/components/Section";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
 import { FamilyCluster } from "@/components/FamilyCluster";
@@ -22,7 +25,7 @@ export default function Deals() {
   return (
     <div className="mx-auto max-w-6xl px-4">
       <PageHead
-        emoji="💸"
+        fan={fanOf(dealsIn("US", 48).map((d) => d.f))}
         title="Figure deals today"
         sub={
           <>
@@ -39,11 +42,12 @@ export default function Deals() {
         ))}
         <Link href="/is-this-a-good-price" prefetch={false} className="font-semibold text-accent underline-offset-2 hover:underline">Is this a good price?</Link>
       </p>
+      <LinePills />
       {REGIONS.map((r) => {
         const deals = dealsIn(r.code, 48).map((d) => d.f);
         return (
           <div key={r.code} className={`rp rp-${r.code}`}>
-            {deals.length ? <TileGrid figures={deals} region={r.code} /> : <p className="sticker p-6 text-center text-soft">No deals {r.phrase} today. Check back after tomorrow&apos;s price check.</p>}
+            {deals.length ? <FigureWall faces={deals.map((f) => faceOf(f, r.code))} region={r.code} only="gap" order="Widest price gap first" /> : <p className="deck-none">No deals {r.phrase} today. Check back after tomorrow&apos;s price check.</p>}
           </div>
         );
       })}

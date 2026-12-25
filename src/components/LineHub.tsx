@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { LINE_BY_KEY, type LineKey } from "@/site";
-import { figuresOfLine, getMeta, hypePoints, storeCount } from "@/lib/data";
+import { getMeta } from "@/lib/data";
+import { fanOf, lineFigures } from "@/lib/line-list";
 import { wantedLine } from "@/lib/answer-lines";
 import { AnswerLine } from "./AnswerLine";
-import { TileGrid } from "./FigureTile";
+import { faceOf } from "./FigureTile";
+import { FigureWall } from "./list/FigureWall";
+import { LinePills, LinkRow } from "./list/LinePills";
 import { PageHead } from "./Section";
 import { EbayStrip, lineQueries } from "./EbayStrip";
 import { Crumbs } from "@/lib/seo";
@@ -21,11 +24,6 @@ function inLine<T extends { slug: string; name: string }>(list: T[], figuresOf: 
 
 export const PER_PAGE = 48;
 
-/** A line's figures, what is hot now first (lib/hype-score.ts, 2026-12-09), then most-stocked (ties by name), 48 a page. */
-export function lineFigures(line: LineKey) {
-  return figuresOfLine(line).sort((a, b) => hypePoints(b) - hypePoints(a) || storeCount(b) - storeCount(a) || a.name.localeCompare(b.name));
-}
-
 export function pageCount(line: LineKey) {
   return Math.max(1, Math.ceil(lineFigures(line).length / PER_PAGE));
 }
@@ -41,7 +39,7 @@ export function LineHub({ line, page }: { line: LineKey; page: number }) {
     <div className="mx-auto max-w-6xl px-4">
       <Crumbs items={[{ name: l.name, path: href(1) }]} />
       <PageHead
-        emoji={l.emoji}
+        fan={fanOf(all.slice(0, 24))}
         title={`${l.name} prices${page > 1 ? ` (page ${page})` : ""}`}
         sub={
           <p>
@@ -51,46 +49,28 @@ export function LineHub({ line, page }: { line: LineKey; page: number }) {
           </p>
         }
       />
-      {[
-        { title: `${l.name} by series`, all: { href: "/series", label: "All series" }, base: "/series", items: inLine(liveSeries(), figuresOfSeries, line) },
-        { title: `${l.name} by character`, all: { href: "/characters", label: "All characters" }, base: "/character", items: inLine(liveCharacters(), figuresOfCharacter, line) },
-      ].map(
-        (row) =>
-          row.items.length > 0 && (
-            <nav key={row.title} aria-label={row.title} className="mb-4">
-              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-soft">{row.title}</p>
-              <ul className="flex flex-wrap gap-1.5">
-                {row.items.map(({ x, n }) => (
-                  <li key={x.slug}>
-                    <Link prefetch={false} href={`${row.base}/${x.slug}`} className="chip border border-line bg-card px-3 py-1 text-sm text-ink hover:border-pink">
-                      {x.name} <span className="text-soft">{n}</span>
-                    </Link>
-                  </li>
-                ))}
-                <li>
-                  <Link prefetch={false} href={row.all.href} className="chip px-3 py-1 text-sm font-semibold text-pink-deep">
-                    {row.all.label} →
+      <LinePills on={line} />
+      <LinkRow title={`${l.name} by series`} label="By series" all={{ href: "/series", label: "All series" }} items={inLine(liveSeries(), figuresOfSeries, line).map(({ x, n }) => ({ href: `/series/${x.slug}`, name: x.name, n }))} />
+      <LinkRow title={`${l.name} by character`} label="By character" all={{ href: "/characters", label: "All characters" }} items={inLine(liveCharacters(), figuresOfCharacter, line).map(({ x, n }) => ({ href: `/character/${x.slug}`, name: x.name, n }))} />
+      {list.length ? (
+        <FigureWall
+          faces={list.map((f) => faceOf(f))}
+          line={line}
+          total={all.length}
+          pages={
+            pages > 1 && (
+              <nav aria-label="Pages" className="deck-pages">
+                {Array.from({ length: pages }, (_, i) => i + 1).map((p) => (
+                  <Link prefetch={false} key={p} href={href(p)} aria-current={p === page ? "page" : undefined}>
+                    {p}
                   </Link>
-                </li>
-              </ul>
-            </nav>
-          ),
-      )}
-      {list.length ? <TileGrid figures={list} /> : <p className="sticker p-6 text-center text-soft">No {l.name} figures in stock anywhere yet.</p>}
-      {pages > 1 && (
-        <nav aria-label="Pages" className="mt-8 flex flex-wrap justify-center gap-2">
-          {Array.from({ length: pages }, (_, i) => i + 1).map((p) => (
-            <Link
-              prefetch={false}
-              key={p}
-              href={href(p)}
-              aria-current={p === page ? "page" : undefined}
-              className={`grid h-10 min-w-10 place-items-center rounded-lg border px-3 font-display font-semibold ${p === page ? "border-buy bg-buy text-white" : "border-line bg-card hover:border-pink"}`}
-            >
-              {p}
-            </Link>
-          ))}
-        </nav>
+                ))}
+              </nav>
+            )
+          }
+        />
+      ) : (
+        <p className="deck-none">No {l.name} figures in stock anywhere yet.</p>
       )}
       <EbayStrip className="mt-10" placement={`line_${line}`} queries={lineQueries(l.name)} figures={list} title={`${l.name} on eBay`} />
     </div>

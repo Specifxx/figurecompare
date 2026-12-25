@@ -37,7 +37,7 @@ export function faceOf(f: Figure, region?: RegionCode): FaceView {
 /** `rail`: one sideways row on a phone (the home page's shelves, 2026-11-19), the usual grid from sm up. */
 export function TileGrid({ figures, region, rail }: { figures: Figure[]; region?: RegionCode; rail?: boolean }) {
   return (
-    <div className={`grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4${rail ? " phone-rail scroller" : ""}`}>
+    <div className={`fig-wall${rail ? " phone-rail scroller" : ""}`}>
       <FigureGrid faces={figures.map((f) => faceOf(f, region))} />
     </div>
   );

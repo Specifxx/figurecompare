@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { EbayStrip, lineQueries } from "@/components/EbayStrip";
+import { LinePills } from "@/components/list/LinePills";
+import { ListCard } from "@/components/list/ListCard";
 import { PageHead } from "@/components/Section";
+import { fanOf } from "@/lib/line-list";
 import { figuresOfCharacter, liveCharacters } from "@/lib/characters";
 
 export const metadata: Metadata = {
@@ -14,6 +17,7 @@ export default function CharactersIndex() {
   return (
     <div className="mx-auto max-w-6xl px-4">
       <PageHead
+        fan={fanOf(liveCharacters().flatMap((c) => figuresOfCharacter(c.slug).slice(0, 1)))}
         title="Figures by character"
         sub={
           <p>
@@ -25,16 +29,12 @@ export default function CharactersIndex() {
           </p>
         }
       />
-      <ul className="mb-12 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+      <LinePills />
+      <div className="line-up mb-12">
         {liveCharacters().map((c) => (
-          <li key={c.slug}>
-            <Link prefetch={false} href={`/character/${c.slug}`} className="sticker flex items-center justify-between gap-2 px-4 py-3 hover:border-pink">
-              <span className="font-semibold">{c.name}</span>
-              <span className="text-sm text-soft">{figuresOfCharacter(c.slug).length}</span>
-            </Link>
-          </li>
+          <ListCard key={c.slug} href={`/character/${c.slug}`} name={c.name} sub={`${figuresOfCharacter(c.slug).length} figures`} figures={figuresOfCharacter(c.slug)} />
         ))}
-      </ul>
+      </div>
       <EbayStrip className="mb-10" placement="characters_index" queries={lineQueries("Nendoroid")} />
     </div>
   );

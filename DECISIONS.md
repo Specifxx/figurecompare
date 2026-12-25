@@ -1838,6 +1838,23 @@ should be quite a lot more expensive", "silver should start at our lowest price 
   `tests/sitemap-rules.test.ts`.
 - Dates were already true here (2026-11-14); nothing else changes.
 
+## 2026-12-25: The lists: the photo is the tile (owner)
+
+Bill, 25 Dec 2026: "the other pages can be designed so it's much nicer ... probably a better one for SEO as well ... we got to redesign all the other
+pages". On every line, series, character, deals, new and pre-orders page a figure is its photo on a lit plate, no box around it, the plate's floor in the
+colour of its line. The home page's shelves use the same tile (`FigureFace.tsx`).
+
+- **One bar over the list** (`components/list/FigureWall.tsx`): find by name, in stock, pre-order, save 10% or more, order, pictures or a price list. Before
+  this a line's 1,656 figures could only be paged through. On a line's pages the first use of the bar fetches `/line-faces/<line>/<region>`, a static JSON
+  made at the build (like the search index), so it looks through the whole line. No function, no `searchParams`; the server's HTML is the full list as before.
+- **Lines are pills with a small drawing** (`LineArt.tsx`: ours and generic, never a character or a maker's box). Series and characters are one row each.
+- **48 figures at first on every list, "Show more" for the rest.** Pre-orders and series pages carried up to 96 for each of eight regions.
+- **/series and /characters** show each by the photo of the figure most stores have.
+- The card's markup is short class names: it is on a page up to 400 times.
+
+All of the styling is one block at the end of `globals.css`, `wall:start … wall:end`. Unchanged: URLs, titles, h1 and h2, JSON-LD, page links, quick view,
+ads and paid links.
+
 ## 2026-12-25: /premium is a member's dashboard (owner)
 
 Owner: "for users who are already premium ... Can we design the premium dashboard a bit better? And like when they click premium, they

@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { REGIONS } from "@/site";
 import { newest, newestIn } from "@/lib/data";
-import { TileGrid } from "@/components/FigureTile";
+import { faceOf } from "@/components/FigureTile";
+import { FigureWall } from "@/components/list/FigureWall";
+import { LinePills } from "@/components/list/LinePills";
+import { fanOf } from "@/lib/line-list";
 import { PageHead } from "@/components/Section";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
 
@@ -14,12 +17,13 @@ export const metadata: Metadata = {
 export default function NewFigures() {
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead emoji="✨" title="Just spotted in stores" sub="Figures that appeared at two or more stores most recently, newest first." />
+      <PageHead fan={fanOf(newest(48))} title="Just spotted in stores" sub="Figures that appeared at two or more stores most recently, newest first." />
+      <LinePills />
       {REGIONS.map((r) => {
         const list = newestIn(r.code, 48);
         return (
           <div key={r.code} className={`rp rp-${r.code}`}>
-            {list.length ? <TileGrid figures={list} region={r.code} /> : <p className="sticker p-6 text-center text-soft">Nothing new {r.phrase} yet.</p>}
+            {list.length ? <FigureWall faces={list.map((f) => faceOf(f, r.code))} region={r.code} order="Newest first" /> : <p className="deck-none">Nothing new {r.phrase} yet.</p>}
           </div>
         );
       })}

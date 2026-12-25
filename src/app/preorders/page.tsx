@@ -4,7 +4,10 @@ import { getMeta, preorders, preordersIn } from "@/lib/data";
 import { preorderLine } from "@/lib/answer-lines";
 import { rankFigures } from "@/lib/home-demand";
 import { AnswerLine } from "@/components/AnswerLine";
-import { TileGrid } from "@/components/FigureTile";
+import { faceOf } from "@/components/FigureTile";
+import { FigureWall } from "@/components/list/FigureWall";
+import { LinePills } from "@/components/list/LinePills";
+import { fanOf } from "@/lib/line-list";
 import { PageHead } from "@/components/Section";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
 import { FamilyCluster } from "@/components/FamilyCluster";
@@ -20,7 +23,7 @@ export default function Preorders() {
   return (
     <div className="mx-auto max-w-6xl px-4">
       <PageHead
-        emoji="📅"
+        fan={fanOf(preorders())}
         title="Figure pre-orders"
         sub={
           <>
@@ -29,11 +32,12 @@ export default function Preorders() {
           </>
         }
       />
+      <LinePills />
       {REGIONS.map((r) => {
         const list = preordersIn(r.code, 96);
         return (
           <div key={r.code} className={`rp rp-${r.code}`}>
-            {list.length ? <TileGrid figures={list} region={r.code} /> : <p className="sticker p-6 text-center text-soft">No pre-orders open {r.phrase} right now.</p>}
+            {list.length ? <FigureWall faces={list.map((f) => faceOf(f, r.code))} region={r.code} only="pre" order="Most stores first" /> : <p className="deck-none">No pre-orders open {r.phrase} right now.</p>}
           </div>
         );
       })}
