@@ -112,7 +112,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
           are on the first screen; from md the two columns as before. */}
       <section className="flow-root md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-6">
         <div className="relative float-left mb-2 mr-3 w-28 md:float-none md:m-0 md:w-auto">
-          <div className="sticker relative overflow-hidden bg-white">
+          <div className="sticker pp-photo relative overflow-hidden bg-white">
             <FigureImage src={f.img} alt={f.name} line={f.line} eager className="relative aspect-square w-full object-contain p-1.5 md:p-6" />
           </div>
           <p className="mt-2 hidden text-center text-xs text-soft md:block">Photo from a store listing.</p>
