@@ -7,6 +7,7 @@ import { figuresOfCharacter, liveCharacters } from "@/lib/characters";
 import type { Figure } from "@/lib/types";
 import { POSTS } from "@/content/blog";
 import { withoutOffSeasonSales } from "@/lib/sale-seasons";
+import { offeredToGoogle } from "@/lib/sitemap-rules";
 
 // A lean core (SEO audit 2026-11-07, src/lib/index-tiers.ts sitemapFigures): hubs, series, guides and
 // the SITEMAP_FIGURES core figures. Every other figure and line page 2+ stays live, indexable and linked;
@@ -18,6 +19,7 @@ import { withoutOffSeasonSales } from "@/lib/sale-seasons";
 export default function sitemap(): MetadataRoute.Sitemap {
   const updated = getMeta()?.updatedAt ?? new Date().toISOString();
   const day = updated.slice(0, 10);
+  const today = new Date().toISOString().slice(0, 10);
   const history = getHistory();
   const figureDay = (f: Figure) => figureLastmod(f, history, day);
   const newest = (fs: Figure[]) => fs.reduce((d, f) => (figureDay(f) > d ? figureDay(f) : d), "") || undefined;
@@ -39,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u("/deals", 0.8),
     u("/black-friday", 0.8),
     u("/cyber-monday", 0.8),
-    ...withoutOffSeasonSales(["/boxing-day", "/january-sales"], new Date().toISOString().slice(0, 10)).map((p) => u(p, 0.7)),
+    ...withoutOffSeasonSales(["/boxing-day", "/january-sales"], today).map((p) => u(p, 0.7)),
     u("/preorders", 0.8),
     u("/new", 0.7),
     u("/blog", 0.7, POSTS.map((p) => p.date).sort().pop()),
@@ -54,5 +56,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     fixed("/how-we-pick-stores", 0.3),
     fixed("/list-your-store", 0.3),
     ...sitemapFigures(getFigures(), getPageState()?.core).map((f) => u(`/figure/${f.slug}`, 0.7, figureDay(f))),
-  ].map(({ lastModified, ...rest }) => (lastModified ? { ...rest, lastModified } : rest));
+  ].filter((e) => offeredToGoogle(new URL(e.url).pathname, today)).map(({ lastModified, ...rest }) => (lastModified ? { ...rest, lastModified } : rest));
 }

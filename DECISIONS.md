@@ -1830,3 +1830,10 @@ should be quite a lot more expensive", "silver should start at our lowest price 
   The ops check "Premium tool files" is red when they are over four days old.
 - **The header and the phone menu** carry the Premium drop-down with every tool. The cheapest price and every price row stay free.
 - **Accounts here are the full ones now:** `lib/premium-member.ts` is ScentCompare's, `/watches` lists a member's alerts, and `/account` no longer sells anything: the plans are on `/premium`.
+
+## 2026-12-25: The sitemap offers fewer, better pages with true dates (owner: "completely redesign the way we get SEO"; "make sure we redesign the other sites too")
+
+- **Pages for shops, partners and lawyers are not offered** (contact, creators, widgets, embed, advertise, list your store, legal), nor the Black
+  Friday and Cyber Monday pages outside 1 October to 7 December. They stay live, linked and allowed. One list: `lib/sitemap-rules.ts`,
+  `tests/sitemap-rules.test.ts`.
+- Dates were already true here (2026-11-14); nothing else changes.
