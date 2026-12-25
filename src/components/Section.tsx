@@ -17,7 +17,26 @@ export function Section({ title, href, more, children }: { title: string; href?:
   );
 }
 
-export function PageHead({ title, sub }: { title: string; sub?: ReactNode; emoji?: string }) {
+/** A page's head. With `fan` (three of the page's own figures, lib/line-list.ts `fanOf`) their photos stand beside it on wide windows. */
+export function PageHead({ title, sub, fan }: { title: string; sub?: ReactNode; emoji?: string; fan?: { img: string; name: string }[] }) {
+  if (fan)
+    return (
+      <header className="list-head">
+        <div className="list-words">
+          <h1 className="h-display">{title}</h1>
+          {sub && <div className="mt-2 text-soft">{sub}</div>}
+        </div>
+        {fan.length === 3 && (
+          <div className="list-fan" aria-hidden="true">
+            {fan.map((f) => (
+              <div key={f.img}>
+                <img src={f.img} alt={f.name} loading="lazy" decoding="async" referrerPolicy="no-referrer" className="text-transparent" />
+              </div>
+            ))}
+          </div>
+        )}
+      </header>
+    );
   return (
     <header className="relative mb-6 mt-6">
       <h1 className="h-display text-3xl leading-tight sm:text-4xl">{title}</h1>

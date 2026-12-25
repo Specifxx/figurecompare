@@ -4,7 +4,10 @@ import { notFound } from "next/navigation";
 import { LINES, LINE_BY_KEY } from "@/site";
 import { SERIES } from "@/content/series";
 import { EbayStrip } from "@/components/EbayStrip";
-import { TileGrid } from "@/components/FigureTile";
+import { faceOf } from "@/components/FigureTile";
+import { FigureWall } from "@/components/list/FigureWall";
+import { LinePills } from "@/components/list/LinePills";
+import { fanOf } from "@/lib/line-list";
 import { PageHead } from "@/components/Section";
 import { figuresOfSeries, liveSeries } from "@/lib/series";
 import { Crumbs } from "@/lib/seo";
@@ -41,6 +44,7 @@ export default function SeriesPage({ params }: { params: { slug: string } }) {
     <div className="mx-auto max-w-6xl px-4">
       <Crumbs items={[{ name: "Series", path: "/series" }, { name: s.name, path: `/series/${s.slug}` }]} />
       <PageHead
+        fan={fanOf(all)}
         title={`${s.name} figures`}
         sub={
           <p>
@@ -55,21 +59,22 @@ export default function SeriesPage({ params }: { params: { slug: string } }) {
           </p>
         }
       />
-      <TileGrid figures={all.slice(0, MAX)} />
+      <LinePills counts={lines.map((x) => ({ key: x.l.key, n: x.n }))} />
+      <FigureWall faces={all.slice(0, MAX).map((f) => faceOf(f))} total={all.length} order="Most stores first" />
       {all.length > MAX && <p className="mt-4 text-center text-sm text-soft">Showing the {MAX} figures most stores carry. Search for the rest.</p>}
       <section className="mt-10">
         <h2 className="h-display text-xl">Browse by line</h2>
-        <p className="mt-2 flex flex-wrap gap-2">
+        <p className="link-wrap">
           {lines.map((x) => (
-            <Link prefetch={false} key={x.l.key} href={`/${x.l.key}`} className="chip border border-line bg-card px-3 py-1 text-sm text-ink transition hover:border-soft">
+            <Link prefetch={false} key={x.l.key} href={`/${x.l.key}`}>
               {LINE_BY_KEY[x.l.key].name}
             </Link>
           ))}
         </p>
         <h2 className="h-display mt-6 text-xl">Other series</h2>
-        <p className="mt-2 flex flex-wrap gap-2">
+        <p className="link-wrap">
           {others.map((x) => (
-            <Link prefetch={false} key={x.slug} href={`/series/${x.slug}`} className="chip border border-line bg-card px-3 py-1 text-sm text-ink transition hover:border-soft">
+            <Link prefetch={false} key={x.slug} href={`/series/${x.slug}`}>
               {x.name}
             </Link>
           ))}

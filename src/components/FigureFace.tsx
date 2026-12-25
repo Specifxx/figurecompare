@@ -35,6 +35,7 @@ export interface FaceView {
 export function FigureFace({ slug, name, short, line: key, number, img, one, regions }: FaceView) {
   const line = LINE_BY_KEY[key];
   const cls = (code: RegionCode) => (one ? "" : `rp rp-${code}`);
+  // The classes are short on purpose: this markup is on a page up to 400 times (globals.css, the `wall` block).
   return (
     <Link
       prefetch={false}
@@ -44,57 +45,51 @@ export function FigureFace({ slug, name, short, line: key, number, img, one, reg
       data-qv-name={name}
       data-qv-line={key}
       data-qv-img={img || undefined}
-      className="sticker tile-hover group flex flex-col overflow-hidden">
-      <div className="relative aspect-square bg-white">
-        <FigureImage src={img} alt={name} line={key} className="h-full w-full object-contain p-3 transition-transform duration-200 group-hover:scale-[1.03]" />
-        <span className="chip absolute left-2 top-2 border border-line bg-card text-ink">
-          {line.name}
-          {number ? ` ${number}` : ""}
-        </span>
+      data-k={key}
+      className="fig-card">
+      <div className="fig-plate">
+        <FigureImage src={img} alt={name} line={key} className="fig-img" />
         {regions.map((r) =>
           r.save != null ? (
-            <span key={r.code} className={`${cls(r.code)} absolute bottom-2 right-2`}>
-              <span className="chip bg-mint text-bg">save {pct(r.save)}</span>
+            <span key={r.code} className={`fig-save ${cls(r.code)}`}>
+              save {pct(r.save)}
             </span>
           ) : null,
         )}
+        <span aria-hidden="true" className="fig-hint">Compare prices</span>
       </div>
-      <div className="flex flex-1 flex-col gap-1 p-3">
-        <h3 className="line-clamp-2 text-sm font-bold leading-snug">
-          {/* The chip above already names the line; repeating it here read "POP UP PARADE … POP UP PARADE". */}
+      <div className="fig-words">
+        <p className="fig-line">
+          {line.name}
+          {number ? ` ${number}` : ""}
+        </p>
+        <h3 className="fig-name">
+          {/* The line above already says which line it is; the heading carries it for screen readers and search only. */}
           <span className="sr-only">{line.name} </span>
           {short}
         </h3>
-        <div className="mt-auto text-sm">
-          {/* The Dex engine's card foot (2026-12-18): the stock pill, "From <best price>", then a "Compare N prices" cue. */}
-          {regions.map((r) => {
-            const n = r.n ?? 0;
-            const phrase = REGION_BY_CODE[r.code].phrase;
-            return (
-              <div key={r.code} className={cls(r.code)}>
-                {r.best != null ? (
-                  <>
-                    <span
-                      className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold leading-4 ${r.pre ? "bg-sky-pale text-sky" : "bg-mint-pale text-mint"}`}>
-                      <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-current" />
-                      {r.pre ? "Pre-order" : "In stock"} · {n} store{n === 1 ? "" : "s"}
-                    </span>
-                    <p className="mt-1.5 leading-none">
-                      <span className="text-xs text-soft">From </span>
-                      <span className="font-display text-lg font-bold tabular-nums text-pink-deep">{money(r.best, r.code)}</span>
-                    </p>
-                    {n > 1 ? <p className="mt-1 text-xs font-semibold text-soft group-hover:text-ink">Compare {n} prices <span aria-hidden="true">→</span></p> : null}
-                  </>
-                ) : r.out ? (
-                  <span className="text-xs text-soft">Sold out {phrase}</span>
-                ) : (
-                  <span className="text-xs text-soft">Not sold {phrase} yet</span>
-                )}
-              </div>
-            );
-          })}
-        </div>
       </div>
+      {regions.map((r) => {
+        const n = r.n ?? 0;
+        const phrase = REGION_BY_CODE[r.code].phrase;
+        return (
+          <div key={r.code} className={`fig-price ${cls(r.code)}`}>
+            {r.best != null ? (
+              <>
+                <p>
+                  <small>From </small>
+                  <b>{money(r.best, r.code)}</b>
+                </p>
+                <p className={r.pre ? "is-pre" : "is-in"}>
+                  {r.pre ? "Pre-order" : "In stock"} · {n} store{n === 1 ? "" : "s"}
+                </p>
+              </>
+            ) : (
+              <p>{r.out ? `Sold out ${phrase}` : `Not sold ${phrase} yet`}</p>
+            )}
+          </div>
+        );
+      })}
     </Link>
   );
 }

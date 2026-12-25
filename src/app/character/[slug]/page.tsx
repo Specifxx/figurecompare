@@ -5,7 +5,10 @@ import { LINES } from "@/site";
 import { CHARACTERS } from "@/content/characters";
 import { SERIES } from "@/content/series";
 import { EbayStrip } from "@/components/EbayStrip";
-import { TileGrid } from "@/components/FigureTile";
+import { faceOf } from "@/components/FigureTile";
+import { FigureWall } from "@/components/list/FigureWall";
+import { LinePills } from "@/components/list/LinePills";
+import { fanOf } from "@/lib/line-list";
 import { PageHead } from "@/components/Section";
 import { figuresOfCharacter, liveCharacters } from "@/lib/characters";
 import { liveSeries } from "@/lib/series";
@@ -42,6 +45,7 @@ export default function CharacterPage({ params }: { params: { slug: string } }) 
     <div className="mx-auto max-w-6xl px-4">
       <Crumbs items={[{ name: "Characters", path: "/characters" }, { name: c.name, path: `/character/${c.slug}` }]} />
       <PageHead
+        fan={fanOf(all)}
         title={`${c.name} figures`}
         sub={
           <p>
@@ -66,12 +70,13 @@ export default function CharacterPage({ params }: { params: { slug: string } }) 
           </p>
         }
       />
-      <TileGrid figures={all.slice(0, MAX)} />
+      <LinePills counts={lines.map((x) => ({ key: x.l.key, n: x.n }))} />
+      <FigureWall faces={all.slice(0, MAX).map((f) => faceOf(f))} total={all.length} order="Most stores first" />
       <section className="mt-10">
         <h2 className="h-display text-xl">{sameSeries.length ? `More ${series?.name ?? ""} characters` : "Other characters"}</h2>
-        <p className="mt-2 flex flex-wrap gap-2">
+        <p className="link-wrap">
           {others.map((x) => (
-            <Link prefetch={false} key={x.slug} href={`/character/${x.slug}`} className="chip border border-line bg-card px-3 py-1 text-sm text-ink transition hover:border-soft">
+            <Link prefetch={false} key={x.slug} href={`/character/${x.slug}`}>
               {x.name}
             </Link>
           ))}

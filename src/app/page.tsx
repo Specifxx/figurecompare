@@ -12,6 +12,7 @@ import { AnswerLine } from "@/components/AnswerLine";
 import { SearchBox } from "@/components/SearchBox";
 import { RegionChips } from "@/components/RegionPicker";
 import { TileGrid } from "@/components/FigureTile";
+import { LineArt } from "@/components/list/LineArt";
 import { Section } from "@/components/Section";
 import { ACTIVE_REGIONS } from "@/lib/regions";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
@@ -97,7 +98,8 @@ export default function Home() {
         {/* The line tiles from sm up (2026-11-19): on a phone the chip row under the header names the same lines. */}
         <section className="mt-10 hidden gap-4 sm:grid sm:grid-cols-3 lg:grid-cols-5">
           {LINES.map((l) => (
-            <Link prefetch={false} key={l.key} href={`/${l.key}`} className="sticker tile-hover p-5">
+            <Link prefetch={false} key={l.key} href={`/${l.key}`} className="sticker tile-hover line-tile p-5">
+              <LineArt line={l.key} />
               <h2 className="h-display text-2xl">{l.name}</h2>
               <p className="mt-1 text-sm text-soft">{l.about}</p>
               <p className="mt-3 font-display font-semibold text-pink-deep">{counts[l.key].toLocaleString("en-US")} compared →</p>
