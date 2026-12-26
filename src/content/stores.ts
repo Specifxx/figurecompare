@@ -275,6 +275,8 @@ export const STORES: Store[] = [
   // Pop Mart specialists, round 6 probe (2026-12-01): Pop Mart's own regional shops are not Shopify and are not read.
   { id: "labubuau", name: "Labubu Australia", region: "AU", base: "https://labubu.com.au", platform: "shopify", collections: ["all"] },
   { id: "toyqube", name: "ToyQube", region: "US", base: "https://www.toyqube.com", platform: "shopify", collections: ["all"] },
+  // Its owner asked to be listed (22 Dec 2026); business registration checked 26 Dec. Ottawa, Funko Pop.
+  { id: "kogmarket", name: "K.O.G. Market", region: "CA", base: "https://kogmarket.ca", platform: "shopify", collections: ["funko"] },
 ];
 
 export const STORE_BY_ID: Record<string, Store> = Object.fromEntries(STORES.map((s) => [s.id, s]));
