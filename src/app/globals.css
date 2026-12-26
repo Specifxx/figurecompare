@@ -589,7 +589,7 @@ html[data-bottomnav] [data-dock-stack] { translate: 0 calc(-1 * var(--bn-space) 
   .hero-full .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 639.98px) {
-  .hero-full { min-height: calc(100svh - 4rem - 4.5rem); }
+  .hero-full { min-height: calc(100svh - 4.25rem - 4.5rem); }
   .hero-full .hero-in { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; }
   .hero-full .hero-search { margin-top: 1.125rem; }
   .show-hand { --w: 44vw; height: calc(var(--w) * 1.62); }
