@@ -360,7 +360,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
         {meta ? <> · prices as of {niceDate(meta.updatedAt)}</> : null}
       </p>
       {/* The post's picture: real figure photos from today's stores (lib/blog-photos.ts, owner 2026-12-18), never a drawn cover. */}
-      <PostThumb slug={p.slug} title={p.title} className="mb-6 rounded-2xl border border-line" lazy={false} />
+      <PostThumb slug={p.slug} title={p.title} className="guide-photo mb-6" lazy={false} />
       {p.slug === "anime-figure-black-friday-2026" ? <BlackFridayBody s={s} meta={meta} m={m} /> : p.slug === "how-to-spot-bootleg-nendoroids" ? <BootlegBody s={s} meta={meta} m={m} /> : <MarketBody s={s} meta={meta} us={us} line={line} m={m} />}
       <EbayStrip className="mt-10" placement="blog_post" queries={SITE_QUERIES} />
       <p className="mt-6 text-sm text-soft">
