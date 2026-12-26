@@ -81,7 +81,7 @@ export default function Home() {
           <AnswerLine say={(r) => wantedLine(wanted(r), r, meta?.updatedAt)} />
           Funko Pop, Pop Mart (Labubu, Skullpanda, Crybaby) and anime figures at {stores || "real"} collectible stores, matched by the barcode on the box and checked every day.
         </p>
-        <div className="hero-search hidden sm:block">
+        <div className="hero-search">
           <SearchBox big />
         </div>
         <div className="hidden sm:block"><RegionChips className="hero-markets" /></div>
