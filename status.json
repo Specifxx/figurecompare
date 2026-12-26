@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "site": "figurecompare.com",
+ "at": "2026-12-26T10:40:38.466Z",
+ "overall": "warn",
+ "checks": [
+  {
+   "name": "Live site",
+   "status": "ok",
+   "detail": "HTTP 200"
+  },
+  {
+   "name": "Search index",
+   "status": "ok",
+   "detail": "2989 figures live"
+  },
+  {
+   "name": "Daily price import",
+   "status": "ok",
+   "detail": "18.8h old"
+  },
+  {
+   "name": "Store imports",
+   "status": "warn",
+   "detail": "zatu: https://zatu.com/collections/action-figures/products.json?limit=250&page=1&country=GB: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]; boardwipe: https://boardwipe.com/collections/anime-figures/products.json?limit=250&page=1&country=US: HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Typ; loadeddice: https://www.loadeddice.uk/collections/all/products.json?limit=250&page=1&country=GB: HTTP 401 ; bigbadtoystore: https://www.bigbadtoystore.com/sitemap-index.xml: HTTP 403; hlj: only 709 products seen (expected 1000+): its paging may have changed"
+  },
+  {
+   "name": "Catalogue",
+   "status": "ok",
+   "detail": "2989 figures"
+  },
+  {
+   "name": "Data size",
+   "status": "ok",
+   "detail": "6.5 MB"
+  },
+  {
+   "name": "Family feed (sister sites)",
+   "status": "ok",
+   "detail": "18.8h old"
+  },
+  {
+   "name": "Yen exchange rates",
+   "status": "ok",
+   "detail": "ECB 2026-12-24"
+  },
+  {
+   "name": "Hype lists",
+   "status": "ok",
+   "detail": "15 stores' best-seller lists in use, 4 live seeds"
+  },
+  {
+   "name": "Premium tool files",
+   "status": "ok",
+   "detail": "450 US rows, 2026-12-25."
+  },
+  {
+   "name": "Amazon ASINs",
+   "status": "ok",
+   "detail": "US 1497 ASINs (0 waiting); UK 716 ASINs (138 waiting); CA 0 ASINs (367 waiting); EU 0 ASINs (117 waiting); AU 0 ASINs (353 waiting)"
+  },
+  {
+   "name": "eBay listings",
+   "status": "ok",
+   "detail": "off: the keyset's calls are TCG Prices' and WargameCompare's (FIGURE_EBAY not on)"
+  }
+ ]
+}
