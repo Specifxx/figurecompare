@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-25T15:50:52.913Z",
+ "generatedAt": "2026-12-26T15:07:15.189Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -259,20 +259,6 @@
    "currency": "CAD",
    "store": "Nabema Collectibles",
    "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/33656.png?v=1692751341&width=600",
-   "refCents": 2499,
-   "refLabel": "dearest store",
-   "savingPct": 60
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "CA",
-   "title": "Funko Pop! One Piece Nami Crying (2024) - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-one-piece-nami-1772",
-   "cents": 999,
-   "currency": "CAD",
-   "store": "Hobbiesville",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/FUN80366--One-Piece-Nami-Sitting-Crying-Pop_-02.jpg?v=1736393570&width=600",
    "refCents": 2499,
    "refLabel": "dearest store",
    "savingPct": 60
@@ -567,7 +553,7 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Miroku",
+   "title": "Nendoroid Inuyasha - Miroku",
    "url": "https://figurecompare.com/figure/nendoroid-inuyasha-miroku-1735",
    "cents": 2980,
    "currency": "EUR",
@@ -722,7 +708,7 @@
    "cents": 5000,
    "currency": "SGD",
    "store": "Ani Mecha",
-   "image": "https://cdn.shopify.com/s/files/1/0024/8617/3749/products/4580590129085-1.jpg?v=1651736884&width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4580590129085_528f75a944e1336b1fd290b6ffa34eaa__54218.1668744399_1.jpg?v=1727924227&width=600",
    "refCents": 9000,
    "refLabel": "dearest store",
    "savingPct": 44
