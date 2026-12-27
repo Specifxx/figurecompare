@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-26T15:07:15.189Z",
+ "generatedAt": "2026-12-27T14:58:49.580Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -37,12 +37,23 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "US",
-   "title": "Nendoroid Takashi Natsume & Nyanko Sensei: Ceremonial Ver. (Basic)",
-   "url": "https://figurecompare.com/figure/nendoroid-natsume-yujin-cho-takashi-natsume-and-nyanko-sensei-ceremonial-version",
-   "cents": 2999,
+   "title": "Funko Pop! Pokemon Pikachu Attack Stance - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-pokemon-pikachu-angry-crouching-vinyl-779",
+   "cents": 1499,
    "currency": "USD",
-   "store": "USA Gundam Store",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232588158.png?v=1785315336&width=600"
+   "store": "State of Comics",
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Pokemon-Pikachu-Angry_Crouching-Pop_-Vinyl-Vault-Collectables-Inner-West-NSW.webp?v=1763867363&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "US",
+   "title": "Nendoroid Maomao: Banquet of the Western Capital Ver. [Basic]",
+   "url": "https://figurecompare.com/figure/nendoroid-the-apothecary-diaries-maomao-banquet-of-the-western-capital-ver-basic",
+   "cents": 2800,
+   "currency": "USD",
+   "store": "Good Game Anime",
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/3e995848-a923-4538-bcff-47a4ea53d000-L.png?v=1797294451&width=600"
   },
   {
    "kind": "preorder",
@@ -59,12 +70,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "US",
-   "title": "Nendoroid Attack on Titan - Reiner Braun",
-   "url": "https://figurecompare.com/figure/nendoroid-attack-on-titan-reiner-braun-1893",
-   "cents": 4800,
+   "title": "Nendoroid Hatsune Miku: Decomiku (Darkness)",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-decomiku-darkness-3007",
+   "cents": 5000,
    "currency": "USD",
    "store": "Good Game Anime",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/attack-on-titan-nendoroid-reiner-braun_1.jpg?v=1789100814&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/182.png?v=1795411912&width=600"
   },
   {
    "kind": "preorder",
@@ -89,99 +100,143 @@
    "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232595958.jpg?v=1794990450&width=600"
   },
   {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "US",
-   "title": "POP UP PARADE Berserk - Femto L Size",
-   "url": "https://figurecompare.com/figure/pop-up-parade-femto-l-size-berserk",
-   "cents": 5500,
-   "currency": "USD",
-   "store": "Good Game Anime",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/berserk-pop-up-parade-femto-l-size_1.jpg?v=1794530377&width=600"
-  },
-  {
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "POP UP PARADE Kirby: Wheelie Rider Ver.",
-   "url": "https://figurecompare.com/figure/pop-up-parade-kirby-wheelie-rider-ver",
-   "cents": 4495,
+   "title": "Funko Pop! Movies Black Adam Atom Smasher Vin Fig",
+   "url": "https://figurecompare.com/figure/funko-pop-black-adam-2022-atom-smasher-vinyl-1233",
+   "cents": 599,
    "currency": "GBP",
-   "store": "Gamersheek",
-   "image": "https://cdn.shopify.com/s/files/1/0467/3083/8169/files/31c3efcc-abf6-4a51-999f-8e8dffe1aea0.png?v=1792597658&width=600",
-   "refCents": 7595,
-   "refLabel": "dearest store",
-   "savingPct": 41
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Funko Pop! Breast Cancer Awareness: Catwoman",
-   "url": "https://figurecompare.com/figure/funko-pop-breast-cancer-awareness-catwoman",
-   "cents": 899,
-   "currency": "GBP",
-   "store": "Geek-Aboo",
-   "image": "https://cdn.shopify.com/s/files/1/1031/4315/products/STL193259_24f7e521-af77-46f9-9f35-1a187cc8ece6.jpg?v=1642507657&width=600",
+   "store": "Toys 'N' Geek",
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/IMG-0257.jpg?v=1745560676&width=600",
    "refCents": 1500,
    "refLabel": "dearest store",
-   "savingPct": 40
+   "savingPct": 60
   },
   {
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Gintama - Ginpachi Sakata - Arts Shanghai",
-   "url": "https://figurecompare.com/figure/nendoroid-gintama-ginpachi-sakata-arts-shanghai-2898",
-   "cents": 4495,
+   "title": "Funko Pop! KPop Demon Hunters - Zoey",
+   "url": "https://figurecompare.com/figure/funko-pop-k-demon-hunters-zoey-vinyl-2256",
+   "cents": 600,
    "currency": "GBP",
-   "store": "Gamersheek",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/c8fc1b9e-35e9-4300-9c48-96409f4d7e57.png?v=1790830935&width=600",
-   "refCents": 7499,
+   "store": "Forbidden Planet International",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/K-POPDemonHunters-ZoeyPop_Vinyl_01.jpg?v=1757120674&width=600",
+   "refCents": 1500,
    "refLabel": "dearest store",
-   "savingPct": 40
+   "savingPct": 60
   },
   {
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Delicious in Dungeon - Chilchuck",
-   "url": "https://figurecompare.com/figure/nendoroid-chilchuck-2396",
-   "cents": 4495,
+   "title": "Funko Pop! One Piece Luffy Gear Five - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-one-piece-luffy-gear-five-vinyl-1607",
+   "cents": 1399,
    "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/18_509d2d23-a21d-4c24-9d7b-2491e487af6b.png?v=1788421193&width=600",
-   "refCents": 7495,
+   "store": "Infinity Collectables",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/products/OnePiece-LuffyGearFivePop_Vinyl_01.jpg?v=1768437304&width=600",
+   "refCents": 3300,
    "refLabel": "dearest store",
-   "savingPct": 40
+   "savingPct": 58
   },
   {
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Senshi",
-   "url": "https://figurecompare.com/figure/nendoroid-senshi-2415",
-   "cents": 4895,
+   "title": "Funko Pop! KPop Demon Hunters - Mira",
+   "url": "https://figurecompare.com/figure/funko-pop-k-demon-hunters-mira-vinyl-2258",
+   "cents": 600,
    "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/delicious-in-dungeon-nendoroid-senshi-1.jpg?v=1709245503&width=600",
-   "refCents": 8095,
+   "store": "Forbidden Planet International",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/K-POPDemonHunters-MiraPop_Vinyl_01.jpg?v=1757120531&width=600",
+   "refCents": 1399,
    "refLabel": "dearest store",
-   "savingPct": 40
+   "savingPct": 57
   },
   {
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Nendoroid Frieren: Apprentice Era Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-frieren-apprentice-era-ver-2986",
-   "cents": 4295,
+   "title": "Funko Pop! KPop Demon Hunters Zoey - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-kpop-demon-hunters-zoey-what-it-sounds-like-vinyl-2429",
+   "cents": 600,
    "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/47_44047bf1-7de0-42a2-8e4a-0988872aecb8.png?v=1790830422&width=600",
-   "refCents": 6995,
+   "store": "Forbidden Planet International",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/kpop_demon_hunters_zoey_what_it_sounds_like_pop_vinyl_3a2e0.jpg?v=1786421406&width=600",
+   "refCents": 1399,
    "refLabel": "dearest store",
-   "savingPct": 39
+   "savingPct": 57
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Funko Pop! Inuyasha: Naraku",
+   "url": "https://figurecompare.com/figure/funko-pop-animation-inuyasha-naraku-1299",
+   "cents": 650,
+   "currency": "GBP",
+   "store": "Toys 'N' Geek",
+   "image": "https://cdn.shopify.com/s/files/1/0598/9072/9092/files/inuyasha-naraku-pop-vinyl-figure-emmett-s-toystop-1.jpg?v=1729662846&width=600",
+   "refCents": 1500,
+   "refLabel": "dearest store",
+   "savingPct": 57
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Funko Pop! Pokemon Charmeleon - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-games-pokemon-charmeleon-vinyl-1157",
+   "cents": 1199,
+   "currency": "GBP",
+   "store": "AJ Toys & Books",
+   "image": "https://cdn.shopify.com/s/files/1/0258/4782/4487/files/FUN92414--Pokemon-CharmeleonPop-01.jpg?v=1769554706&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Funko Pop! Avengers: Doomsday - Magneto - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-avengers-doomsday-magneto-vinyl-1640",
+   "cents": 1299,
+   "currency": "GBP",
+   "store": "AJ Toys & Books",
+   "image": "https://cdn.shopify.com/s/files/1/0013/2975/8304/files/FUN90474-Avengers-Doomsday-Magneto-Pop-01.jpg?v=1796085977&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Funko Pop! Breaking Bad - Gus Fring",
+   "url": "https://figurecompare.com/figure/funko-pop-television-breaking-bad-gus-fring-1933",
+   "cents": 1299,
+   "currency": "GBP",
+   "store": "AJ Toys & Books",
+   "image": "https://cdn.shopify.com/s/files/1/0275/7728/6793/files/20161202.jpg?v=1796240895&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Funko Pop! Stranger Things Dustin Henderson Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-stranger-things-dustin-graduating-vinyl",
+   "cents": 1299,
+   "currency": "GBP",
+   "store": "AJ Toys & Books",
+   "image": "https://cdn.shopify.com/s/files/1/0013/2975/8304/files/FUN94353-StrangerThings-Dustim-POP-01.jpg?v=1779084379&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Funko Pop! League of Legends Gwen - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-league-of-legends-gwen-vinyl",
+   "cents": 1299,
+   "currency": "GBP",
+   "store": "AJ Toys & Books",
+   "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/FUN86110--LOL-Gwen-POP-GLAM-02.jpg?v=1760515207&width=600"
   },
   {
    "kind": "preorder",
@@ -193,61 +248,6 @@
    "currency": "GBP",
    "store": "Gamersheek",
    "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/NendoroidHatsuneMikuUnshutteredSEKAIVer._01.jpg?v=1773896971&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid Dandadan - Turbo Granny (Manekineko)",
-   "url": "https://figurecompare.com/figure/nendoroid-dandadan-turbo-granny-manekineko-3015",
-   "cents": 4495,
-   "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4580828676268.png?v=1773840175&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid Marcille",
-   "url": "https://figurecompare.com/figure/nendoroid-delicious-in-dungeonre-marcille-2385",
-   "cents": 4495,
-   "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/17_b55e6472-8448-482f-a6c5-5f1b9d9a0641.png?v=1788421185&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid Nezuko Kamado",
-   "url": "https://figurecompare.com/figure/nendoroid-nezuko-kamado-1194",
-   "cents": 4495,
-   "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/Nendoroid-Nezuko-Kamado1.png?v=1773799004&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid Fuu Hououji",
-   "url": "https://figurecompare.com/figure/nendoroid-magic-knight-rayearth-fuu-hououji-3162",
-   "cents": 5295,
-   "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/083f8f46-5d87-47b7-a0fd-095991025dd7-L.png?v=1796062532&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Nendoroid Hatsune Miku: Kimagure Mercy Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-kimagure-mercy-ver-3181",
-   "cents": 5395,
-   "currency": "GBP",
-   "store": "Hobby Figures",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232595965.jpg?v=1796288238&width=600"
   },
   {
    "kind": "deal",
@@ -262,6 +262,17 @@
    "refCents": 2499,
    "refLabel": "dearest store",
    "savingPct": 60
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "CA",
+   "title": "Funko Pop! Tokyo Ghoul Kuki Urie",
+   "url": "https://figurecompare.com/figure/funko-pop-animation-tokyo-ghoul-re-kuki-urie-vinyl-1125",
+   "cents": 1499,
+   "currency": "CAD",
+   "store": "MyPops.ca",
+   "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/s-l1200_6b44ea5b-7139-4d57-80aa-0bc67ee3121d.webp?v=1692760657&width=600"
   },
   {
    "kind": "preorder",
@@ -300,17 +311,6 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "CA",
-   "title": "Nendoroid Hatsune Miku V3",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-v3-2360",
-   "cents": 12300,
-   "currency": "CAD",
-   "store": "Navito World",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/100_510aab23-74b1-46e0-b6d4-9bb92fc56bb5.png?v=1794992543&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "CA",
    "title": "POP UP PARADE Alya Sometimes Hides Her Feelings in Russian - Alisa Mikhailovna Kujou L Size",
    "url": "https://figurecompare.com/figure/pop-up-parade-alya-sometimes-hides-her-feelings-in-russian-alisa-mikhailovna-kuj",
    "cents": 13500,
@@ -333,20 +333,6 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Funko Pop! Invincible - Conquest (Normal) - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-invincible-conquest-chase-vinyl",
-   "cents": 2499,
-   "currency": "AUD",
-   "store": "Gametraders Chermside",
-   "image": "https://cdn.shopify.com/s/files/1/0013/2975/8304/files/FUN93083-Invincible-ConquestPop-01.jpg?v=1777708505&width=600",
-   "refCents": 5999,
-   "refLabel": "dearest store",
-   "savingPct": 58
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "AU",
    "title": "Nendoroid Princess Sakuna",
    "url": "https://figurecompare.com/figure/nendoroid-princess-sakuna-1674",
    "cents": 4900,
@@ -358,15 +344,43 @@
    "savingPct": 57
   },
   {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "AU",
+   "title": "Funko Pop! Bleach - Uryu Ishida",
+   "url": "https://figurecompare.com/figure/funko-pop-animation-bleach-uryu-ishida-vinyl-1696",
+   "cents": 2499,
+   "currency": "AUD",
+   "store": "Gametraders Chermside",
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Uryu_Ishida_Chase_Pop_Vinyl.jpg?v=1782613978&width=600",
+   "refCents": 5495,
+   "refLabel": "dearest store",
+   "savingPct": 55
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "AU",
+   "title": "Nendoroid Nezuko Kamado",
+   "url": "https://figurecompare.com/figure/nendoroid-nezuko-kamado-1194",
+   "cents": 4695,
+   "currency": "AUD",
+   "store": "Gameology",
+   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/Nendoroid-Nezuko-Kamado1.png?v=1773799004&width=600",
+   "refCents": 10000,
+   "refLabel": "dearest store",
+   "savingPct": 53
+  },
+  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "AU",
-   "title": "Funko Pop! Pokemon - Charizard (Pastel) - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-pokemon-charizard-pastel-vinyl",
+   "title": "Funko Pop! One Piece - Monkey D. Luffy with Flag - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-one-piece-monkey-d-luffy-with-flag-vinyl",
    "cents": 2499,
    "currency": "AUD",
    "store": "POPin Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/pokemon_charizard_pastel_pop_vinyl_f210c.jpg?v=1785133663&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/One_Piece_-_Luffy_D._Luffy_with_Flag_Pop_Vinyl.jpg?v=1773121394&width=600"
   },
   {
    "kind": "preorder",
@@ -525,6 +539,20 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "EU",
+   "title": "POP UP PARADE JoJo's Bizarre Adventure - Jonathan Joestar",
+   "url": "https://figurecompare.com/figure/pop-up-parade-jojos-bizarre-adventure-jonathan-joestar",
+   "cents": 4990,
+   "currency": "EUR",
+   "store": "Manganim",
+   "image": "https://cdn.shopify.com/s/files/1/0015/3849/0415/files/76CDE318-01AF-11EF-A5F7-FCC86E1BFA1B-L.png?v=1741043488&width=600",
+   "refCents": 10995,
+   "refLabel": "dearest store",
+   "savingPct": 55
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "EU",
    "title": "Nendoroid Tokino Sora",
    "url": "https://figurecompare.com/figure/nendoroid-hololive-production-tokino-sora-1707",
    "cents": 5000,
@@ -562,34 +590,6 @@
    "refCents": 6499,
    "refLabel": "dearest store",
    "savingPct": 54
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "Nendoroid Puniru [Basic]",
-   "url": "https://figurecompare.com/figure/nendoroid-puniru-basic-2753",
-   "cents": 2190,
-   "currency": "EUR",
-   "store": "fictionary world",
-   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/nendoroid-puniru-basic-1.jpg?v=1745534540&width=600",
-   "refCents": 4690,
-   "refLabel": "dearest store",
-   "savingPct": 53
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "POP UP PARADE Amane Kanata",
-   "url": "https://figurecompare.com/figure/pop-up-parade-hololive-production-amane-kanata",
-   "cents": 5590,
-   "currency": "EUR",
-   "store": "Finanime",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/01_d2f30de9-4aa3-4d0c-a6f9-d92cfcbb8125.jpg?v=1743223525&width=600",
-   "refCents": 11895,
-   "refLabel": "dearest store",
-   "savingPct": 53
   },
   {
    "kind": "preorder",
@@ -708,7 +708,7 @@
    "cents": 5000,
    "currency": "SGD",
    "store": "Ani Mecha",
-   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4580590129085_528f75a944e1336b1fd290b6ffa34eaa__54218.1668744399_1.jpg?v=1727924227&width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0024/8617/3749/products/4580590129085-1.jpg?v=1651736884&width=600",
    "refCents": 9000,
    "refLabel": "dearest store",
    "savingPct": 44
@@ -740,17 +740,6 @@
    "refCents": 8500,
    "refLabel": "dearest store",
    "savingPct": 41
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "SG",
-   "title": "Nendoroid Choso (Basic)",
-   "url": "https://figurecompare.com/figure/nendoroid-jujutsu-kaisen-choso-2290-basic",
-   "cents": 4200,
-   "currency": "SGD",
-   "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/2d244b51-8513-4a87-9ac2-5dd9acc8d274-L.png?v=1797791985&width=600"
   },
   {
    "kind": "preorder",
@@ -789,6 +778,17 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
+   "title": "Nendoroid Femme Soule",
+   "url": "https://figurecompare.com/figure/nendoroid-drunken-goddess-reflux-femme-soule-3224",
+   "cents": 8200,
+   "currency": "SGD",
+   "store": "ToyCoin",
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/9603efcf-bf67-4c7a-8635-f19f6b00a15b-L.png?v=1797294464&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "SG",
    "title": "Nendoroid Goddess of Victory: Nikke - Velvet",
    "url": "https://figurecompare.com/figure/nendoroid-goddess-of-victory-nikke-velvet",
    "cents": 8500,
@@ -800,12 +800,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid Beatrice",
-   "url": "https://figurecompare.com/figure/nendoroid-beatrice-3232",
+   "title": "Nendoroid Evelynn: K/DA Firestarter Ver.",
+   "url": "https://figurecompare.com/figure/nendoroid-no-3216-evelynn-k-da-firestarter-ver-3216",
    "cents": 8500,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/86c2bbb7-84a6-436f-abf8-9be1e8e49826-L.png?v=1797468764&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/8d5d0b0f-0241-4de9-be2b-0d1dc94d5f8c-L.png?v=1796957557&width=600"
   }
  ]
 }
