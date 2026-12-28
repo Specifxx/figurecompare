@@ -106,7 +106,12 @@ Previews build only with `[preview]`, when the owner asks. `claude/*` branches n
   country's own (a credential works only for its own account's tags; AU is the fallback). Amazon refuses a store
   until its account has 10 qualifying sales in 30 days; the ops check "Amazon ASINs" shows that.
   `tests/amazon-api.test.ts` pins it.
-- No ads beside a buy button. Pop-ups: only the family's takeover (`lib/takeover-kit.ts`, the same file on every site; owner,
+- **Louder ads since 2026-12-28 (owner: "For our non-TCG websites, I think we need to go hard on the ads"):** `TopShelf` (one eBay row under the header, every
+  page, phone and computer) and `SuggestPanel` ("Suggested for you", a tab at the side that opens itself on pages 2, 5, 9 and 14, and on a computer's first
+  page after a screen of scrolling), wired in `src/components/MoreAds.tsx`, rules in `src/lib/suggest-panel.ts` (the same file on the six non-card sites:
+  change all six). The panel never opens itself on a phone's first page (Google marks that down), has no timer, backdrop or lock, gives way to buy buttons
+  and typing, is eBay only and never for Premium members. This wins over any older "no pop-ups" or "no strip at the top" line here. `tests/more-ads.test.ts`.
+- No ads beside a buy button. The older takeover (off since 2026-12-20): only the family's takeover (`lib/takeover-kit.ts`, the same file on every site; owner,
   2026-12-16 "All sites should have popups", here since 2026-12-18): eBay searches only, Funko Pop and Pop Mart first
   (`lib/takeover-tiles.ts`, static `/takeover/<region>`), never Amazon; the corner deals card stays off. No interstitial else.
 - **The quick view's order (owner, 2026-12-28: the listings "should be at the very, very top"):** photo, name and cheapest price on the left;
