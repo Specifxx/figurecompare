@@ -109,6 +109,9 @@ Previews build only with `[preview]`, when the owner asks. `claude/*` branches n
 - No ads beside a buy button. Pop-ups: only the family's takeover (`lib/takeover-kit.ts`, the same file on every site; owner,
   2026-12-16 "All sites should have popups", here since 2026-12-18): eBay searches only, Funko Pop and Pop Mart first
   (`lib/takeover-tiles.ts`, static `/takeover/<region>`), never Amazon; the corner deals card stays off. No interstitial else.
+- **The quick view's order (owner, 2026-12-28: the listings "should be at the very, very top"):** photo, name and cheapest price on the left;
+  on the right eBay (`EbayBlock`: the stored listing, else a slim tagged search), the small price history, then the price rows, then Share.
+  `tests/quickview-order.test.ts`.
 
 ## Design
 

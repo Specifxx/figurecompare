@@ -1954,3 +1954,14 @@ place of, the gradients, medals and graphics of 25 Dec. The same change on every
 - **Home page:** one tool, two real rows and two faded ones, one button. No tabs.
 - **Dashboard:** a plain heading, and the tools as a list of names.
 - Plans, prices, what each plan includes, checkout, and every address are unchanged. `tests/premium-quiet.test.ts` keeps the look.
+
+## The quick view opens on eBay (2026-12-28)
+
+Bill, 28 Dec: the listings "should be at the very, very top of the quick view … on the right side, and they should be above the price rows …
+and then you have all the price history, and then you have the price row". Quick view only.
+
+- **Computer:** photo, name and the cheapest price with its store on the left; on the right eBay, the price history as a plain 110px line, the
+  price rows, then Share. A phone stacks the same order with a small photo beside the name.
+- The eBay pass is off here, so today every figure shows the slim tagged "Search eBay" row, no price claimed; a stored listing would show as a tile.
+- The static `/q/<slug>` file now also carries each region's tagged eBay search and its price history (the product page's own data). No
+  eBay call, no Amazon in the block, no change to any page's server HTML. Same placement, `quickview_tile`.

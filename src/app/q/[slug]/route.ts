@@ -3,10 +3,11 @@
 // from the CDN, never a function. Rows come from priceRows(), the same rows the
 // figure page draws: eBay first, Amazon second, then the stores by price.
 import { REGIONS } from "@/site";
-import { getEbay, getFigure, getFigures, getMeta, regionsOf } from "@/lib/data";
-import { priceRows } from "@/components/PriceTable";
+import { getEbay, getFigure, getFigures, getHistory, getMeta, regionsOf } from "@/lib/data";
+import { priceRows, searchQuery } from "@/components/PriceTable";
 import { shareTexts } from "@/lib/share-texts";
-import { ebayAffiliateUrl, subId } from "@/lib/affiliate";
+import { dayNumber } from "@/lib/history";
+import { ebayAffiliateUrl, ebaySearchUrl, subId } from "@/lib/affiliate";
 import { fxNote } from "@/lib/fx-note";
 
 export const dynamic = "force-static";
@@ -28,10 +29,14 @@ export function GET(_req: Request, { params }: { params: { slug: string } }) {
     const pick = ebay[r.code];
     return [r.code, sold.has(r.code) && pick?.img ? { u: ebayAffiliateUrl(pick.u, subId(r.code, "quickview_tile", f.jan)), p: pick.p, sh: pick.sh ?? 0, t: pick.t, img: pick.img } : null];
   }));
+  // The top of the quick view (owner, 2026-12-28): each region's tagged eBay search, and its price history for the small chart.
+  const search = Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, ebaySearchUrl(searchQuery(f), r.code, subId(r.code, "quickview_tile", f.jan))]));
+  const past = getHistory()[f.jan] ?? {};
+  const history = { today: dayNumber(new Date().toISOString().slice(0, 10)), series: Object.fromEntries(REGIONS.flatMap((r) => (r.code !== "JP" && past[r.code] ? [[r.code, past[r.code]]] : []))) };
   // The Japan rows per region: yen converted into that region's currency (lib/fx.ts).
   const japan = f.offers.JP?.length
     ? Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, { note: fxNote(r.code), rows: priceRows(f, "JP", undefined, "quickview_japan", r.code, checkedAt) }]))
     : null;
   // The share messages per region (lib/share-link.ts), written here at build like the rest.
-  return Response.json({ slug: f.slug, jan: f.jan, rows, tiles, japan, name: f.name, line: f.line, img: f.img, share: shareTexts(f) });
+  return Response.json({ slug: f.slug, jan: f.jan, rows, tiles, search, history, japan, name: f.name, line: f.line, img: f.img, share: shareTexts(f) });
 }
