@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-27T14:58:49.580Z",
+ "generatedAt": "2026-12-28T18:00:30.811Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -48,7 +48,7 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "US",
-   "title": "Nendoroid Maomao: Banquet of the Western Capital Ver. [Basic]",
+   "title": "Nendoroid The Apothecary Diaries - Maomao: Banquet of the Western Capital Ver. [Basic]",
    "url": "https://figurecompare.com/figure/nendoroid-the-apothecary-diaries-maomao-banquet-of-the-western-capital-ver-basic",
    "cents": 2800,
    "currency": "USD",
@@ -131,20 +131,6 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Funko Pop! One Piece Luffy Gear Five - Vinyl",
-   "url": "https://figurecompare.com/figure/funko-pop-one-piece-luffy-gear-five-vinyl-1607",
-   "cents": 1399,
-   "currency": "GBP",
-   "store": "Infinity Collectables",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/products/OnePiece-LuffyGearFivePop_Vinyl_01.jpg?v=1768437304&width=600",
-   "refCents": 3300,
-   "refLabel": "dearest store",
-   "savingPct": 58
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "UK",
    "title": "Funko Pop! KPop Demon Hunters - Mira",
    "url": "https://figurecompare.com/figure/funko-pop-k-demon-hunters-mira-vinyl-2258",
    "cents": 600,
@@ -182,6 +168,20 @@
    "refCents": 1500,
    "refLabel": "dearest store",
    "savingPct": 57
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Funko Pop! Animation: Chainsaw Man - Kishibe",
+   "url": "https://figurecompare.com/figure/funko-pop-chainsaw-man-kishibe-1761",
+   "cents": 699,
+   "currency": "GBP",
+   "store": "Toys 'N' Geek",
+   "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/FUN83629--Chainsaw-Man-Kishibe-Pop_-02.jpg?v=1733457637&width=600",
+   "refCents": 1600,
+   "refLabel": "dearest store",
+   "savingPct": 56
   },
   {
    "kind": "preorder",
@@ -311,23 +311,23 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "CA",
+   "title": "Nendoroid Hatsune Miku V3",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-v3-2360",
+   "cents": 12300,
+   "currency": "CAD",
+   "store": "Navito World",
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/100_510aab23-74b1-46e0-b6d4-9bb92fc56bb5.png?v=1794992543&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "CA",
    "title": "POP UP PARADE Alya Sometimes Hides Her Feelings in Russian - Alisa Mikhailovna Kujou L Size",
    "url": "https://figurecompare.com/figure/pop-up-parade-alya-sometimes-hides-her-feelings-in-russian-alisa-mikhailovna-kuj",
    "cents": 13500,
    "currency": "CAD",
    "store": "Navito World",
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/144_4896915b-61f9-413f-b8ca-cbcf074fd3cc.png?v=1795392960&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "CA",
-   "title": "Nendoroid Changli",
-   "url": "https://figurecompare.com/figure/nendoroid-long-range-collectible-figurine-and-stand-2856",
-   "cents": 13900,
-   "currency": "CAD",
-   "store": "Navito World",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/107_09fae4f3-e91a-45dd-904a-88adefe17477.png?v=1795025727&width=600"
   },
   {
    "kind": "deal",
@@ -539,6 +539,20 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "EU",
+   "title": "Funko Pop! E.T. the Extra-Terrestrial - Vinyl Elliot 9 cm",
+   "url": "https://figurecompare.com/figure/funko-pop-movies-e-t-the-extra-terrestrial-elliot-vinyl-1256",
+   "cents": 1900,
+   "currency": "EUR",
+   "store": "Amuzzi",
+   "image": "https://cdn.shopify.com/s/files/1/0063/4971/7559/products/889698639934.jpg?v=1667941144&width=600",
+   "refCents": 4395,
+   "refLabel": "dearest store",
+   "savingPct": 57
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "EU",
    "title": "POP UP PARADE JoJo's Bizarre Adventure - Jonathan Joestar",
    "url": "https://figurecompare.com/figure/pop-up-parade-jojos-bizarre-adventure-jonathan-joestar",
    "cents": 4990,
@@ -578,28 +592,14 @@
    "savingPct": 55
   },
   {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "Nendoroid Inuyasha - Miroku",
-   "url": "https://figurecompare.com/figure/nendoroid-inuyasha-miroku-1735",
-   "cents": 2980,
-   "currency": "EUR",
-   "store": "Yorokonde",
-   "image": "https://cdn.shopify.com/s/files/1/0428/3347/7798/products/STL215192.jpg?v=1762450032&width=600",
-   "refCents": 6499,
-   "refLabel": "dearest store",
-   "savingPct": 54
-  },
-  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
    "title": "POP UP PARADE Okami - Amaterasu 13 cm",
    "url": "https://figurecompare.com/figure/pop-up-parade-okami-amaterasu",
-   "cents": 5000,
+   "cents": 4849,
    "currency": "EUR",
-   "store": "Amuzzi",
+   "store": "Mangatori",
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/114_7fcfd267-c748-4505-8fdb-4d3ca3134c11.png?v=1795413071&width=600"
   },
   {
@@ -708,7 +708,7 @@
    "cents": 5000,
    "currency": "SGD",
    "store": "Ani Mecha",
-   "image": "https://cdn.shopify.com/s/files/1/0024/8617/3749/products/4580590129085-1.jpg?v=1651736884&width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4580590129085_528f75a944e1336b1fd290b6ffa34eaa__54218.1668744399_1.jpg?v=1727924227&width=600",
    "refCents": 9000,
    "refLabel": "dearest store",
    "savingPct": 44
@@ -778,7 +778,7 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid Femme Soule",
+   "title": "Nendoroid Drunken Goddess Reflux - Femme Soule",
    "url": "https://figurecompare.com/figure/nendoroid-drunken-goddess-reflux-femme-soule-3224",
    "cents": 8200,
    "currency": "SGD",
