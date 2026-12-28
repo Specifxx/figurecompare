@@ -53,7 +53,9 @@ test("footer: no sister list, one internal link to /our-sites (owner, 2026-11-03
   // 2026-11-08: one internal link to /our-sites, which lists every other family site once.
   assert.doesNotMatch(footer, /NETWORK_PAGE/);
   assert.match(footer, /href="\/our-sites"/);
-  assert.doesNotMatch(readFileSync("src/app/our-sites/page.tsx", "utf8"), /nofollow|sponsored/);
+  // One site per game (owner, 2026-12-28): links between our own sites are for people; Google does not count them.
+  assert.match(readFileSync("src/app/our-sites/page.tsx", "utf8"), /href=\{s\.url\} rel="noopener nofollow"/);
+  assert.doesNotMatch(readFileSync("src/app/our-sites/page.tsx", "utf8"), /sponsored/);
 });
 
 test("search: every word must match; a barcode finds its figure", () => {

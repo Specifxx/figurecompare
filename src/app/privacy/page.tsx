@@ -17,7 +17,7 @@ export default function Privacy() {
           <li><strong>Vercel Web Analytics</strong> counts page views and clicks on buy links without cookies and without identifying you.</li>
           <li><strong>Affiliate partners</strong> (eBay, Amazon, stores) may set their own cookies once you follow a link to their site, under their own privacy policies.</li>
           <li><strong>Product photos</strong> load from the stores&apos; own servers.</li>
-          <li><strong>Price alerts</strong>: if you ask to be emailed when a price drops, the form sends your email address, the figure, your region and your price to our sister site RiftCompare&apos;s alert service, which keeps them only for that alert, emails you once to confirm, and deletes them when you stop the alert (every email has a link) or after six months. FigureCompare itself never stores them. Details: <a href="https://riftcompare.com/privacy#sister-alerts">RiftCompare&apos;s privacy policy</a>.</li>
+          <li><strong>Price alerts</strong>: if you ask to be emailed when a price drops, the form sends your email address, the figure, your region and your price to our sister site RiftCompare&apos;s alert service, which keeps them only for that alert, emails you once to confirm, and deletes them when you stop the alert (every email has a link) or after six months. FigureCompare itself never stores them. Details: <a href="https://riftcompare.com/privacy#sister-alerts" rel="nofollow">RiftCompare&apos;s privacy policy</a>.</li>
         </ul>
         <p>Questions: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
       </Prose>

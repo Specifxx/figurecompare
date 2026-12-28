@@ -2,7 +2,7 @@
 // per hobby sister (Gunpla on Gundam Compare, WargameCompare) with its best real store deal or pre-order
 // today, read at build from the committed data/family/family-cluster.json (lib/family.ts). Every region is
 // in the HTML and CSS shows the visitor's (.rp-XX), like every price here; "Ships from Japan" shows the US
-// tiles. One block per page; nothing when no sister has anything. Plain followed links: our own sites.
+// tiles. One block per page; nothing when no sister has anything. Links Google does not count (rel nofollow; owner, 2026-12-28): our own sites.
 import { REGIONS } from "@/site";
 import { familyTiles } from "@/lib/family";
 import { FAMILY_REGIONS, blockHeading, familyMoney, tileNote, type FamilyRegion } from "@/lib/family-network";
@@ -31,12 +31,12 @@ export function FamilyCluster({ kind }: { kind: "deal" | "preorder" }) {
               {item.image ? <img src={item.image} alt={item.title} loading="lazy" className="h-16 w-14 shrink-0 object-contain" /> : null}
               <div className="min-w-0 text-sm">
                 <p className="text-xs uppercase tracking-wide text-soft">{site.topic} · {site.name}</p>
-                <a href={item.url} rel="noopener" className="line-clamp-2 font-semibold hover:underline">{item.title}</a>
+                <a href={item.url} rel="noopener nofollow" className="line-clamp-2 font-semibold hover:underline">{item.title}</a>
                 <p>
                   <span className="font-bold tabular-nums">{familyMoney(item.cents, item.currency)}</span> <span className="text-soft">at {item.store}</span>
                 </p>
                 <p className="text-xs text-soft">{tileNote(item)}</p>
-                {more ? <a href={more} rel="noopener" className="text-xs underline">More on {site.name}</a> : null}
+                {more ? <a href={more} rel="noopener nofollow" className="text-xs underline">More on {site.name}</a> : null}
               </div>
             </li>
           ))}

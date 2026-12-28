@@ -134,7 +134,7 @@ export function PriceAlertForm({
         </p>
       )}
       <p style={hint}>
-        Free, no account. We email you once to confirm, then only when a store reaches your price (and once a week if you ticked the box); every email has a stop link, and alerts end after six months. Sent by our sister site RiftCompare&rsquo;s alert service (<a href={ALERT_PRIVACY} style={{ color: "inherit" }}>privacy</a>).
+        Free, no account. We email you once to confirm, then only when a store reaches your price (and once a week if you ticked the box); every email has a stop link, and alerts end after six months. Sent by our sister site RiftCompare&rsquo;s alert service (<a href={ALERT_PRIVACY} rel="nofollow" style={{ color: "inherit" }}>privacy</a>).
       </p>
     </form>
   );
