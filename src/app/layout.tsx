@@ -31,6 +31,7 @@ import { PhoneEbayDock } from "@/components/PhoneEbayDock";
 import { SideRails } from "@/components/SideRails";
 import { NoPopupsForPremium } from "@/components/Premium";
 import { SiteTakeover } from "@/components/SiteTakeover";
+import { SuggestedForYou, TopAds } from "@/components/MoreAds";
 
 
 // Fonts (2026-11-18, "Speed up sites on mobile"): the latin files of the same variable fonts, bundled through next/font
@@ -85,6 +86,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* No left sidebar (owner, 2026-12-06: "top navigation only"): the header's menus carry every section. */}
         <div className="mx-auto flex max-w-[1440px]">
           <main id="main" className="min-w-0 flex-1">
+            {/* The slim eBay row under the header and the "Suggested for you" panel (owner, 2026-12-28; components/MoreAds.tsx). */}
+            <TopAds />
             {children}
           </main>
         </div>
@@ -100,6 +103,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <NoPopupsForPremium>
           <SiteTakeover />
         </NoPopupsForPremium>
+        <SuggestedForYou />
         <Analytics />
         <ShareArrival />
         {/* The phone bottom nav (components/BottomNav.tsx, lib/bottom-nav.ts): browser only, phones only, BOTTOM_NAV is its switch. */}
