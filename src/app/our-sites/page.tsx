@@ -25,12 +25,12 @@ export default function OurSites() {
         <ul>
           {sites.map((s) => (
             <li key={s.id}>
-              <a href={s.url} rel="noopener">{s.name}</a>: {s.label}
+              <a href={s.url} rel="noopener nofollow">{s.name}</a>: {s.label}
             </li>
           ))}
         </ul>
         <p>
-          <a href={NETWORK_PAGE} rel="noopener">Every Compare Empire site →</a>
+          <a href={NETWORK_PAGE} rel="noopener nofollow">Every Compare Empire site →</a>
         </p>
       </Prose>
     </div>
