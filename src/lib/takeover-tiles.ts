@@ -10,7 +10,6 @@
 import { ebaySearchUrl, subId } from "./affiliate";
 import { orderableIn } from "./data";
 import { rankFigures } from "./home-demand";
-import { KIT } from "./takeover-kit";
 import type { RegionCode } from "@/site";
 import type { Figure } from "./types";
 
@@ -27,6 +26,9 @@ export const BOX_LINES: readonly string[] = ["funko-pop", "pop-mart"];
 /** How many of the first tiles go to the boxed lines before the others get a turn. */
 export const BOX_SLOTS = 5;
 
+/** The list feeds the top shelf and the "Suggested for you" panel (components/MoreAds.tsx), so it is longer than one row. */
+export const POOL = 24;
+
 /** Boxed lines first (up to BOX_SLOTS), then the rest, then the remaining boxed ones; each in the order given. Pure. */
 export function takeoverOrder<T extends { line: string }>(ranked: readonly T[]): T[] {
   const boxes = ranked.filter((f) => BOX_LINES.includes(f.line));
@@ -41,7 +43,7 @@ export function takeoverTilesFor(region: RegionCode): TakeoverTile[] {
     const href = ebaySearchUrl(f.name, region, subId(region, "takeover-ebay", f.jan));
     if (!href) continue;
     out.push({ key: f.jan, href, image: f.img, name: f.name });
-    if (out.length >= KIT.SHOW) break;
+    if (out.length >= POOL) break;
   }
   return out;
 }

@@ -9,8 +9,8 @@ import { useRegion } from "@/components/RegionPicker";
 import type { RailTile, Rails } from "@/lib/side-rails";
 import { ADS_ON } from "@/lib/traffic-gate";
 
-// Side rails OFF (owner, 2026-12-21: "too much of us, repels people"; 6-20 Dec they earned A$128 tagged). Flip to true to restore.
-export const SIDE_RAILS_ON = (false) && ADS_ON;
+/** ON again since 2026-12-28 (owner: "For our non-TCG websites ... go much, much harder on all of the ads"); it was off from 21 to 28 Dec. */
+export const SIDE_RAILS_ON = true && ADS_ON;
 
 const loaded = new Map<string, Promise<Rails | null>>();
 function load(region: string): Promise<Rails | null> {
