@@ -1984,3 +1984,25 @@ and then you have all the price history, and then you have the price row". Quick
 - The eBay pass is off here, so today every figure shows the slim tagged "Search eBay" row, no price claimed; a stored listing would show as a tile.
 - The static `/q/<slug>` file now also carries each region's tagged eBay search and its price history (the product page's own data). No
   eBay call, no Amazon in the block, no change to any page's server HTML. Same placement, `quickview_tile`.
+
+## 2026-12-29 · The home page shows what the site does while you scroll, and the search box can be tried with a tap (owner)
+
+"when you scroll down, it visually like shows you like what our website does ... like the price rows and everything in a very, very like very cool
+dynamic visual way", and "some suggestions in the search bar for people to click on ... it kind of auto fills it".
+
+- `components/home/PriceStory.tsx`, right after the ads under the hero: one still stage, four steps set by the scroll (`use-moving-stage.ts`). A
+  search is typed, the shops' prices arrive, they fall into order with the cheapest on top, then the price line draws. It answers "is this a shop?"
+  by showing: you buy from the store, never from us.
+- Every figure is real and in the shop's own currency: a product four or more independent shops have in stock today, five of them spread from the
+  cheapest up (none over 1.6 times it, so the gap is not flattering), and its recorded daily prices. No eBay or Amazon price is in it. No
+  such product in a market: no section.
+- Only opacity and transform move (the line is revealed by a clip). Nothing is pinned under reduced motion or in a window it does not fit: the steps
+  are buttons then. The scene is hidden from screen readers; the four steps and the link to all the prices are words in the HTML.
+- `components/home/SearchTries.tsx`: up to four searches under the hero's box. A tap types one letter by letter, as keys would, so the box's own list
+  opens. It never sends the search. On a phone the box is not focused, because the keyboard would cover the list.
+- Counted as `home_moving` `story:step:N`, `story:open` and `story:try:N`. The shared files are the same on every site; `story-site.tsx` and
+  `HomeStory.tsx` are each site's own. `tests/price-story.test.ts`.
+- Here: one figure a region, all in the HTML, the visitor's shown (`useRegion`). The search list now opens over the hero's cards, and loads when typed into
+  without a focus.
+- The "Suggested for you" card does not open itself over the story's prices, as over a buy button (`.ps-scene` in `SuggestPanel.tsx`, the same file on the six
+  non-card sites); it opens right after, and its tab stays.

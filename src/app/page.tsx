@@ -16,6 +16,8 @@ import { LineArt } from "@/components/list/LineArt";
 import { Section } from "@/components/Section";
 import { ACTIVE_REGIONS } from "@/lib/regions";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
+import { HomeStory, heroTries } from "@/components/home/HomeStory";
+import { SearchTries } from "@/components/home/SearchTries";
 import { Hero, HeroHand, WaysIn } from "@/components/home/Hero";
 import { JsonLd, faqLd, siteLd } from "@/lib/seo";
 import { POSTS } from "@/content/blog";
@@ -83,6 +85,7 @@ export default function Home() {
         </p>
         <div className="hero-search">
           <SearchBox big />
+          <SearchTries words={heroTries()} />
         </div>
         <div className="hidden sm:block"><RegionChips className="hero-markets" /></div>
         <div className="hero-meta max-sm:!hidden">
@@ -94,6 +97,7 @@ export default function Home() {
       </Hero>
 
       <div className="home-flow mx-auto max-w-6xl px-4">
+        <HomeStory wanted={wanted} className="mt-12" />
         {/* The line tiles from sm up (2026-11-19): on a phone the chip row under the header names the same lines. */}
         <section className="mt-10 hidden gap-4 sm:grid sm:grid-cols-3 lg:grid-cols-5">
           {LINES.map((l) => (
