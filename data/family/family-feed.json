@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-28T18:00:30.811Z",
+ "generatedAt": "2026-12-29T16:54:40.605Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -70,17 +70,6 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "US",
-   "title": "Nendoroid Hatsune Miku: Decomiku (Darkness)",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-decomiku-darkness-3007",
-   "cents": 5000,
-   "currency": "USD",
-   "store": "Good Game Anime",
-   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/182.png?v=1795411912&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "US",
    "title": "Nendoroid Genshin Impact - Nahida",
    "url": "https://figurecompare.com/figure/nendoroid-genshin-impact-nahida-3117",
    "cents": 5300,
@@ -98,6 +87,17 @@
    "currency": "USD",
    "store": "Good Game Anime",
    "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232595958.jpg?v=1794990450&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "US",
+   "title": "Nendoroid Hatsune Miku: Decomiku (Darkness)",
+   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-decomiku-darkness-3007",
+   "cents": 6288,
+   "currency": "USD",
+   "store": "Kappa Hobby",
+   "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/182.png?v=1795411912&width=600"
   },
   {
    "kind": "deal",
@@ -248,6 +248,20 @@
    "currency": "GBP",
    "store": "Gamersheek",
    "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/NendoroidHatsuneMikuUnshutteredSEKAIVer._01.jpg?v=1773896971&width=600"
+  },
+  {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "CA",
+   "title": "Funko Pop! Animation: One Piece - Nami",
+   "url": "https://figurecompare.com/figure/funko-pop-one-piece-nami-1772",
+   "cents": 899,
+   "currency": "CAD",
+   "store": "Hobbiesville",
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/FUN80366--One-Piece-Nami-Sitting-Crying-Pop_-02.jpg?v=1736393570&width=600",
+   "refCents": 2249,
+   "refLabel": "dearest store",
+   "savingPct": 60
   },
   {
    "kind": "deal",
@@ -578,28 +592,14 @@
    "savingPct": 55
   },
   {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "EU",
-   "title": "POP UP PARADE hololive production - Tokino Sora",
-   "url": "https://figurecompare.com/figure/pop-up-parade-hololive-production-tokino-sora",
-   "cents": 5000,
-   "currency": "EUR",
-   "store": "Nendo Addicts",
-   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4545784043424_3a5344728f6938fc1ece44a006545e67__59056.1661397900_1.jpg?v=1730174826&width=600",
-   "refCents": 10995,
-   "refLabel": "dearest store",
-   "savingPct": 55
-  },
-  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
    "title": "POP UP PARADE Okami - Amaterasu 13 cm",
    "url": "https://figurecompare.com/figure/pop-up-parade-okami-amaterasu",
-   "cents": 4849,
+   "cents": 5000,
    "currency": "EUR",
-   "store": "Mangatori",
+   "store": "Amuzzi",
    "image": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/114_7fcfd267-c748-4505-8fdb-4d3ca3134c11.png?v=1795413071&width=600"
   },
   {
@@ -628,23 +628,23 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "EU",
-   "title": "Nendoroid Clannad - Nagisa Furukawa",
-   "url": "https://figurecompare.com/figure/nendoroid-clannad-nagisa-furukawa-869",
-   "cents": 6199,
-   "currency": "EUR",
-   "store": "AniMuchuu",
-   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232584082.png?v=1780495879&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "EU",
    "title": "Nendoroid Frieren",
    "url": "https://figurecompare.com/figure/nendoroid-frieren-2367",
    "cents": 6300,
    "currency": "EUR",
    "store": "Amuzzi",
    "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/frieren_beyond_journeys_end_nendoroid_frieren_cb36b.jpg?v=1778299475&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "EU",
+   "title": "Nendoroid Asuka Shikinami Langley: Jersey Ver.",
+   "url": "https://figurecompare.com/figure/nendoroid-asuka-shikinami-langley-jersey-ver-2930",
+   "cents": 6699,
+   "currency": "EUR",
+   "store": "AniMuchuu",
+   "image": "https://cdn.shopify.com/s/files/1/0987/8934/files/4570232580701.png?v=1785919197&width=600"
   },
   {
    "kind": "preorder",
@@ -708,7 +708,7 @@
    "cents": 5000,
    "currency": "SGD",
    "store": "Ani Mecha",
-   "image": "https://cdn.shopify.com/s/files/1/0440/6493/1998/files/4580590129085_528f75a944e1336b1fd290b6ffa34eaa__54218.1668744399_1.jpg?v=1727924227&width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0024/8617/3749/products/4580590129085-1.jpg?v=1651736884&width=600",
    "refCents": 9000,
    "refLabel": "dearest store",
    "savingPct": 44
@@ -745,12 +745,34 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
+   "title": "Nendoroid The Apothecary Diaries - Maomao: Garden Party Ver. [Basic]",
+   "url": "https://figurecompare.com/figure/nendoroid-the-apothecary-diaries-maomao-garden-party-ver-basic",
+   "cents": 4500,
+   "currency": "SGD",
+   "store": "ToyCoin",
+   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/0e23289f-e2b9-4431-804c-fc017a282bfe.jpg?v=1798438529&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "SG",
    "title": "Nendoroid Danganronpa 1.2 Reload - Nagito Komaeda",
    "url": "https://figurecompare.com/figure/nendoroid-danganronpa-1-2-reload-nagito-komaeda-2580",
    "cents": 6769,
    "currency": "SGD",
    "store": "Otaku House",
    "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/danganronpa-1-2-reload-nendoroid-nagito-komaeda-1.jpg?v=1724991031&width=600"
+  },
+  {
+   "kind": "preorder",
+   "cluster": "hobby",
+   "region": "SG",
+   "title": "Nendoroid The Apothecary Diaries - Maomao: Season 3 Standard Outfit Ver.",
+   "url": "https://figurecompare.com/figure/nendoroid-the-apothecary-diaries-maomao-season-3-standard-outfit-ver",
+   "cents": 7200,
+   "currency": "SGD",
+   "store": "ToyCoin",
+   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/69bac9ec-0f13-4bb5-bdac-78991303e8c8.jpg?v=1798438446&width=600"
   },
   {
    "kind": "preorder",
@@ -767,45 +789,23 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid Asahina Mafuyu",
-   "url": "https://figurecompare.com/figure/nendoroid-hatsune-miku-colorful-stage-asahina-mafuyu-3205",
-   "cents": 7500,
+   "title": "Nendoroid The Saga of Tanya the Evil 2nd Season - Tanya Degurechaff: Battle Outfit Ver.",
+   "url": "https://figurecompare.com/figure/nendoroid-saga-of-tanya-the-evil-tanya-degurechaff-battle-outfit-ver",
+   "cents": 7800,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/19bac2f1-217d-4156-9fe3-040539d1d6b9-L.png?v=1796957553&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/389eb2b2-e62b-48ff-aa43-376a67d058ab.jpg?v=1798438293&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid Drunken Goddess Reflux - Femme Soule",
-   "url": "https://figurecompare.com/figure/nendoroid-drunken-goddess-reflux-femme-soule-3224",
-   "cents": 8200,
+   "title": "Nendoroid Chaos Zero Nightmare - Rei",
+   "url": "https://figurecompare.com/figure/nendoroid-chaos-zero-nightmare-rei",
+   "cents": 9000,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/9603efcf-bf67-4c7a-8635-f19f6b00a15b-L.png?v=1797294464&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "SG",
-   "title": "Nendoroid Goddess of Victory: Nikke - Velvet",
-   "url": "https://figurecompare.com/figure/nendoroid-goddess-of-victory-nikke-velvet",
-   "cents": 8500,
-   "currency": "SGD",
-   "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/674d57a6-5892-4b14-ae2e-a3ff2ad065c4-L.png?v=1797903885&width=600"
-  },
-  {
-   "kind": "preorder",
-   "cluster": "hobby",
-   "region": "SG",
-   "title": "Nendoroid Evelynn: K/DA Firestarter Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-no-3216-evelynn-k-da-firestarter-ver-3216",
-   "cents": 8500,
-   "currency": "SGD",
-   "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/8d5d0b0f-0241-4de9-be2b-0d1dc94d5f8c-L.png?v=1796957557&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/df847df0-8ff8-423e-af4f-eca8a9a41a52.jpg?v=1798438364&width=600"
   }
  ]
 }
