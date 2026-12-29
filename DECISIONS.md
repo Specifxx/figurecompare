@@ -1984,3 +1984,14 @@ and then you have all the price history, and then you have the price row". Quick
 - The eBay pass is off here, so today every figure shows the slim tagged "Search eBay" row, no price claimed; a stored listing would show as a tile.
 - The static `/q/<slug>` file now also carries each region's tagged eBay search and its price history (the product page's own data). No
   eBay call, no Amazon in the block, no change to any page's server HTML. Same placement, `quickview_tile`.
+
+## Pre-order or wait, and scroll-driven blocks in posts (2026-12-29)
+
+Bill, 29 Dec: new-year guides on every site, "make them really cool, dynamic, like have some scroll animations". The post answers one question
+from our own data (28 December's figures.json): price by Nendoroid number, how many of each 500 numbers are still in stock, pre-order against in
+stock. The counts are dated and written out in `PreorderBody.tsx`; today's prices stay on the pages it links to.
+
+- The blocks (`src/lib/story.ts`, `src/app/story.css`) are plain HTML and CSS scroll timelines: no script, readable without motion, still for
+  reduced motion.
+- `POST_FIGURES` lets a post show the figures it names; the most-stocked figure of its line fills any gap.
+- Trap: some stores list a figure as in stock months before its release (Rin NT, June 2027), so "in stock" for the newest numbers is not proof.
