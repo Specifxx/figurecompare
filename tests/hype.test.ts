@@ -84,11 +84,11 @@ test("hype orders lists of figures only: no price, match or feed code reads it",
 
 test("Amazon share: Funko Pop and Pop Mart, US only, and an environment value may only lower it (owner, 2026-12-09)", () => {
   assert.deepEqual([...AMAZON_LINES].sort(), ["funko-pop", "pop-mart"]);
-  assert.deepEqual(SEARCH_CALLS, { US: 450 });
-  assert.deepEqual(BUILD_CALLS, { US: 30 });
-  assert.equal(share(SEARCH_CALLS, "US", undefined), 450);
-  assert.equal(share(SEARCH_CALLS, "US", "100"), 100);
-  assert.equal(share(SEARCH_CALLS, "US", "99999"), 450, "never raised by a variable");
+  assert.deepEqual(SEARCH_CALLS, { US: 10 });
+  assert.deepEqual(BUILD_CALLS, { US: 15 });
+  assert.equal(share(SEARCH_CALLS, "US", undefined), 10);
+  assert.equal(share(SEARCH_CALLS, "US", "4"), 4);
+  assert.equal(share(SEARCH_CALLS, "US", "99999"), 10, "never raised by a variable");
   assert.equal(share(SEARCH_CALLS, "UK", "500"), 0);
   assert.equal(share(BUILD_CALLS, "US", "0"), 0);
   for (const f of ["scripts/amazon-asins.ts", "scripts/fetch-amazon-prices.ts"]) {

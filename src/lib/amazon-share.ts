@@ -6,12 +6,12 @@ import type { LineKey, RegionCode } from "@/site";
 /** The lines whose products are searched on Amazon and priced at build. */
 export const AMAZON_LINES: ReadonlySet<LineKey> = new Set<LineKey>(["funko-pop", "pop-mart"]);
 
-/** searchItems calls a run of the import (weekly): about one per Funko / Pop Mart product the first time, then only new
+/** searchItems calls a run of the import (owner, 2026-12-29: each site's share of the network's Amazon calls is its share of buy clicks): new
  *  products and misses due again after 30 days. */
-export const SEARCH_CALLS: Partial<Record<RegionCode, number>> = { US: 450 };
+export const SEARCH_CALLS: Partial<Record<RegionCode, number>> = { US: 10 };
 
 /** getItems calls at each build (ten ASINs a call). */
-export const BUILD_CALLS: Partial<Record<RegionCode, number>> = { US: 30 };
+export const BUILD_CALLS: Partial<Record<RegionCode, number>> = { US: 15 };
 
 /** The share for a region, never above the table; an environment value may only lower it. */
 export function share(table: Partial<Record<RegionCode, number>>, code: RegionCode, env: string | undefined): number {
