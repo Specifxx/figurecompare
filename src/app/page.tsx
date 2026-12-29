@@ -97,7 +97,6 @@ export default function Home() {
       </Hero>
 
       <div className="home-flow mx-auto max-w-6xl px-4">
-        <HomeStory wanted={wanted} className="mt-12" />
         {/* The line tiles from sm up (2026-11-19): on a phone the chip row under the header names the same lines. */}
         <section className="mt-10 hidden gap-4 sm:grid sm:grid-cols-3 lg:grid-cols-5">
           {LINES.map((l) => (
@@ -168,6 +167,10 @@ export default function Home() {
         {/* The eBay strip sits under the figure shelves, never above them (2026-11-19: on a phone it was the first thing after
             the hero, an ad above the page's own content). */}
         <EbayStrip className="mt-10" placement="home" queries={SITE_QUERIES} figures={featuredPopular(30)} title="Collectibles on eBay" />
+
+        {/* What the site does, shown while the page scrolls: after the ads, the prices and the guides, which stay the page's
+            main focus (owner, 2026-12-29). */}
+        <HomeStory wanted={wanted} className="mt-14" />
 
         {/* "How it works", the browse links and the guide cards from sm up (2026-11-19): on a phone the menu and footer reach
             the same pages without three more screens. */}
