@@ -19,11 +19,12 @@ export interface GapRow {
 }
 
 /** One region's real spread: cheapest and dearest orderable store, in its own currency; null without two stores and a gap. */
-export function priceGap(rows: readonly GapRow[]): { low: GapRow; high: GapRow; pct: number } | null {
+export function priceGap(rows: readonly GapRow[]): { low: GapRow; high: GapRow; pct: number; sellers: number } | null {
   const live = rows.filter((r) => r.priceCents > 0).slice().sort((a, b) => a.priceCents - b.priceCents);
   if (live.length < 2) return null;
   const low = live[0];
   const high = live[live.length - 1];
-  if (new Set(live.map((r) => r.storeName)).size < 2 || high.priceCents <= low.priceCents) return null;
-  return { low, high, pct: Math.round(((high.priceCents - low.priceCents) / high.priceCents) * 100) };
+  const sellers = new Set(live.map((r) => r.storeName)).size;
+  if (sellers < 2 || high.priceCents <= low.priceCents) return null;
+  return { low, high, sellers, pct: Math.round(((high.priceCents - low.priceCents) / high.priceCents) * 100) };
 }
