@@ -254,13 +254,14 @@ function CheapestLine({ rows }: { rows?: RowsData | null }) {
 
 /** eBay, the first thing on the right (owner, 2026-12-28): the day's stored listing with its photo and delivered price, and the tagged
  *  search. With no listing it is one slim search row and claims no price. Labelled Ad. */
-function EbayBlock({ tile, search, region, jan }: { tile?: EbayTile | null; search?: string | null; region: RegionCode; jan: string }) {
+export function EbayBlock({ tile, search, region, jan, page = false }: { tile?: EbayTile | null; search?: string | null; region: RegionCode; jan: string; /** on the product page: its own placement, and no room kept for the close button */ page?: boolean }) {
+  const Title = page ? "h2" : "h3";
   if (!tile && !search) return null;
-  const event = { source: "ebay", region, placement: "quickview_tile", jan };
+  const event = { source: "ebay", region, placement: page ? "item_ebay" : "quickview_tile", jan };
   return (
     <section className="mb-5" data-ad="" aria-label="Ad: eBay">
-      <div className="flex min-h-9 items-center gap-2 lg:pr-12">
-        <h3 className="text-base font-bold">eBay</h3>
+      <div className={`flex min-h-9 items-center gap-2 ${page ? "" : "lg:pr-12"}`}>
+        <Title className="text-base font-bold">eBay</Title>
         <span className="text-xs text-soft">{tile ? "Ad · live listing" : "Ad"}</span>
         {tile && search && (
           <OutLink href={search} paid event={event} className="ml-auto inline-flex min-h-9 items-center whitespace-nowrap text-sm font-semibold text-ink underline underline-offset-2">

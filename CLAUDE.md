@@ -117,6 +117,8 @@ Previews build only with `[preview]`, when the owner asks. `claude/*` branches n
 - **The quick view's order (owner, 2026-12-28: the listings "should be at the very, very top"):** photo, name and cheapest price on the left;
   on the right eBay (`EbayBlock`: the stored listing, else a slim tagged search), the small price history, then the price rows, then Share.
   `tests/quickview-order.test.ts`.
+- **Item pages the same (owner, 2026-12-30):** left photo and name, the alert, facts; right eBay, price history, the price rows. No best-price box.
+  `tests/item-page-order.test.ts`.
 
 ## Design
 
