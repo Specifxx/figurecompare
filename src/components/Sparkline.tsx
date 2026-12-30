@@ -1,15 +1,35 @@
+"use client";
 import type { RegionCode } from "@/site";
 import { dayToDate } from "@/lib/history";
 import { money } from "@/lib/format";
+import { windowPoints } from "@/lib/history-access";
+import type { WeekOfHistory } from "@/lib/history-week";
+import { changeText, HistoryRanges } from "./HistoryRanges";
 
-/** The lowest orderable price over time, as a step line. Server-rendered SVG. `compact`: the quick view's plain 110px line (owner,
- *  2026-12-28), nothing at all when there is no history to draw. */
-export function PriceHistory({ series, region, today, compact = false }: { series: [number, number][] | undefined; region: RegionCode; today: number; compact?: boolean }) {
-  if (!series || series.length < 2) {
+type Series = [number, number][];
+/** /h/<slug>: every region's full series, asked for by a Premium member's browser only. */
+type Full = { series: Partial<Record<RegionCode, Series>> };
+
+/** The lowest orderable price over time, as a step line under the 1D to All buttons (HistoryRanges.tsx). `compact`: the quick view's
+ *  plain 110px line (owner, 2026-12-28), nothing at all when there is no history to draw. */
+export function PriceHistory({ history, slug, region, today, compact = false }: { history: WeekOfHistory | undefined; slug: string; region: RegionCode; today: number; compact?: boolean }) {
+  if (!history || history.recorded < 2) {
     if (compact) return null;
     return <p className="text-sm text-soft">Price history starts the day we first saw this figure; check back in a few days.</p>;
   }
-  const pts = [...series, [today, series[series.length - 1][1]] as [number, number]];
+  return (
+    <>
+      {compact && <h3 className="mb-1 text-base font-bold">Price history</h3>}
+      <HistoryRanges<Full> recorded={history.recorded} since={history.since} src={`/h/${slug}`}>
+        {(days, full) => <Line points={windowPoints(full?.series[region] ?? history.week, today, days + 1)} region={region} today={today} days={days} compact={compact} />}
+      </HistoryRanges>
+    </>
+  );
+}
+
+function Line({ points, region, today, days, compact }: { points: Series; region: RegionCode; today: number; days: number; compact: boolean }) {
+  const pts = [...points, [today, points[points.length - 1][1]] as [number, number]];
+  const change = changeText(pts[0][1], pts[pts.length - 1][1], Math.min(days, Math.max(1, today - pts[0][0])));
   const x0 = pts[0][0];
   const x1 = Math.max(today, x0 + 1);
   const ys = pts.map((p) => p[1]);
@@ -24,9 +44,9 @@ export function PriceHistory({ series, region, today, compact = false }: { serie
   if (compact)
     return (
       <figure>
-        <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-          <h3 className="text-base font-bold">Price history</h3>
-          <span className="text-xs text-soft">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-3 text-xs text-soft">
+          <span>{change}</span>
+          <span>
             low {money(lo, region)} · high {money(hi, region)}
           </span>
         </div>
@@ -41,6 +61,7 @@ export function PriceHistory({ series, region, today, compact = false }: { serie
     );
   return (
     <figure>
+      <p className="mb-1 text-sm text-soft">{change}</p>
       <svg viewBox={`0 0 ${W} ${H}`} className="h-36 w-full" role="img" aria-label={`Lowest price from ${money(lo, region)} to ${money(hi, region)} since ${dayToDate(x0)}`}>
         <defs>
           <linearGradient id={`g-${region}`} x1="0" x2="0" y1="0" y2="1">
