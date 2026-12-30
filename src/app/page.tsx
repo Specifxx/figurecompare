@@ -1,3 +1,4 @@
+import { DayBar } from "@/components/plans/DayBar";
 import { ChristmasGuide } from "@/components/ChristmasGuide";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -97,6 +98,8 @@ export default function Home() {
       </Hero>
 
       <div className="home-flow mx-auto max-w-6xl px-4">
+      {/* A free day of Premium for coming back (owner, 2026-12-30; components/plans/DayBar.tsx): one slim row, as tall in every state. */}
+      <DayBar place="home" className="pl-daily-home pl-daily-gap" />
         {/* The line tiles from sm up (2026-11-19): on a phone the chip row under the header names the same lines. */}
         <section className="mt-10 hidden gap-4 sm:grid sm:grid-cols-3 lg:grid-cols-5">
           {LINES.map((l) => (

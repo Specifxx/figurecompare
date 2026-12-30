@@ -11,6 +11,7 @@ import "@/components/plans/member.css";
 import "@/components/cart/cart.css";
 import "@/components/cart/cart-drawer.css";
 import "@/components/site-reviews/site-reviews.css";
+import "@/components/plans/day-bar.css";
 import { SITE } from "@/site";
 import { ACTIVE_REGIONS } from "@/lib/regions";
 import { Header } from "@/components/Header";
