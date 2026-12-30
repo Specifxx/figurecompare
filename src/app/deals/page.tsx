@@ -1,3 +1,4 @@
+import { PremiumLine } from "@/components/plans/PremiumLine";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CORE_SALES, salesInSeason } from "@/lib/sale-seasons";
@@ -51,6 +52,7 @@ export default function Deals() {
           </div>
         );
       })}
+      <PremiumLine at="deals" />
       <FamilyCluster kind="deal" />
       <EbayStrip className="mt-10" placement="deals" queries={SITE_QUERIES} figures={popular(30)} />
     </div>

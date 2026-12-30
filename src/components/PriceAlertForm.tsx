@@ -11,6 +11,7 @@
 // translucent borders) so the same file sits on light and dark sites; a site
 // passes its own button class. The same file is copied into every site.
 import { useState, type CSSProperties, type FormEvent } from "react";
+import { planClick, usePlan } from "@/components/plans/plan-adapter";
 
 export const ALERT_SERVICE = "https://riftcompare.com/api/sister-alerts";
 export const ALERT_PRIVACY = "https://riftcompare.com/privacy#sister-alerts";
@@ -35,6 +36,17 @@ export function parseAmount(s: string): number | null {
   if (!/^\d+(\.\d{1,2})?$/.test(t)) return null;
   const c = Math.round(Number(t) * 100);
   return c > 0 && c < 100_000_000 ? c : null;
+}
+
+/** After an alert is set: the next step up, one line (owner, 2026-12-30: "a couple more promotions"). A member never sees it. */
+function MoreAlerts() {
+  const { level } = usePlan();
+  if (level) return null;
+  return (
+    <p style={{ ...hint, opacity: 1 }}>
+      Watching more than one? <a href="/premium?from=alerts" style={{ textDecoration: "underline", fontWeight: 600 }} onClick={() => planClick("line:alert")}>Watch 200 with Premium, free for 7 days</a>
+    </p>
+  );
 }
 
 type State = { status: "idle" | "sending" } | { status: "done"; confirm: boolean; weekly: boolean } | { status: "error"; message: string };
@@ -102,6 +114,7 @@ export function PriceAlertForm({
           {state.confirm ? "One click in the email we just sent, and we'll email you when a store reaches your price." : "We check prices once a day and email you when a store reaches your price."}
           {state.weekly ? " The weekly price drops email starts within about a week." : ""}
         </p>
+        <MoreAlerts />
       </div>
     );
   }
