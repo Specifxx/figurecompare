@@ -61,11 +61,10 @@ test("the search box expands on focus and the search page keeps its intro to one
   assert.match(search, /Search by name, series, number or barcode\./);
 });
 
-test("the hero and the phone buy bar label a checkout link Go to checkout, and the hero names eBay when it is cheapest", () => {
+test("the phone buy bar labels a checkout link Go to checkout, and names eBay when it is cheapest", () => {
   const page = readFileSync(new URL("../src/app/figure/[slug]/page.tsx", import.meta.url), "utf8");
-  assert.match(page, /heroCheckout \? "Go to checkout" : `Buy at \$\{storeName\(b\.offer\.s\)\}`/);
   assert.match(page, /buyCheckout \? "Go to checkout" : "Buy"/);
-  assert.match(page, /ebayBest = r\.code !== "JP" && !!pick && pick\.p > 0 && !!b && pick\.p < b\.offer\.p && pick\.p >= b\.offer\.p \* 0\.75/);
+  assert.match(page, /ebayBest = r\.code !== "JP" && !!pick && pick\.p > 0 && pick\.p < low\.p && pick\.p >= low\.p \* 0\.75/);
 });
 
 test("a stale eBay pick keeps its last price, stamped with its last-checked day", () => {

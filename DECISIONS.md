@@ -2036,6 +2036,21 @@ price history data. So the site should default to a 7-day change", and a press o
 - **The paid ranges draw the shops' own prices only**, never eBay's or Amazon's: their terms do not let us sell their data.
 - Market index charts, a member's own collection chart and guide texts are not changed.
 
+## 2026-12-30 · The item page follows the quick view (owner)
+
+"I want that structure for our item pages as well. Right now we have the best price on the item page. I don't like that ... We don't need to
+have that there. Yeah, have the same format, please."
+
+- Left: the photo and the name, TCGplayer's listings, the price alert. Right: eBay's live listings, the price history, then the price rows. A
+  block with nothing in it is not drawn. A phone reads one column: product, eBay, TCGplayer, history, alert, rows.
+- The best-price box and the jump links are gone. The one-line answer under the name stays (search and AI assistants quote it), with one link
+  down to the price rows.
+- The listings are the quick view's own blocks and data: no new call to eBay or TCGplayer, never a price row, a rank or "the cheapest".
+- Unchanged: addresses, titles, the h1, JSON-LD, the order of the price rows.
+- Here: no TCGplayer. eBay is the day's stored listing or a tagged search, tagged `item_ebay`. The box's paid alternative line, its "lowest in N days" tag and its buy buttons went with it.
+- A price row on a phone gives the store its own line: the name, the stock chip and the button were squeezed into one.
+- `tests/item-page-order.test.ts`.
+
 ## 2026-12-30 · Premium opens at once, a dashboard anyone can see, and a 7-day trial (owner)
 
 "if I hover over it, it should have the drop down, yes, but if I click on it, it should take me to the page"; "Let's give people a 7-day trial ...

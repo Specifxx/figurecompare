@@ -3,28 +3,26 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LINE_BY_KEY, REGIONS, SITE, type RegionCode } from "@/site";
-import { bestIn, figuresOfLine, getEbay, getFigure, figureIndexed, getFigures, getHistory, regionsOf, spreadIn, storeCount, storeName, getFx, getMeta } from "@/lib/data";
+import { bestIn, figuresOfLine, getEbay, getFigure, figureIndexed, getFigures, getHistory, regionsOf, storeCount, storeName, getFx, getMeta } from "@/lib/data";
 import { dayNumber, lowestOrderable } from "@/lib/history";
-import { lowBadge, lowBadgeText } from "@/lib/low-badge";
-import { decimal, money, niceDate, pct } from "@/lib/format";
-import { storeUrl, ebayAffiliateUrl, subId } from "@/lib/affiliate";
+import { decimal, money, niceDate } from "@/lib/format";
+import { storeUrl, ebayAffiliateUrl, ebaySearchUrl, subId } from "@/lib/affiliate";
 import { isCheckoutLink } from "@/lib/checkout-link";
 import { FigureImage } from "@/components/FigureImage";
-import { PriceTable } from "@/components/PriceTable";
+import { PriceTable, searchQuery } from "@/components/PriceTable";
+import { EbayBlock } from "@/components/QuickView";
 import { PriceHistory } from "@/components/Sparkline";
 import { weekOfHistory } from "@/lib/history-week";
 import { RegionTabs } from "@/components/RegionPicker";
 import { TileGrid } from "@/components/FigureTile";
 import { OutLink } from "@/components/OutLink";
-import { PaidAlt } from "@/components/PaidAlt";
 import { BuyBarReveal } from "@/components/BuyBarReveal";
-import { paidAlternativeFor } from "@/lib/paid-alternative";
 import { ShareButton } from "@/components/ShareButton";
 import { shareTexts } from "@/lib/share-texts";
 import { ReportPrice } from "@/components/ReportForms";
 import { FigureAlert } from "@/components/FigureAlert";
 import { ALERT_SITE_KEY, alertPrices } from "@/lib/alert-feed";
-import { EbayButton, EbayStrip, lineQueries } from "@/components/EbayStrip";
+import { EbayStrip, lineQueries } from "@/components/EbayStrip";
 import { seriesOf } from "@/lib/series";
 import { charactersOf } from "@/lib/characters";
 import { JsonLd, breadcrumbLd } from "@/lib/seo";
@@ -109,17 +107,15 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
         <span className="text-ink">{f.name}</span>
       </nav>
 
-      {/* Phones (2026-12-07): the photo is a small plate beside the name (floated), so the name, the price and the buy button
-          are on the first screen; from md the two columns as before. */}
-      <section className="flow-root md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-6">
-        <div className="relative float-left mb-2 mr-3 w-28 md:float-none md:m-0 md:w-auto">
-          <div className="sticker pp-photo relative overflow-hidden bg-white">
-            <FigureImage src={f.img} alt={f.name} line={f.line} eager className="relative aspect-square w-full object-contain p-1.5 md:p-6" />
-          </div>
-          <p className="mt-2 hidden text-center text-xs text-soft md:block">Photo from a store listing.</p>
-        </div>
-
-        <div>
+      {/* The quick view's order (owner, 2026-12-30). Left: photo and name, the alert, facts. Right: eBay, the price history, then the price
+          rows. No best-price box. A phone reads one column in the order of the `order-N` numbers. */}
+      <section data-item-page className="flex flex-col gap-6 lg:grid lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start lg:gap-10">
+        <div className="contents lg:block lg:space-y-6">
+          <div data-item="head" className="order-1 min-w-0">
+            <div className="flow-root">
+              <div className="sticker pp-photo relative float-left mb-2 mr-3 w-28 overflow-hidden bg-white lg:float-none lg:mb-4 lg:mr-0 lg:w-full">
+                <FigureImage src={f.img} alt={f.name} line={f.line} eager className="relative aspect-square w-full object-contain p-1.5 lg:p-6" />
+              </div>
           <div className="flex flex-wrap gap-1.5">
             <span className="chip bg-ink text-bg">{line.name}{f.number ? ` No. ${f.number}` : ""}</span>
             <span className="chip hidden border border-line bg-card text-soft sm:inline-flex">{line.maker}</span>
@@ -135,8 +131,30 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
               </Link>
             ))}
           </div>
-          <h1 className="h-display mt-2 text-xl leading-tight sm:text-3xl md:text-4xl">{f.name} price</h1>
-          <div className="clear-left md:hidden" />
+          <h1 className="h-display mt-2 text-xl leading-tight sm:text-2xl">{f.name} price</h1>
+            </div>
+            {/* One quotable line per region, in the server HTML: the cheapest store price, its store and the day we checked. */}
+            {REGIONS.map((r) => {
+              const b = bestIn(f, r.code);
+              const jp = !b && r.code !== "JP" ? bestIn(f, "JP") : null;
+              const yen = jp ? convertYen(jp.offer.p, r.code, getFx()) : null;
+              const elsewhere = regions.filter((x) => x !== r.code);
+              return (
+                <p key={r.code} data-answer="" className={`rp rp-${r.code} mt-3 text-sm text-soft`}>
+                  {b ? (
+                    <>
+                      Cheapest {b.offer.st === "pre" ? "pre-order " : ""}{r.phrase}{checkedAt ? ` on ${niceDate(checkedAt)}` : ""}: <strong className="text-ink">{money(b.offer.p, r.code)}</strong> at {storeName(b.offer.s)}, {b.stores} store{b.stores === 1 ? "" : "s"} compared.
+                    </>
+                  ) : (
+                    <>
+                      {f.offers[r.code]?.length ? `Sold out at every store ${r.phrase} right now.` : `No store ${r.phrase} lists this figure yet.`}
+                      {jp && yen != null ? ` From Japan: ≈ ${money(yen, r.code)} at ${storeName(jp.offer.s)} (${money(jp.offer.p, "JP")}, plus international shipping).` : ""}
+                      {elsewhere.length > 0 ? ` It is sold ${elsewhere.map((x) => REGIONS.find((y) => y.code === x)!.phrase).join(", ")}.` : ""}
+                    </>
+                  )}
+                </p>
+              );
+            })}
           <ShareButton title={f.name} path={`/figure/${f.slug}`} texts={shareTexts(f)} className="mt-3" />
 
           {regions.length > 1 && (
@@ -146,145 +164,12 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
             </div>
           )}
 
-          {REGIONS.map((r) => {
-            const b = bestIn(f, r.code);
-            const s = spreadIn(f, r.code);
-            const pick = ebay[r.code];
-            // The cheapest-price header matches the table (DexCompare mobile review, 2026-12-02): eBay's delivered
-            // price, when genuinely under the cheapest store (the same 25% guard as PriceTable's winner), is the
-            // header's cheapest, with the big BEST PRICE badge. Not the Japan table (converted yen).
-            const ebayBest = r.code !== "JP" && !!pick && pick.p > 0 && !!b && pick.p < b.offer.p && pick.p >= b.offer.p * 0.75;
-            const heroHref = b ? storeUrl(b.offer.s, b.offer.u) : "";
-            const heroCheckout = !!b && isCheckoutLink(heroHref);
-            const ebayHref = pick ? ebayAffiliateUrl(pick.u, subId(r.code, "hero", f.jan)) : "";
-            return (
-              <div key={r.code} className={`rp rp-${r.code} mt-4`}>
-                {b ? (
-                  <div className="sticker relative overflow-hidden bg-card p-4">
-                    <p className="text-sm font-bold text-soft">
-                      Cheapest {b.offer.st === "pre" ? "pre-order " : ""}{r.phrase}{checkedAt ? ` on ${niceDate(checkedAt)}` : ""}
-                    </p>
-                    <p className="h-display relative text-4xl text-pink-deep">
-                      {ebayBest && pick ? money(pick.p, r.code) : money(b.offer.p, r.code)}
-                      {ebayBest && <span className="ml-2 inline-flex -translate-y-1 items-center gap-1 rounded-full bg-buy px-2.5 py-1 align-middle text-xs font-bold text-white">★ BEST PRICE</span>}
-                    </p>
-                    {(() => {
-                      // "Lowest price in N days" from our own recorded history (lib/low-badge.ts, 2026-12-11). Only when the
-                      // big number is the store price: an eBay winner is not what the history records.
-                      const low = ebayBest ? null : lowBadge(history[r.code], today, lowestOrderable(f.offers[r.code])?.p);
-                      return low ? (
-                        <p className="relative mb-1">
-                          <span className="inline-flex items-center rounded-full border border-mint px-2.5 py-0.5 text-xs font-bold text-mint">{lowBadgeText(low)}</span>
-                        </p>
-                      ) : null;
-                    })()}
-                    <p className="relative text-sm">
-                      at <strong>{ebayBest ? "eBay" : storeName(b.offer.s)}</strong> · {b.stores} store{b.stores === 1 ? "" : "s"} compared
-                      {s != null && s >= 0.05 ? <> · <span className="font-bold text-mint">save up to {pct(s)}</span></> : null}
-                    </p>
-                    <div className="relative mt-3 flex flex-wrap gap-2">
-                      {ebayBest && pick ? (
-                        <OutLink
-                          href={ebayHref}
-                          event={{ source: "ebay", region: r.code, placement: "hero", jan: f.jan }}
-                          className="btn-pop bg-buy px-6 py-2.5 text-white"
-                        >
-                          Buy on eBay
-                        </OutLink>
-                      ) : (
-                        <OutLink
-                          href={heroHref}
-                          event={{ source: b.offer.s, region: r.code, placement: "hero", jan: f.jan }}
-                          className="btn-pop bg-buy px-6 py-2.5 text-white"
-                        >
-                          {heroCheckout ? "Go to checkout" : `Buy at ${storeName(b.offer.s)}`}
-                        </OutLink>
-                      )}
-                      {!ebayBest && <EbayButton f={f} region={r.code} pick={ebay[r.code]} placement="hero_ebay" className="px-5 py-2.5" />}
-                    </div>
-                    {(() => {
-                      // Amazon or a paying store within 20% when the cheapest store pays nothing (lib/paid-alternative.ts).
-                      const alt = paidAlternativeFor(f, r.code, "hero_alt");
-                      return alt ? (
-                        <PaidAlt
-                          className="relative mt-2"
-                          price={money(alt.c.p, r.code)}
-                          name={alt.c.name}
-                          pctMore={alt.pctMore}
-                          href={alt.c.href}
-                          at={alt.c.at}
-                          event={{ source: alt.c.source, region: r.code, placement: "hero_alt", jan: f.jan }}
-                        />
-                      ) : null;
-                    })()}
-                  </div>
-                ) : (
-                  <div className="sticker bg-card p-4 text-sm">
-                    <p className="font-bold">
-                      {f.offers[r.code]?.length ? `Sold out at every store ${r.phrase} right now.` : `No store ${r.phrase} lists this figure yet.`}
-                    </p>
-                    {(() => {
-                      // A Japan store ships here: its price converted (lib/fx.ts), never called this region's best price.
-                      const jp = r.code !== "JP" ? bestIn(f, "JP") : null;
-                      const c = jp ? convertYen(jp.offer.p, r.code, getFx()) : null;
-                      return jp && c != null ? (
-                        <p className="mt-1">
-                          From Japan: <strong>≈ {money(c, r.code)}</strong> at {storeName(jp.offer.s)} ({money(jp.offer.p, "JP")}, plus international shipping).{" "}
-                          <OutLink href={storeUrl(jp.offer.s, jp.offer.u)} event={{ source: jp.offer.s, region: r.code, placement: "hero_japan", jan: f.jan }} className="font-bold underline">
-                            View at {storeName(jp.offer.s)}
-                          </OutLink>
-                        </p>
-                      ) : null;
-                    })()}
-                    {regions.filter((x) => x !== r.code).length > 0 && (
-                      <p className="mt-1 text-soft">
-                        It is sold {regions.filter((x) => x !== r.code).map((x) => REGIONS.find((y) => y.code === x)!.phrase).join(", ")}: pick a region above, or check eBay.
-                      </p>
-                    )}
-                    <EbayButton f={f} region={r.code} pick={ebay[r.code]} placement="hero_ebay" className="mt-3 px-5 py-2.5" />
-                  </div>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
-      <section className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-        <div data-price-table>
-          <h2 className="h-display mb-3 text-2xl">Every store&apos;s price</h2>
-          {REGIONS.map((r) => (
-            <div key={r.code} className={`rp rp-${r.code}`}>
-              <PriceTable f={f} region={r.code} ebay={ebay[r.code]} checkedAt={checkedAt} />
-              {r.code !== "JP" && f.offers.JP?.length ? (
-                <div className="mt-6">
-                  <h3 className="h-display mb-1 text-lg">🇯🇵 Or import from Japan</h3>
-                  <p className="mb-2 text-xs text-soft">{fxNote(r.code)}</p>
-                  <PriceTable f={f} region="JP" placement="japan" view={r.code} checkedAt={checkedAt} />
-                </div>
-              ) : null}
-            </div>
-          ))}
-          <p className="mt-3 text-xs text-soft">
-            Prices are what each store showed at our last check{meta ? <> ({new Date(meta.updatedAt).toLocaleString("en-US", { timeZone: "UTC", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" })} UTC)</> : null} and exclude shipping. Compared across {storeCount(f)} store{storeCount(f) === 1 ? "" : "s"}; see <Link prefetch={false} href="/stores" className="underline">every store we check, and the ones we can&apos;t yet</Link>. Every listing here carries this figure&apos;s barcode ({bc.name} {bc.code}), so it is the same product, not a look-alike. Two stores print no barcode and are matched another way: BigBadToyStore by the Nendoroid or figma catalogue number and the character&apos;s name, only when that number belongs to one figure; Gamersheek by the figure&apos;s whole name, only when it fits exactly one figure and its price sits near the other UK stores&apos;.
-          </p>
-          <ReportPrice
-            product={`${f.name} (${bc.name} ${bc.code})`}
-            stores={REGIONS.flatMap((r) => (f.offers[r.code] ?? []).map((o) => ({ name: `${storeName(o.s)} (${r.code})`, price: money(o.p, r.code) })))}
-          />
-          {/* RiftCompare's shared alert service emails when it drops (lib/alert-feed.ts, DECISIONS.md 2026-11-02). */}
-          <FigureAlert site={ALERT_SITE_KEY} jan={f.jan} prices={alertPrices(f)} />
-        </div>
-
-        <aside className="space-y-6">
-          <div className="sticker p-4">
-            <h2 className="h-display mb-2 text-lg">Price history</h2>
-            {REGIONS.map((r) => (
-              <div key={r.code} className={`rp rp-${r.code}`}>
-                <PriceHistory history={weekOfHistory(history[r.code], today)} slug={f.slug} region={r.code} today={today} />
-              </div>
-            ))}
           </div>
+          <div data-item="actions" className="order-4">
+            {/* RiftCompare's shared alert service emails when it drops (lib/alert-feed.ts, DECISIONS.md 2026-11-02). */}
+            <FigureAlert site={ALERT_SITE_KEY} jan={f.jan} prices={alertPrices(f)} />
+          </div>
+          <div data-item="facts" className="order-6">
           <div className="sticker p-4 text-sm">
             <h2 className="h-display mb-2 text-lg">Figure facts</h2>
             <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
@@ -307,7 +192,59 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
             </dl>
             <p className="mt-3 text-soft">{line.about}</p>
           </div>
-        </aside>
+          </div>
+        </div>
+
+        <div className="contents lg:block lg:min-w-0 lg:space-y-8">
+          <div data-item="ebay" className="order-2">
+            {REGIONS.filter((r) => r.code !== "JP").map((r) => {
+              const pick = ebay[r.code];
+              return (
+                <div key={r.code} className={`rp rp-${r.code}`}>
+                  <EbayBlock
+                    page
+                    region={r.code}
+                    jan={f.jan}
+                    tile={regions.includes(r.code) && pick?.img ? { u: ebayAffiliateUrl(pick.u, subId(r.code, "item_ebay", f.jan)), p: pick.p, sh: pick.sh ?? 0, t: pick.t, img: pick.img } : null}
+                    search={ebaySearchUrl(searchQuery(f), r.code, subId(r.code, "item_ebay", f.jan))}
+                  />
+                </div>
+              );
+            })}
+          </div>
+          <div data-item="history" className="order-3 empty:hidden">
+            {REGIONS.map((r) =>
+              (history[r.code]?.length ?? 0) > 1 ? (
+                <div key={r.code} className={`rp rp-${r.code}`}>
+                  <h2 className="h-display mb-2 text-lg">Price history</h2>
+                  <PriceHistory history={weekOfHistory(history[r.code], today)} slug={f.slug} region={r.code} today={today} />
+                </div>
+              ) : null,
+            )}
+          </div>
+          <div data-item="rows" data-price-table className="order-5 min-w-0">
+          <h2 className="h-display mb-3 text-2xl">Every store&apos;s price</h2>
+          {REGIONS.map((r) => (
+            <div key={r.code} className={`rp rp-${r.code}`}>
+              <PriceTable f={f} region={r.code} ebay={ebay[r.code]} checkedAt={checkedAt} />
+              {r.code !== "JP" && f.offers.JP?.length ? (
+                <div className="mt-6">
+                  <h3 className="h-display mb-1 text-lg">🇯🇵 Or import from Japan</h3>
+                  <p className="mb-2 text-xs text-soft">{fxNote(r.code)}</p>
+                  <PriceTable f={f} region="JP" placement="japan" view={r.code} checkedAt={checkedAt} />
+                </div>
+              ) : null}
+            </div>
+          ))}
+          <p className="mt-3 text-xs text-soft">
+            Prices are what each store showed at our last check{meta ? <> ({new Date(meta.updatedAt).toLocaleString("en-US", { timeZone: "UTC", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" })} UTC)</> : null} and exclude shipping. Compared across {storeCount(f)} store{storeCount(f) === 1 ? "" : "s"}; see <Link prefetch={false} href="/stores" className="underline">every store we check, and the ones we can&apos;t yet</Link>. Every listing here carries this figure&apos;s barcode ({bc.name} {bc.code}), so it is the same product, not a look-alike. Two stores print no barcode and are matched another way: BigBadToyStore by the Nendoroid or figma catalogue number and the character&apos;s name, only when that number belongs to one figure; Gamersheek by the figure&apos;s whole name, only when it fits exactly one figure and its price sits near the other UK stores&apos;.
+          </p>
+          <ReportPrice
+            product={`${f.name} (${bc.name} ${bc.code})`}
+            stores={REGIONS.flatMap((r) => (f.offers[r.code] ?? []).map((o) => ({ name: `${storeName(o.s)} (${r.code})`, price: money(o.p, r.code) })))}
+          />
+          </div>
+        </div>
       </section>
 
       {siblings.length > 0 && (
