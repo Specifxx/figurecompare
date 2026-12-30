@@ -33,7 +33,7 @@ export function FamilyCluster({ kind }: { kind: "deal" | "preorder" }) {
                 <p className="text-xs uppercase tracking-wide text-soft">{site.topic} · {site.name}</p>
                 <a href={item.url} rel="noopener nofollow" className="line-clamp-2 font-semibold hover:underline">{item.title}</a>
                 <p>
-                  <span className="font-bold tabular-nums">{familyMoney(item.cents, item.currency)}</span> <span className="text-soft">at {item.store}</span>
+                  <span className="font-bold tabular-nums">{familyMoney(item.cents, item.currency)}</span>
                 </p>
                 <p className="text-xs text-soft">{tileNote(item)}</p>
                 {more ? <a href={more} rel="noopener nofollow" className="text-xs underline">More on {site.name}</a> : null}

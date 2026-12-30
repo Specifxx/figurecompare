@@ -166,7 +166,7 @@ export function QuickView() {
     <div className="fixed inset-0 z-50 flex items-end justify-center sm:items-center sm:p-6" role="dialog" aria-modal="true" aria-label={name}>
       <button type="button" aria-label="Close" tabIndex={-1} className="qv-backdrop absolute inset-0 bg-ink/40 backdrop-blur-[2px]" onClick={close} />
       <div className="qv-panel relative flex max-h-[92vh] w-full max-w-5xl flex-col overflow-hidden rounded-t-2xl border border-line bg-card shadow-2xl sm:rounded-2xl">
-        {/* The owner's sketch (2026-12-28): photo, name and cheapest price on the left; eBay, the price history, then the price rows on
+        {/* The owner's sketch (2026-12-28): photo, name and lowest price on the left; eBay, the price history, then the price rows on
             the right. A phone stacks them in that order, with a small photo beside the name. */}
         <button ref={closeRef} type="button" onClick={close} aria-label="Close" className="absolute right-2 top-2 z-10 grid h-11 w-11 place-items-center rounded-full bg-card/90 text-soft hover:bg-lilac-pale hover:text-ink">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
@@ -239,16 +239,15 @@ export function QuickView() {
   );
 }
 
-/** The cheapest price beside the name: the row the table below marks as the cheapest, at the price that row leads with. */
+/** "From $X" beside the name, no store named (owner, 2026-12-30): the row the table below marks as the cheapest, at the price that row leads with. */
 function CheapestLine({ rows }: { rows?: RowsData | null }) {
   const best = rows && [...rows.pinned, ...rows.stores].find((r) => r.status !== "out" && (r.highlight || r.plainBest));
   const price = best?.price;
   if (!price) return null;
   return (
     <p className="mt-1 flex flex-wrap items-baseline gap-x-2">
-      <span className="text-xs text-soft">Cheapest price</span>
+      <span className="text-xs text-soft">From</span>
       <span className="text-xl font-extrabold leading-7 tabular-nums text-ink">{price}</span>
-      <span className="text-sm font-semibold text-ink">{best.name}</span>
     </p>
   );
 }

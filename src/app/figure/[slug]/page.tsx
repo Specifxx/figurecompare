@@ -6,8 +6,7 @@ import { LINE_BY_KEY, REGIONS, SITE, type RegionCode } from "@/site";
 import { bestIn, figuresOfLine, getEbay, getFigure, figureIndexed, getFigures, getHistory, regionsOf, storeCount, storeName, getFx, getMeta } from "@/lib/data";
 import { dayNumber, lowestOrderable } from "@/lib/history";
 import { decimal, money, niceDate } from "@/lib/format";
-import { storeUrl, ebayAffiliateUrl, ebaySearchUrl, subId } from "@/lib/affiliate";
-import { isCheckoutLink } from "@/lib/checkout-link";
+import { ebayAffiliateUrl, ebaySearchUrl, subId } from "@/lib/affiliate";
 import { FigureImage } from "@/components/FigureImage";
 import { PriceTable, searchQuery } from "@/components/PriceTable";
 import { EbayBlock } from "@/components/QuickView";
@@ -15,7 +14,6 @@ import { PriceHistory } from "@/components/Sparkline";
 import { weekOfHistory } from "@/lib/history-week";
 import { RegionTabs } from "@/components/RegionPicker";
 import { TileGrid } from "@/components/FigureTile";
-import { OutLink } from "@/components/OutLink";
 import { BuyBarReveal } from "@/components/BuyBarReveal";
 import { ShareButton } from "@/components/ShareButton";
 import { shareTexts } from "@/lib/share-texts";
@@ -133,7 +131,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
           </div>
           <h1 className="h-display mt-2 text-xl leading-tight sm:text-2xl">{f.name} price</h1>
             </div>
-            {/* One quotable line per region, in the server HTML: the cheapest store price, its store and the day we checked. */}
+            {/* One quotable line per region, in the server HTML: the lowest store price and the day we checked, no store named (owner, 2026-12-30: no spotlight on one store's price). */}
             {REGIONS.map((r) => {
               const b = bestIn(f, r.code);
               const jp = !b && r.code !== "JP" ? bestIn(f, "JP") : null;
@@ -143,12 +141,12 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
                 <p key={r.code} data-answer="" className={`rp rp-${r.code} mt-3 text-sm text-soft`}>
                   {b ? (
                     <>
-                      Cheapest {b.offer.st === "pre" ? "pre-order " : ""}{r.phrase}{checkedAt ? ` on ${niceDate(checkedAt)}` : ""}: <strong className="text-ink">{money(b.offer.p, r.code)}</strong> at {storeName(b.offer.s)}, {b.stores} store{b.stores === 1 ? "" : "s"} compared.
+                      Cheapest {b.offer.st === "pre" ? "pre-order " : ""}{r.phrase}{checkedAt ? ` on ${niceDate(checkedAt)}` : ""}: <strong className="text-ink">{money(b.offer.p, r.code)}</strong>, {b.stores} store{b.stores === 1 ? "" : "s"} compared.
                     </>
                   ) : (
                     <>
                       {f.offers[r.code]?.length ? `Sold out at every store ${r.phrase} right now.` : `No store ${r.phrase} lists this figure yet.`}
-                      {jp && yen != null ? ` From Japan: ≈ ${money(yen, r.code)} at ${storeName(jp.offer.s)} (${money(jp.offer.p, "JP")}, plus international shipping).` : ""}
+                      {jp && yen != null ? ` From Japan: ≈ ${money(yen, r.code)} (${money(jp.offer.p, "JP")}, plus international shipping).` : ""}
                       {elsewhere.length > 0 ? ` It is sold ${elsewhere.map((x) => REGIONS.find((y) => y.code === x)!.phrase).join(", ")}.` : ""}
                     </>
                   )}
@@ -222,7 +220,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
               ) : null,
             )}
           </div>
-          <div data-item="rows" data-price-table className="order-5 min-w-0">
+          <div id="prices" data-item="rows" data-price-table className="order-5 min-w-0 scroll-mt-24">
           <h2 className="h-display mb-3 text-2xl">Every store&apos;s price</h2>
           {REGIONS.map((r) => (
             <div key={r.code} className={`rp rp-${r.code}`}>
@@ -267,32 +265,22 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
         <Faq f={f} regions={regions} />
       </section>
 
-      {/* Phone buy bar: the region's cheapest, slid up only once the visitor has scrolled past the price table (owner,
-          2026-12-22: calmer pages). One line, one button: no second eBay button and no paid-alternative line in it. */}
+      {/* A phone's bar: the lowest price, how many stores, and the way back to the price table. It names no store and sells nothing by
+          itself (owner, 2026-12-30: no spotlight on one store's price). Shown only once the visitor has scrolled past the table. */}
       {REGIONS.map((r) => {
         const low = lowestOrderable(f.offers[r.code]);
         if (!low) return null;
-        const pick = ebay[r.code];
-        const ebayBest = r.code !== "JP" && !!pick && pick.p > 0 && pick.p < low.p && pick.p >= low.p * 0.75;
-        const buyHref = storeUrl(low.s, low.u);
-        const buyCheckout = isCheckoutLink(buyHref);
-        const ebayHref = pick ? ebayAffiliateUrl(pick.u, subId(r.code, "buybar", f.jan)) : "";
+        const n = (f.offers[r.code] ?? []).filter((o) => o.st !== "out").length;
         return (
           <div key={r.code} className={`rp rp-${r.code}`}>
             {/* data-buybar (set by BuyBarReveal): the phone bottom nav yields to it while it shows (BottomNav.tsx). */}
             <BuyBarReveal className="fixed inset-x-0 bottom-0 z-30 flex items-center gap-2 border-t border-line bg-card/95 px-3 py-1.5 backdrop-blur md:hidden">
               <p className="min-w-0 flex-1 truncate text-sm text-soft">
-                <span className="h-display text-base text-pink-deep">{ebayBest && pick ? money(pick.p, r.code) : money(low.p, r.code)}</span> at {ebayBest ? "eBay" : storeName(low.s)}
+                From <span className="font-semibold tabular-nums text-ink">{money(low.p, r.code)}</span> · {n} store{n === 1 ? "" : "s"}
               </p>
-              {ebayBest && pick ? (
-                <OutLink href={ebayHref} event={{ source: "ebay", region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop shrink-0 whitespace-nowrap bg-buy px-3 py-1.5 text-sm text-white">
-                  Buy on eBay
-                </OutLink>
-              ) : (
-                <OutLink href={buyHref} event={{ source: low.s, region: r.code, placement: "buybar", jan: f.jan }} className="btn-pop shrink-0 whitespace-nowrap bg-buy px-3 py-1.5 text-sm text-white">
-                  {buyCheckout ? "Go to checkout" : "Buy"}
-                </OutLink>
-              )}
+              <a href="#prices" className="btn-pop shrink-0 whitespace-nowrap bg-buy px-3 py-1.5 text-sm text-white">
+                See all prices
+              </a>
             </BuyBarReveal>
           </div>
         );
@@ -309,9 +297,9 @@ function Faq({ f, regions }: { f: ReturnType<typeof getFigure> & {}; regions: Re
   const cheapest = regions.flatMap((r) => {
     const b = bestIn(f, r);
     const reg = REGIONS.find((x) => x.code === r)!;
-    return b ? [`${reg.phrase}, ${storeName(b.offer.s)} at ${money(b.offer.p, r)}${b.offer.st === "pre" ? ", pre-order" : ""} (the lowest of ${b.stores} store${b.stores === 1 ? "" : "s"})`] : [];
+    return b ? [`${reg.phrase}, ${money(b.offer.p, r)}${b.offer.st === "pre" ? ", pre-order" : ""} (the lowest of ${b.stores} store${b.stores === 1 ? "" : "s"})`] : [];
   });
-  if (cheapest.length) qa.push([`Where is ${f.name} cheapest?`, `At our last check: ${cheapest.join("; ")}.`]);
+  if (cheapest.length) qa.push([`What is the lowest price for ${f.name}?`, `At our last check: ${cheapest.join("; ")}.`]);
   qa.push([
     `How do you know every store sells the same ${f.name}?`,
     `We match listings by the barcode printed on the box (${bc.name} ${bc.code}). A listing without a barcode is left out rather than guessed, so re-releases, exclusives and look-alikes never get mixed up. The one exception is BigBadToyStore, whose pages carry no barcode: it is matched by the Nendoroid or figma catalogue number together with the character's name, and only when that number belongs to a single figure.`,
