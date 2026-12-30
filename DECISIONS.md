@@ -2098,3 +2098,6 @@ standard."
 - Kept: the rows themselves with the small Best price tag, paid rows on top, lists of deals on several products, carts and basket plans, price alerts.
 - Expect fewer one-tap clicks to stores from the release date: the short cuts to one store are gone. It is not a fault.
 - `tests/no-price-spotlight.test.ts`.
+
+**Later the same day.** The compare pages' FAQ still named the store with the lowest price (`lib/compare-pages.ts`): it now gives the price and points to the
+product's own page, where every store has a row.
