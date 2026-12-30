@@ -12,6 +12,7 @@ import { isCheckoutLink } from "@/lib/checkout-link";
 import { FigureImage } from "@/components/FigureImage";
 import { PriceTable } from "@/components/PriceTable";
 import { PriceHistory } from "@/components/Sparkline";
+import { weekOfHistory } from "@/lib/history-week";
 import { RegionTabs } from "@/components/RegionPicker";
 import { TileGrid } from "@/components/FigureTile";
 import { OutLink } from "@/components/OutLink";
@@ -280,7 +281,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
             <h2 className="h-display mb-2 text-lg">Price history</h2>
             {REGIONS.map((r) => (
               <div key={r.code} className={`rp rp-${r.code}`}>
-                <PriceHistory series={history[r.code]} region={r.code} today={today} />
+                <PriceHistory history={weekOfHistory(history[r.code], today)} slug={f.slug} region={r.code} today={today} />
               </div>
             ))}
           </div>
