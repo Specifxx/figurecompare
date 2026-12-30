@@ -7,6 +7,7 @@ import { getEbay, getFigure, getFigures, getHistory, getMeta, regionsOf } from "
 import { priceRows, searchQuery } from "@/components/PriceTable";
 import { shareTexts } from "@/lib/share-texts";
 import { dayNumber } from "@/lib/history";
+import { weekOfHistory } from "@/lib/history-week";
 import { ebayAffiliateUrl, ebaySearchUrl, subId } from "@/lib/affiliate";
 import { fxNote } from "@/lib/fx-note";
 
@@ -32,7 +33,9 @@ export function GET(_req: Request, { params }: { params: { slug: string } }) {
   // The top of the quick view (owner, 2026-12-28): each region's tagged eBay search, and its price history for the small chart.
   const search = Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, ebaySearchUrl(searchQuery(f), r.code, subId(r.code, "quickview_tile", f.jan))]));
   const past = getHistory()[f.jan] ?? {};
-  const history = { today: dayNumber(new Date().toISOString().slice(0, 10)), series: Object.fromEntries(REGIONS.flatMap((r) => (r.code !== "JP" && past[r.code] ? [[r.code, past[r.code]]] : []))) };
+  // The last 7 days only, whoever asks: a member's browser reads /h/<slug> for the rest (lib/history-access.ts).
+  const today = dayNumber(new Date().toISOString().slice(0, 10));
+  const history = { today, series: Object.fromEntries(REGIONS.flatMap((r) => { const w = r.code === "JP" ? undefined : weekOfHistory(past[r.code], today); return w ? [[r.code, w]] : []; })) };
   // The Japan rows per region: yen converted into that region's currency (lib/fx.ts).
   const japan = f.offers.JP?.length
     ? Object.fromEntries(REGIONS.filter((r) => r.code !== "JP").map((r) => [r.code, { note: fxNote(r.code), rows: priceRows(f, "JP", undefined, "quickview_japan", r.code, checkedAt) }]))

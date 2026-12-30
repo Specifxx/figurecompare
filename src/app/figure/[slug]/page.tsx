@@ -12,6 +12,7 @@ import { FigureImage } from "@/components/FigureImage";
 import { PriceTable, searchQuery } from "@/components/PriceTable";
 import { EbayBlock } from "@/components/QuickView";
 import { PriceHistory } from "@/components/Sparkline";
+import { weekOfHistory } from "@/lib/history-week";
 import { RegionTabs } from "@/components/RegionPicker";
 import { TileGrid } from "@/components/FigureTile";
 import { OutLink } from "@/components/OutLink";
@@ -216,7 +217,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
               (history[r.code]?.length ?? 0) > 1 ? (
                 <div key={r.code} className={`rp rp-${r.code}`}>
                   <h2 className="h-display mb-2 text-lg">Price history</h2>
-                  <PriceHistory series={history[r.code]} region={r.code} today={today} />
+                  <PriceHistory history={weekOfHistory(history[r.code], today)} slug={f.slug} region={r.code} today={today} />
                 </div>
               ) : null,
             )}

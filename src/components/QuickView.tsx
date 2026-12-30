@@ -12,6 +12,7 @@ import { LINE_BY_KEY, REGIONS, type LineKey, type RegionCode } from "@/site";
 import { PriceRows, type RowsData } from "./PriceRows";
 import { FigureImage } from "./FigureImage";
 import { PriceHistory } from "./Sparkline";
+import type { WeekOfHistory } from "@/lib/history-week";
 import { ShareButton } from "./ShareButton";
 import { OutLink } from "./OutLink";
 import { money } from "@/lib/format";
@@ -38,7 +39,7 @@ interface Data {
   /** the tagged eBay search per region */
   search?: Partial<Record<RegionCode, string | null>>;
   /** the lowest orderable price per region, [day number, price], for the small chart */
-  history?: { today: number; series: Partial<Record<RegionCode, [number, number][]>> };
+  history?: { today: number; series: Partial<Record<RegionCode, WeekOfHistory>> };
   /** the Japan table per region, converted into that region's currency */
   japan: Partial<Record<RegionCode, { note: string; rows: RowsData }>> | null;
   name: string;
@@ -193,9 +194,9 @@ export function QuickView() {
             {got && REGIONS.filter((r) => r.code !== "JP").map((r) => (
               <div key={r.code} className={`rp rp-${r.code}`}>
                 <EbayBlock tile={got.tiles?.[r.code]} search={got.search?.[r.code]} region={r.code} jan={got.jan ?? head.slug} />
-                {(got.history?.series[r.code]?.length ?? 0) > 1 && (
+                {(got.history?.series[r.code]?.recorded ?? 0) > 1 && (
                   <div className="mb-5">
-                    <PriceHistory series={got.history!.series[r.code]} region={r.code} today={got.history!.today} compact />
+                    <PriceHistory history={got.history!.series[r.code]} slug={head.slug} region={r.code} today={got.history!.today} compact />
                   </div>
                 )}
               </div>
