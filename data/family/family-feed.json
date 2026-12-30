@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2026-12-29T16:54:40.605Z",
+ "generatedAt": "2026-12-30T16:24:13.659Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -122,24 +122,10 @@
    "cents": 600,
    "currency": "GBP",
    "store": "Forbidden Planet International",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/K-POPDemonHunters-ZoeyPop_Vinyl_01.jpg?v=1757120674&width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/FUN95267--KPOPDH-Zoey-POP-GLAM-02.jpg?v=1756588586&width=600",
    "refCents": 1500,
    "refLabel": "dearest store",
    "savingPct": 60
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "UK",
-   "title": "Funko Pop! KPop Demon Hunters - Mira",
-   "url": "https://figurecompare.com/figure/funko-pop-k-demon-hunters-mira-vinyl-2258",
-   "cents": 600,
-   "currency": "GBP",
-   "store": "Forbidden Planet International",
-   "image": "https://cdn.shopify.com/s/files/1/0921/7330/files/K-POPDemonHunters-MiraPop_Vinyl_01.jpg?v=1757120531&width=600",
-   "refCents": 1399,
-   "refLabel": "dearest store",
-   "savingPct": 57
   },
   {
    "kind": "deal",
@@ -184,6 +170,20 @@
    "savingPct": 56
   },
   {
+   "kind": "deal",
+   "cluster": "hobby",
+   "region": "UK",
+   "title": "Funko Pop! Animation: Chainsaw Man - Himeno",
+   "url": "https://figurecompare.com/figure/funko-pop-animation-chainsaw-man-himeno",
+   "cents": 749,
+   "currency": "GBP",
+   "store": "Toys 'N' Geek",
+   "image": "https://cdn.shopify.com/s/files/1/0258/4782/4487/files/FUN83628--Chainsaw-Man-Himeno-Pop_-01.jpg?v=1729212490&width=600",
+   "refCents": 1600,
+   "refLabel": "dearest store",
+   "savingPct": 53
+  },
+  {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "UK",
@@ -203,7 +203,7 @@
    "cents": 1299,
    "currency": "GBP",
    "store": "AJ Toys & Books",
-   "image": "https://cdn.shopify.com/s/files/1/0013/2975/8304/files/FUN90474-Avengers-Doomsday-Magneto-Pop-01.jpg?v=1796085977&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Avengers-doomsday-magneto-Funko-pop-vinyl-summer-hill-Sydney-Australia-vault-collectables.jpg?v=1798338892&width=600"
   },
   {
    "kind": "preorder",
@@ -236,7 +236,7 @@
    "cents": 1299,
    "currency": "GBP",
    "store": "AJ Toys & Books",
-   "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/FUN86110--LOL-Gwen-POP-GLAM-02.jpg?v=1760515207&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0258/4782/4487/files/FUN86110--LOL-Gwen-POP-GLAM-01.png?v=1755822275&width=600"
   },
   {
    "kind": "preorder",
@@ -572,7 +572,7 @@
    "cents": 4990,
    "currency": "EUR",
    "store": "Manganim",
-   "image": "https://cdn.shopify.com/s/files/1/0015/3849/0415/files/76CDE318-01AF-11EF-A5F7-FCC86E1BFA1B-L.png?v=1741043488&width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0558/2114/0029/files/jojos-bizarre-adventure-phantom-blood-pop-up-parade-jonathan-joestar-1.jpg?v=1714119975&width=600",
    "refCents": 10995,
    "refLabel": "dearest store",
    "savingPct": 55
@@ -745,12 +745,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid The Apothecary Diaries - Maomao: Garden Party Ver. [Basic]",
+   "title": "Nendoroid Maomao: Garden Party Ver. (Basic)",
    "url": "https://figurecompare.com/figure/nendoroid-the-apothecary-diaries-maomao-garden-party-ver-basic",
    "cents": 4500,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/0e23289f-e2b9-4431-804c-fc017a282bfe.jpg?v=1798438529&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/fdb31ad1-eba0-4746-a7bb-ac11c6cfd77d-L.png?v=1798608048&width=600"
   },
   {
    "kind": "preorder",
@@ -767,12 +767,12 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid The Apothecary Diaries - Maomao: Season 3 Standard Outfit Ver.",
+   "title": "Nendoroid Maomao: Season 3 Standard Outfit Ver.",
    "url": "https://figurecompare.com/figure/nendoroid-the-apothecary-diaries-maomao-season-3-standard-outfit-ver",
    "cents": 7200,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/69bac9ec-0f13-4bb5-bdac-78991303e8c8.jpg?v=1798438446&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/00c9e359-91d2-4719-9a4e-3bb60a38f2d2-L.png?v=1798608050&width=600"
   },
   {
    "kind": "preorder",
@@ -789,23 +789,23 @@
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid The Saga of Tanya the Evil 2nd Season - Tanya Degurechaff: Battle Outfit Ver.",
-   "url": "https://figurecompare.com/figure/nendoroid-saga-of-tanya-the-evil-tanya-degurechaff-battle-outfit-ver",
+   "title": "Nendoroid Haru Urara",
+   "url": "https://figurecompare.com/figure/nendoroid-umamusume-pretty-derby-haru-urara",
    "cents": 7800,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/389eb2b2-e62b-48ff-aa43-376a67d058ab.jpg?v=1798438293&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/41c9f913-87d4-49d1-9eec-6c1267a277c5-L.png?v=1798608047&width=600"
   },
   {
    "kind": "preorder",
    "cluster": "hobby",
    "region": "SG",
-   "title": "Nendoroid Chaos Zero Nightmare - Rei",
+   "title": "Nendoroid Rei",
    "url": "https://figurecompare.com/figure/nendoroid-chaos-zero-nightmare-rei",
    "cents": 9000,
    "currency": "SGD",
    "store": "ToyCoin",
-   "image": "https://cdn.shopify.com/s/files/1/0318/2649/files/df847df0-8ff8-423e-af4f-eca8a9a41a52.jpg?v=1798438364&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/2467/9979/files/9a64c9db-2dc0-47f7-82b7-88fefd184749-L.png?v=1798608038&width=600"
   }
  ]
 }
