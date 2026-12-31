@@ -1,3 +1,4 @@
+import { hubRobots } from "@/lib/index-tiers";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -31,6 +32,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title: `${s.name} figures: Nendoroid, figma & POP UP PARADE prices`,
     description: `Compare prices on ${n} ${s.name} figures (Nendoroid, figma, POP UP PARADE) across real figure stores in the US, UK, Canada, Australia, New Zealand, Europe and Singapore.`,
     alternates: { canonical: `/series/${s.slug}` },
+    ...hubRobots(),
   };
 }
 

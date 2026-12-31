@@ -100,11 +100,12 @@ function Row({ name, sub, price, status, href, paid, highlight = false, plainBes
   const label = status === "out" ? "View" : checkout ? "Go to checkout" : price ? "Buy" : "Shop";
   return (
     <div
-      className={`flex items-center gap-3 rounded-xl border bg-card px-3 py-2.5 ${
+      className={`flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border bg-card px-3 py-2.5 sm:flex-nowrap ${
         highlight ? "border-pink shadow-sticker" : "border-line"
       } ${status === "out" ? "opacity-70" : ""} ${pin ? PIN_OUTLINE[pin] : highlight ? PIN_OUTLINE.cheapest : ""}`}
     >
-      <div className="min-w-0 flex-1">
+      {/* A phone gives the name its own line, the price and the button the next: side by side, long names and the stock chip broke. */}
+      <div className="min-w-0 basis-full sm:flex-1 sm:basis-0">
         <p className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-bold">
           <span className="min-w-0 max-w-full truncate">{name}</span>
           {best && <BestTag big hint={bestHint} />}
@@ -114,9 +115,9 @@ function Row({ name, sub, price, status, href, paid, highlight = false, plainBes
           {s && (
             <span className={`chip ${s.cls}`}>
               {status === "in" && checkedAt ? (
-                <>
+                <span>
                   In stock as of <LiveAgo iso={checkedAt} initial={ago(checkedAt)} />
-                </>
+                </span>
               ) : (
                 s.label
               )}
@@ -141,7 +142,7 @@ function Row({ name, sub, price, status, href, paid, highlight = false, plainBes
         paid={paid}
         event={event}
         title={checkout ? `Opens ${name}'s checkout with this item` : undefined}
-        className={`btn-pop min-h-11 shrink-0 px-3 py-2.5 text-sm ${status === "out" ? "bg-card text-ink" : highlight ? "bg-buy text-white" : "border border-line bg-card text-ink hover:border-soft"}`}
+        className={`btn-pop ml-auto min-h-11 shrink-0 sm:ml-0 px-3 py-2.5 text-sm ${status === "out" ? "bg-card text-ink" : highlight ? "bg-buy text-white" : "border border-line bg-card text-ink hover:border-soft"}`}
       >
         {label} <span aria-hidden>→</span>
       </OutLink>

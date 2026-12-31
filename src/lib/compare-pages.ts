@@ -4,7 +4,7 @@
 // volumes or testimonials; the "Popular now" rows are the site's own
 // most-viewed/most-stocked ranking, never a search-volume claim (lib/home-demand.ts).
 import { LINE_BY_KEY, REGIONS, type LineKey, type RegionCode } from "@/site";
-import { bestIn, dealsIn, figuresOfLine, getFigures, storeName } from "./data";
+import { bestIn, dealsIn, figuresOfLine, getFigures } from "./data";
 import { money } from "./format";
 import { rankFigures } from "./home-demand";
 import type { Figure } from "./types";
@@ -82,7 +82,7 @@ export interface CompareStats {
   /** Regions with at least one in-stock figure, in REGIONS order. */
   regions: RegionCode[];
   /** Cheapest in-stock figure in the US, for the FAQ. */
-  cheapestUS: { figure: Figure; price: number; store: string } | null;
+  cheapestUS: { figure: Figure; price: number } | null;
 }
 
 const inStock = (f: Figure, region: RegionCode) => (f.offers[region] ?? []).some((o) => o.st === "in");
@@ -100,7 +100,7 @@ export function compareStats(figures: Figure[]): CompareStats {
     const open = (f.offers.US ?? []).filter((o) => o.st === "in");
     if (!open.length) continue;
     const low = open.reduce((a, b) => (b.p < a.p ? b : a));
-    if (!cheapestUS || low.p < cheapestUS.price) cheapestUS = { figure: f, price: low.p, store: low.s };
+    if (!cheapestUS || low.p < cheapestUS.price) cheapestUS = { figure: f, price: low.p };
   }
   return { total: figures.length, stores: stores.size, inStockByRegion, regions: REGIONS.map((r) => r.code).filter((c) => inStockByRegion[c]), cheapestUS };
 }
@@ -154,7 +154,7 @@ export function loadComparePage(slug: string): ComparePageData {
       ? ([
           [
             `What is the cheapest ${def.singular} in stock today?`,
-            `In the US, the cheapest in-stock ${def.singular} at the latest price check is ${stats.cheapestUS.figure.name} from ${money(stats.cheapestUS.price, "US")} at ${storeName(stats.cheapestUS.store)}. Prices change with each weekly price check.`,
+            `In the US, the cheapest in-stock ${def.singular} at the latest price check is ${stats.cheapestUS.figure.name} from ${money(stats.cheapestUS.price, "US")}. Its page lists every store's price. Prices change with each weekly price check.`,
           ],
         ] as [string, string][])
       : []),

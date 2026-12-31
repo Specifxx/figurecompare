@@ -134,10 +134,10 @@ test("eBay strips on every page but the legal ones, labelled and sponsored (owne
   assert.ok(!fs.readFileSync("src/app/not-found.tsx", "utf8").includes("<EbayStrip"), "the root not-found rides in every page's payload: no strip there");
 });
 
-test("eBay sits beside every buy button and first in every price list (owner, 2026-10-28)", async () => {
+test("eBay sits above the prices and first in every price list (owner, 2026-10-28)", async () => {
   const fs = await import("node:fs");
   const page = fs.readFileSync("src/app/figure/[slug]/page.tsx", "utf8");
-  assert.ok(page.includes('placement="hero_ebay"'), "the hero carries an eBay button");
+  assert.ok(page.indexOf("<EbayBlock") > 0 && page.indexOf("<EbayBlock") < page.indexOf("<PriceTable"), "eBay comes before the prices (owner, 2026-12-30)");
   assert.ok(!page.includes('placement="buybar_ebay"'), "the phone buy bar is one line, one button (owner, 2026-12-22)");
   const table = fs.readFileSync("src/components/PriceTable.tsx", "utf8");
   assert.ok(table.indexOf('source: "ebay"') < table.indexOf("offers.map"), "the eBay row comes before the stores");

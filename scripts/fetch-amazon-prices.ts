@@ -4,7 +4,7 @@
 // written to data/amazon-live/<REGION>.json (git-ignored). Amazon's licence lets a price be kept
 // for 24 hours and shown with its time, so prices are fetched by each build and never committed; the
 // product page shows one only while under 24 hours old (lib/amazon-live.ts). Products with the most stores
-// first, lib/amazon-share.ts calls a region (owner, 2026-12-09: Funko Pop and Pop Mart, US only, 30 calls = 300 products; AMAZON_BUILD_CALLS may only lower it).
+// first, lib/amazon-share.ts calls a region (owner, 2026-12-29: Funko Pop and Pop Mart, US only, 15 calls = 150 products; AMAZON_BUILD_CALLS may only lower it).
 // A price far from the region's store median (under 60% or over 160%) is dropped: a different pack size or
 // a marketplace seller's fantasy. Without credentials, or on any error, it writes nothing and never fails
 // the build; a store whose account has no API access yet (403) is skipped and the next region still runs.

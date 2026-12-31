@@ -10,7 +10,7 @@ export function shareTexts(f: Figure): Partial<Record<RegionCode, string>> {
   const out: Partial<Record<RegionCode, string>> = {};
   for (const r of REGIONS) {
     const gap = priceGap((f.offers[r.code] ?? []).filter((o) => o.st !== "out").map((o) => ({ priceCents: o.p, storeName: storeName(o.s) })));
-    if (gap) out[r.code] = `${f.name}: ${money(gap.low.priceCents, r.code)} at ${gap.low.storeName}, up to ${money(gap.high.priceCents, r.code)} elsewhere (${gap.pct}% less). Compared on ${SITE.name}`;
+    if (gap) out[r.code] = `${f.name}: ${money(gap.low.priceCents, r.code)} to ${money(gap.high.priceCents, r.code)} at ${gap.sellers} stores (${gap.pct}% less). Compared on ${SITE.name}`;
   }
   return out;
 }

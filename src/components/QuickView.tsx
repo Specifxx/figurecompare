@@ -12,6 +12,7 @@ import { LINE_BY_KEY, REGIONS, type LineKey, type RegionCode } from "@/site";
 import { PriceRows, type RowsData } from "./PriceRows";
 import { FigureImage } from "./FigureImage";
 import { PriceHistory } from "./Sparkline";
+import type { WeekOfHistory } from "@/lib/history-week";
 import { ShareButton } from "./ShareButton";
 import { OutLink } from "./OutLink";
 import { money } from "@/lib/format";
@@ -38,7 +39,7 @@ interface Data {
   /** the tagged eBay search per region */
   search?: Partial<Record<RegionCode, string | null>>;
   /** the lowest orderable price per region, [day number, price], for the small chart */
-  history?: { today: number; series: Partial<Record<RegionCode, [number, number][]>> };
+  history?: { today: number; series: Partial<Record<RegionCode, WeekOfHistory>> };
   /** the Japan table per region, converted into that region's currency */
   japan: Partial<Record<RegionCode, { note: string; rows: RowsData }>> | null;
   name: string;
@@ -165,7 +166,7 @@ export function QuickView() {
     <div className="fixed inset-0 z-50 flex items-end justify-center sm:items-center sm:p-6" role="dialog" aria-modal="true" aria-label={name}>
       <button type="button" aria-label="Close" tabIndex={-1} className="qv-backdrop absolute inset-0 bg-ink/40 backdrop-blur-[2px]" onClick={close} />
       <div className="qv-panel relative flex max-h-[92vh] w-full max-w-5xl flex-col overflow-hidden rounded-t-2xl border border-line bg-card shadow-2xl sm:rounded-2xl">
-        {/* The owner's sketch (2026-12-28): photo, name and cheapest price on the left; eBay, the price history, then the price rows on
+        {/* The owner's sketch (2026-12-28): photo, name and lowest price on the left; eBay, the price history, then the price rows on
             the right. A phone stacks them in that order, with a small photo beside the name. */}
         <button ref={closeRef} type="button" onClick={close} aria-label="Close" className="absolute right-2 top-2 z-10 grid h-11 w-11 place-items-center rounded-full bg-card/90 text-soft hover:bg-lilac-pale hover:text-ink">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
@@ -193,9 +194,9 @@ export function QuickView() {
             {got && REGIONS.filter((r) => r.code !== "JP").map((r) => (
               <div key={r.code} className={`rp rp-${r.code}`}>
                 <EbayBlock tile={got.tiles?.[r.code]} search={got.search?.[r.code]} region={r.code} jan={got.jan ?? head.slug} />
-                {(got.history?.series[r.code]?.length ?? 0) > 1 && (
+                {(got.history?.series[r.code]?.recorded ?? 0) > 1 && (
                   <div className="mb-5">
-                    <PriceHistory series={got.history!.series[r.code]} region={r.code} today={got.history!.today} compact />
+                    <PriceHistory history={got.history!.series[r.code]} slug={head.slug} region={r.code} today={got.history!.today} compact />
                   </div>
                 )}
               </div>
@@ -238,29 +239,29 @@ export function QuickView() {
   );
 }
 
-/** The cheapest price beside the name: the row the table below marks as the cheapest, at the price that row leads with. */
+/** "From $X" beside the name, no store named (owner, 2026-12-30): the row the table below marks as the cheapest, at the price that row leads with. */
 function CheapestLine({ rows }: { rows?: RowsData | null }) {
   const best = rows && [...rows.pinned, ...rows.stores].find((r) => r.status !== "out" && (r.highlight || r.plainBest));
   const price = best?.price;
   if (!price) return null;
   return (
     <p className="mt-1 flex flex-wrap items-baseline gap-x-2">
-      <span className="text-xs text-soft">Cheapest price</span>
+      <span className="text-xs text-soft">From</span>
       <span className="text-xl font-extrabold leading-7 tabular-nums text-ink">{price}</span>
-      <span className="text-sm font-semibold text-ink">{best.name}</span>
     </p>
   );
 }
 
 /** eBay, the first thing on the right (owner, 2026-12-28): the day's stored listing with its photo and delivered price, and the tagged
  *  search. With no listing it is one slim search row and claims no price. Labelled Ad. */
-function EbayBlock({ tile, search, region, jan }: { tile?: EbayTile | null; search?: string | null; region: RegionCode; jan: string }) {
+export function EbayBlock({ tile, search, region, jan, page = false }: { tile?: EbayTile | null; search?: string | null; region: RegionCode; jan: string; /** on the product page: its own placement, and no room kept for the close button */ page?: boolean }) {
+  const Title = page ? "h2" : "h3";
   if (!tile && !search) return null;
-  const event = { source: "ebay", region, placement: "quickview_tile", jan };
+  const event = { source: "ebay", region, placement: page ? "item_ebay" : "quickview_tile", jan };
   return (
     <section className="mb-5" data-ad="" aria-label="Ad: eBay">
-      <div className="flex min-h-9 items-center gap-2 lg:pr-12">
-        <h3 className="text-base font-bold">eBay</h3>
+      <div className={`flex min-h-9 items-center gap-2 ${page ? "" : "lg:pr-12"}`}>
+        <Title className="text-base font-bold">eBay</Title>
         <span className="text-xs text-soft">{tile ? "Ad · live listing" : "Ad"}</span>
         {tile && search && (
           <OutLink href={search} paid event={event} className="ml-auto inline-flex min-h-9 items-center whitespace-nowrap text-sm font-semibold text-ink underline underline-offset-2">

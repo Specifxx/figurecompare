@@ -119,6 +119,7 @@ export function SearchBox({ big = false, autoFocus = false, full = false }: { bi
             setQ(e.target.value);
             setActive(-1);
             setOpen(true);
+            if (!rows) loadIndex().then(setRows);
           }}
           onKeyDown={(e) => {
             if (e.key === "ArrowDown") setActive((a) => Math.min(a + 1, results.length - 1));

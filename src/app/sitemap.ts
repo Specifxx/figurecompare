@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { LINES, SITE } from "@/site";
 import { getFigures, getHistory, getMeta, getPageState } from "@/lib/data";
-import { figureLastmod, sitemapFigures } from "@/lib/index-tiers";
+import { figureLastmod, GOOGLE_FIGURES, HUBS_FOR_GOOGLE, sitemapFigures } from "@/lib/index-tiers";
 import { figuresOfSeries, liveSeries } from "@/lib/series";
 import { figuresOfCharacter, liveCharacters } from "@/lib/characters";
 import type { Figure } from "@/lib/types";
@@ -9,6 +9,7 @@ import { POSTS } from "@/content/blog";
 import { withoutOffSeasonSales } from "@/lib/sale-seasons";
 import { offeredToGoogle } from "@/lib/sitemap-rules";
 
+// THE SHORT LIST since 2026-12-31 (owner: "less is more"; GOOGLE_FIGURES in lib/index-tiers.ts): 150 figures, no series or character pages.
 // A lean core (SEO audit 2026-11-07, src/lib/index-tiers.ts sitemapFigures): hubs, series, guides and
 // the SITEMAP_FIGURES core figures. Every other figure and line page 2+ stays live, indexable and linked;
 // it just isn't advertised. Sold-out figures stay reachable but noindex.
@@ -34,10 +35,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u("/compare-pop-mart-prices", 0.8),
     u("/compare-labubu-prices", 0.7),
     u("/series", 0.8),
-    ...liveSeries().map((s) => u(`/series/${s.slug}`, 0.8, newest(figuresOfSeries(s.slug)))),
+    ...(HUBS_FOR_GOOGLE ? liveSeries() : []).map((s) => u(`/series/${s.slug}`, 0.8, newest(figuresOfSeries(s.slug)))),
     // Character hubs (src/content/characters.ts): only characters with CHARACTER_MIN+ figures have a page.
     u("/characters", 0.7),
-    ...liveCharacters().map((c) => u(`/character/${c.slug}`, 0.7, newest(figuresOfCharacter(c.slug)))),
+    ...(HUBS_FOR_GOOGLE ? liveCharacters() : []).map((c) => u(`/character/${c.slug}`, 0.7, newest(figuresOfCharacter(c.slug)))),
     u("/deals", 0.8),
     u("/black-friday", 0.8),
     u("/cyber-monday", 0.8),
@@ -55,6 +56,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     fixed("/contact", 0.2),
     fixed("/how-we-pick-stores", 0.3),
     fixed("/list-your-store", 0.3),
-    ...sitemapFigures(getFigures(), getPageState()?.core).map((f) => u(`/figure/${f.slug}`, 0.7, figureDay(f))),
+    ...sitemapFigures(getFigures(), getPageState()?.core).slice(0, GOOGLE_FIGURES).map((f) => u(`/figure/${f.slug}`, 0.7, figureDay(f))),
   ].filter((e) => offeredToGoogle(new URL(e.url).pathname, today)).map(({ lastModified, ...rest }) => (lastModified ? { ...rest, lastModified } : rest));
 }

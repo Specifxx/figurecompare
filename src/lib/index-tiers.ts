@@ -58,6 +58,19 @@ export function sitemapFigures(all: Figure[], core?: readonly string[] | null): 
   return ranked(all).slice(0, SITEMAP_FIGURES);
 }
 
+/**
+ * LESS IS MORE (owner, 2026-12-31: "lets cut down on stuff to make our SEO better - less is more"; DECISIONS.md). Google was asked to read 500
+ * figures, 51 character and 19 series pages, and showed two pages in 28 days. It is asked to read the first GOOGLE_FIGURES of the kept core
+ * (which holds its order, so a page does not flip in and out), plus every figure search already finds. The rest of the core, the character pages
+ * and the series pages say noindex to Google by name only (NOT_FOR_GOOGLE): they stay live, linked and open to Bing, ChatGPT and the others.
+ * To undo it: GOOGLE_FIGURES = SITEMAP_FIGURES and HUBS_FOR_GOOGLE = true.
+ */
+export const GOOGLE_FIGURES = 150;
+export const HUBS_FOR_GOOGLE: boolean = false;
+export const NOT_FOR_GOOGLE = { index: true, follow: true, googleBot: { index: false, follow: true } };
+/** A character or series page's robots tag, to be spread into its metadata. */
+export const hubRobots = () => (HUBS_FOR_GOOGLE ? {} : { robots: NOT_FOR_GOOGLE });
+
 /** The day a figure's page last changed in a way a buyer would notice: the newest change of its lowest orderable price
  *  in any region (history.json records a point only when that price changes), else the day we first saw it. Never later
  *  than `cap` (the import's own day). The sitemap's lastmod: stamping every URL with today's date told Google nothing. */

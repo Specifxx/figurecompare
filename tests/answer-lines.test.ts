@@ -11,7 +11,7 @@ const figure = (name: string, us: Offer[]): Figure => ({ jan: "0", slug: "x", na
 
 test("the line says the figure, the country, the day, the price and the store", () => {
   const f = figure("Funko Pop! One Piece - Luffy Gear Five", [offer("store-b", 1399), offer("store-a", 1299)]);
-  assert.equal(wantedLine([f], "US", DAY), "Cheapest Funko Pop! One Piece - Luffy Gear Five in the US on 22 December 2026: US$12.99 at store-a.");
+  assert.equal(wantedLine([f], "US", DAY), "Cheapest Funko Pop! One Piece - Luffy Gear Five in the US on 22 December 2026: US$12.99.");
   assert.equal(wantedLine([f], "US", undefined), null, "no day, no line");
   assert.equal(wantedLine([f], "UK", DAY), null, "not sold there");
 });
@@ -30,7 +30,7 @@ test("the most wanted figure a second store backs up is the one named", () => {
 test("the pre-order page's line is a pre-order's, and says so", () => {
   const inStock = figure("In stock already", [offer("a", 1000), offer("b", 1100)]);
   const open = figure("Nendoroid Frieren", [offer("a", 5999, "pre"), offer("b", 6499, "pre")]);
-  assert.equal(preorderLine([inStock, open], "US", DAY), "Cheapest pre-order for Nendoroid Frieren in the US on 22 December 2026: US$59.99 at a.");
+  assert.equal(preorderLine([inStock, open], "US", DAY), "Cheapest pre-order for Nendoroid Frieren in the US on 22 December 2026: US$59.99.");
   assert.equal(preorderLine([inStock], "US", DAY), null);
 });
 
@@ -41,7 +41,7 @@ test("a sale page opens with two deals and how far each is under the dearest sto
   const lone = figure("Backed by nobody", [offer("a", 2000), offer("b", 9000)]);
   assert.equal(
     dealsLine([lone, a, b, c], "US", DAY),
-    "Top deals in the US on 22 December 2026: figma Link, US$79.00 at a, 28% under the dearest store; Nendoroid Zuko, US$60.00 at a, 40% under the dearest store.",
+    "Top deals in the US on 22 December 2026: figma Link, US$79.00, 28% under the dearest store; Nendoroid Zuko, US$60.00, 40% under the dearest store.",
   );
   assert.match(dealsLine([a], "US", DAY) ?? "", /^Top deal in the US/);
   assert.equal(dealsLine([lone], "US", DAY), null);

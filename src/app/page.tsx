@@ -1,3 +1,4 @@
+import { DayBar } from "@/components/plans/DayBar";
 import { ChristmasGuide } from "@/components/ChristmasGuide";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -16,6 +17,8 @@ import { LineArt } from "@/components/list/LineArt";
 import { Section } from "@/components/Section";
 import { ACTIVE_REGIONS } from "@/lib/regions";
 import { EbayStrip, SITE_QUERIES } from "@/components/EbayStrip";
+import { HomeStory, heroTries } from "@/components/home/HomeStory";
+import { SearchTries } from "@/components/home/SearchTries";
 import { Hero, HeroHand, WaysIn } from "@/components/home/Hero";
 import { JsonLd, faqLd, siteLd } from "@/lib/seo";
 import { POSTS } from "@/content/blog";
@@ -83,6 +86,7 @@ export default function Home() {
         </p>
         <div className="hero-search">
           <SearchBox big />
+          <SearchTries words={heroTries()} />
         </div>
         <div className="hidden sm:block"><RegionChips className="hero-markets" /></div>
         <div className="hero-meta max-sm:!hidden">
@@ -94,6 +98,8 @@ export default function Home() {
       </Hero>
 
       <div className="home-flow mx-auto max-w-6xl px-4">
+      {/* A free day of Premium for coming back (owner, 2026-12-30; components/plans/DayBar.tsx): one slim row, as tall in every state. */}
+      <DayBar place="home" className="pl-daily-home pl-daily-gap" />
         {/* The line tiles from sm up (2026-11-19): on a phone the chip row under the header names the same lines. */}
         <section className="mt-10 hidden gap-4 sm:grid sm:grid-cols-3 lg:grid-cols-5">
           {LINES.map((l) => (
@@ -164,6 +170,10 @@ export default function Home() {
         {/* The eBay strip sits under the figure shelves, never above them (2026-11-19: on a phone it was the first thing after
             the hero, an ad above the page's own content). */}
         <EbayStrip className="mt-10" placement="home" queries={SITE_QUERIES} figures={featuredPopular(30)} title="Collectibles on eBay" />
+
+        {/* What the site does, shown while the page scrolls: after the ads, the prices and the guides, which stay the page's
+            main focus (owner, 2026-12-29). */}
+        <HomeStory wanted={wanted} className="mt-14" />
 
         {/* "How it works", the browse links and the guide cards from sm up (2026-11-19): on a phone the menu and footer reach
             the same pages without three more screens. */}

@@ -28,6 +28,8 @@ stores in the US, UK, Canada, Australia, New Zealand, Europe and Singapore. A Co
   while indexable, and the series hubs that have a page, kept down to `SERIES_KEEP` figures); lastmod is the day a page's
   price last changed, a post's date, or left out, never "today" for everything (`lib/index-tiers.ts`,
   `tests/sitemap-churn.test.ts`).
+- **Google reads a short list (owner, 2026-12-31: "less is more"):** 150 core figures (`GOOGLE_FIGURES`, `lib/index-tiers.ts`), figures search finds, the lines, lists
+  and guides. Other core figures, series and character pages say noindex to Google by name only; other engines keep them. `tests/google-core.test.ts`.
 - The visitor's region is chosen in the browser (time zone, then their own pick in localStorage) by the script in
   `src/app/layout.tsx`; every region's prices are in the HTML and CSS shows one (`.rp-XX` in `globals.css`).
 
@@ -94,7 +96,7 @@ Previews build only with `[preview]`, when the owner asks. `claude/*` branches n
   2026-10-29): never raise `EBAY_DAILY_CAP` (default 2,500) without the owner. The day is split by
   `EBAY_REGION_SHARE` (owner, 2026-11-10: US 50%, CA 16%, EU 14%, AU 10%, UK 10%), the US searched first; a share a
   region cannot use goes to the rest. Keep the US at least half.
-- Amazon's API share (owner, 2026-12-09): Funko Pop and Pop Mart only, US only, 450 searchItems a weekly import and 30 getItems a
+- Amazon's API share (owner, 2026-12-29, by buy clicks): Funko Pop and Pop Mart only, US only, 10 searchItems an import and 15 getItems a
   build (`lib/amazon-share.ts`; variables can only lower it). Every other line stays at 0.
 - Amazon's own price on the Amazon row (owner, 2026-11-05; ASINs 2026-11-06): the Creators API's getItems takes
   ASINs only, so `scripts/amazon-asins.ts` (daily import) finds each product's ASIN with searchItems (the JAN,
@@ -117,6 +119,8 @@ Previews build only with `[preview]`, when the owner asks. `claude/*` branches n
 - **The quick view's order (owner, 2026-12-28: the listings "should be at the very, very top"):** photo, name and cheapest price on the left;
   on the right eBay (`EbayBlock`: the stored listing, else a slim tagged search), the small price history, then the price rows, then Share.
   `tests/quickview-order.test.ts`.
+- **Item pages the same (owner, 2026-12-30):** left photo and name, the alert, facts; right eBay, price history, the price rows. No best-price box.
+  `tests/item-page-order.test.ts`.
 
 ## Design
 
@@ -154,6 +158,19 @@ the owner. When you add a scheduled job, an external API or anything with a limi
   A site never lists, tiles, searches or links a site on the other side (`sameSide` in `lib/family-network.ts`, the same file in every
   repo). A page carries at most ONE link to another site of ours, in the footer, to `/our-sites` (brand names, one URL each).
   A contextual link from a guide to another game is allowed when it is natural; a block repeated on every page is not.
+
+## Price history is a Premium feature (owner, 2026-12-30)
+
+Everyone sees 1D and 7D, 7D first; 30D, 3M and All are locked and a press opens a quiet Premium line in place, never by itself
+(`lib/history-access.ts`, `components/HistoryRanges.tsx`). Never send more than the free week in a page or the quick view's data. A paid
+range draws the shops' own prices only, never eBay's or Amazon's. `tests/history-access.test.ts`.
+
+## No best-price spotlight (owner, 2026-12-30)
+
+"We should not have like an area ... spotlighting the best price, like buy from, like cheapest at this site ... It should be like a non-biased price row where
+you have all the price rows, and we still just have eBay and TCG Play at the very top." No box, sticky bar, button, tile, sentence, title or link picture
+names ONE store as the cheapest or the place to buy. Say "From $X · N stores" and link to the rows. Only the rows name stores, with their small tag; a list
+of deals on several products may name each row's store. `tests/no-price-spotlight.test.ts`.
 
 ## Checks
 

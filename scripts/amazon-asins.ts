@@ -7,7 +7,7 @@
  * stores in the region go first. Found ASINs and misses go in data/amazon/asins-<REGION>.json; a miss is
  * retried after 30 days. Without credentials it does nothing; a refusal (that store's account has no API
  * access yet: 10 qualifying sales in 30 days) ends that region quietly and the next one still runs.
- *   npx tsx scripts/amazon-asins.ts            lib/amazon-share.ts: Funko Pop and Pop Mart, US only, 450 calls a run (owner, 2026-12-09); AMAZON_SEARCH_BUDGET may only lower it
+ *   npx tsx scripts/amazon-asins.ts            lib/amazon-share.ts: Funko Pop and Pop Mart, US only, 10 calls a run (owner, 2026-12-29); AMAZON_SEARCH_BUDGET may only lower it
  */
 import fs from "node:fs";
 import path from "node:path";
