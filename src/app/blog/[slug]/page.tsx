@@ -12,6 +12,7 @@ import { getFigures, getMeta } from "@/lib/data";
 import { money, niceDate } from "@/lib/format";
 import { Crumbs, JsonLd } from "@/lib/seo";
 import { marketStats } from "@/lib/blog-stats";
+import { PreorderBody } from "./PreorderBody";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => POSTS.map((p) => ({ slug: p.slug }));
@@ -319,7 +320,7 @@ function BlackFridayBody({ s, meta, m }: { s: ReturnType<typeof marketStats>; me
         <p>
           In our view the week&rsquo;s real savings are on older in-stock figures that stores want to clear before the new year, and on POP UP PARADE, where more stores compete.
           New Nendoroids and figma rarely drop much in the first months after release. If a figure you want is already at a good price today, waiting can cost more than it saves:
-          popular figures sell out in December. Otherwise, set a price alert on its page and we will email you when it drops.
+          popular figures sell out in December (we checked <Link prefetch={false} href="/blog/nendoroid-pre-order-or-wait">what waiting for a Nendoroid costs</Link>). Otherwise, set a price alert on its page and we will email you when it drops.
         </p>
         <p>
           Data as of {meta ? niceDate(meta.updatedAt) : "today"}: {fmt(s.total)} figures across {s.stores} stores, matched by barcode, in each store&rsquo;s own currency and before delivery.
@@ -361,7 +362,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
       </p>
       {/* The post's picture: real figure photos from today's stores (lib/blog-photos.ts, owner 2026-12-18), never a drawn cover. */}
       <PostThumb slug={p.slug} title={p.title} className="guide-photo mb-6" lazy={false} />
-      {p.slug === "anime-figure-black-friday-2026" ? <BlackFridayBody s={s} meta={meta} m={m} /> : p.slug === "how-to-spot-bootleg-nendoroids" ? <BootlegBody s={s} meta={meta} m={m} /> : <MarketBody s={s} meta={meta} us={us} line={line} m={m} />}
+      {p.slug === "nendoroid-pre-order-or-wait" ? <PreorderBody /> : p.slug === "anime-figure-black-friday-2026" ? <BlackFridayBody s={s} meta={meta} m={m} /> : p.slug === "how-to-spot-bootleg-nendoroids" ? <BootlegBody s={s} meta={meta} m={m} /> : <MarketBody s={s} meta={meta} us={us} line={line} m={m} />}
       <EbayStrip className="mt-10" placement="blog_post" queries={SITE_QUERIES} />
       <p className="mt-6 text-sm text-soft">
         <Link prefetch={false} href="/blog" className="font-semibold text-pink-deep hover:underline">More posts</Link> · Data as of {meta ? niceDate(meta.updatedAt) : "today"} from {s.stores} stores.

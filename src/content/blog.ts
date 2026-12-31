@@ -8,10 +8,16 @@ export interface Post {
   /** The real publication date (YYYY-MM-DD), never a backdate. */
   date: string;
   /** The old drawn cover (public/blog/<slug>.jpg). No longer shown since 2026-12-20: a post's picture is real figure photos (lib/blog-photos.ts). */
-  image: { src: string; alt: string };
+  image?: { src: string; alt: string };
 }
 
 export const POSTS: Post[] = [
+  {
+    slug: "nendoroid-pre-order-or-wait",
+    title: "Should you pre-order a Nendoroid or wait? We compared 1,633",
+    description: "Old Nendoroids cost about the same as new ones at US stores, but far fewer are left. When to pre-order, when to wait, and which 2027 figures are open now.",
+    date: "2026-12-29",
+  },
   {
     slug: "anime-figure-black-friday-2026",
     title: "Anime figure Black Friday 2026: the prices to beat, and five checks before you pay",
