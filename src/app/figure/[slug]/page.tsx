@@ -1,9 +1,10 @@
+import { NOT_FOR_GOOGLE } from "@/lib/index-tiers";
 import { barcodeLabel } from "@/lib/jan";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LINE_BY_KEY, REGIONS, SITE, type RegionCode } from "@/site";
-import { bestIn, figuresOfLine, getEbay, getFigure, figureIndexed, getFigures, getHistory, regionsOf, storeCount, storeName, getFx, getMeta } from "@/lib/data";
+import { bestIn, figuresOfLine, getEbay, getFigure, figureForGoogle, figureIndexed, getFigures, getHistory, regionsOf, storeCount, storeName, getFx, getMeta } from "@/lib/data";
 import { dayNumber, lowestOrderable } from "@/lib/history";
 import { decimal, money, niceDate } from "@/lib/format";
 import { ebayAffiliateUrl, ebaySearchUrl, subId } from "@/lib/affiliate";
@@ -46,7 +47,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title,
     description,
     alternates: { canonical: `/figure/${f.slug}` },
-    robots: figureIndexed(f) ? undefined : { index: false, follow: true },
+    ...(!figureIndexed(f) ? { robots: { index: false, follow: true } } : figureForGoogle(f) ? {} : { robots: NOT_FOR_GOOGLE }),
     openGraph: { title, description, url: `/figure/${f.slug}`, images: f.img ? [{ url: f.img }] : undefined },
   };
 }

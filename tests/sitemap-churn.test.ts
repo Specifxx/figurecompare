@@ -66,5 +66,5 @@ test("only the core and pages search finds ask to be indexed (2026-11-19, core-u
   assert.equal(asksToBeIndexed(fig("2", 3), core, demand), true, "found in search");
   assert.equal(asksToBeIndexed(fig("3", 3), core, demand), false, "indexable but neither: noindex, follow");
   assert.equal(asksToBeIndexed(fig("1", 3, "out"), core, demand), false, "sold out everywhere");
-  assert.match(readFileSync("src/app/figure/[slug]/page.tsx", "utf8"), /robots: figureIndexed\(f\) \? undefined : \{ index: false, follow: true \}/);
+  assert.match(readFileSync("src/app/figure/[slug]/page.tsx", "utf8"), /!figureIndexed\(f\) \? \{ robots: \{ index: false, follow: true \} \} : figureForGoogle\(f\) \? \{\} : \{ robots: NOT_FOR_GOOGLE \}/);
 });
