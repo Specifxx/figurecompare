@@ -2128,3 +2128,13 @@ changing anything (2026-12-29) and then went straight to the last. That rule is 
 - Checked at 500 to 5,000 pixels a second, with thumb flicks on a slowed phone and with a wheel: every step shows up to about 1,500 a second and
   on repeated flicks. A single sweep of three or more screens a second can carry the stage off the screen before its last step.
   `tests/price-story.test.ts`.
+
+## 2026-12-31 · Google reads a short list; every other engine keeps every page (owner: "less is more")
+
+- Bill: "lets cut down on stuff to make our SEO better - less is more". We listed 596 addresses; Google showed two of them in 28 days, and in 90 days none
+  of the 19 series pages and five of the 51 character pages.
+- Google is asked to read the first 150 figures of the kept core (`GOOGLE_FIGURES`, `lib/index-tiers.ts`), every figure search already finds, the line
+  pages, lists and guides. The other core figures, the series and the character pages say noindex to Google by name only.
+- They stay live, linked and open to Bing and the others; IndexNow now sends the series and character pages too.
+- The core keeps its order from day to day, so a page does not flip in and out. To undo: `GOOGLE_FIGURES = SITEMAP_FIGURES`, `HUBS_FOR_GOOGLE = true`.
+  `tests/google-core.test.ts`.

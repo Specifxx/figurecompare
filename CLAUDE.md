@@ -28,6 +28,8 @@ stores in the US, UK, Canada, Australia, New Zealand, Europe and Singapore. A Co
   while indexable, and the series hubs that have a page, kept down to `SERIES_KEEP` figures); lastmod is the day a page's
   price last changed, a post's date, or left out, never "today" for everything (`lib/index-tiers.ts`,
   `tests/sitemap-churn.test.ts`).
+- **Google reads a short list (owner, 2026-12-31: "less is more"):** 150 core figures (`GOOGLE_FIGURES`, `lib/index-tiers.ts`), figures search finds, the lines, lists
+  and guides. Other core figures, series and character pages say noindex to Google by name only; other engines keep them. `tests/google-core.test.ts`.
 - The visitor's region is chosen in the browser (time zone, then their own pick in localStorage) by the script in
   `src/app/layout.tsx`; every region's prices are in the HTML and CSS shows one (`.rp-XX` in `globals.css`).
 

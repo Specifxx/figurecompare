@@ -4,6 +4,8 @@
 import { LINES, SITE } from "@/site";
 import { getFigures } from "@/lib/data";
 import { isIndexable } from "@/lib/index-tiers";
+import { liveCharacters } from "@/lib/characters";
+import { liveSeries } from "@/lib/series";
 import { POSTS } from "@/content/blog";
 
 async function main() {
@@ -14,7 +16,9 @@ async function main() {
   const hubs = ["", "/deals", "/black-friday", "/cyber-monday", "/boxing-day", "/january-sales", "/lunar-new-year", "/valentines-day", "/preorders", "/new", ...LINES.map((l) => `/${l.key}`)].map((p) => `${site}${p}`);
   const fresh = getFigures().filter((f) => f.first >= week && isIndexable(f)).map((f) => `${site}/figure/${f.slug}`);
   const posts = ["/blog", ...POSTS.map((p) => `/blog/${p.slug}`)].map((p) => `${site}${p}`);
-  const urls = [...new Set([...hubs, ...posts, ...fresh])].slice(0, 1000);
+  // The series and character pages Google is no longer asked to read (lib/index-tiers.ts, 2026-12-31) are still sent to the others.
+  const groups = [...liveSeries().map((s) => `/series/${s.slug}`), ...liveCharacters().map((c) => `/character/${c.slug}`)].map((p) => `${site}${p}`);
+  const urls = [...new Set([...hubs, ...posts, ...groups, ...fresh])].slice(0, 1000);
   const res = await fetch("https://api.indexnow.org/indexnow", {
     method: "POST",
     headers: { "Content-Type": "application/json" },

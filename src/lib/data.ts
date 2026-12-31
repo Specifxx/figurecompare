@@ -9,7 +9,7 @@ import { ebayRowShown } from "./ebay";
 import { lowestOrderable } from "./history";
 import type { EbayData, Figure, History, Meta, Offer } from "./types";
 import type { Fx } from "./fx";
-import { asksToBeIndexed, sitemapFigures } from "./index-tiers";
+import { GOOGLE_FIGURES, asksToBeIndexed, sitemapFigures } from "./index-tiers";
 import { HYPE_SEEDS } from "@/content/hype-seed";
 import { hypeScores, isHotScore, type HypeFile, type HypeScore } from "./hype-score";
 
@@ -247,11 +247,21 @@ export function featuredPopular(limit = 30): Figure[] {
 
 // The figure pages that ask to be indexed (lib/index-tiers.ts asksToBeIndexed): the sitemap's core plus the slugs Search
 // Console shows people finding, which the daily import writes to search-demand.json.
-let indexCore: { core: Set<string>; demand: Set<string> } | null = null;
-export function figureIndexed(f: Figure): boolean {
+let indexCore: { core: Set<string>; google: Set<string>; demand: Set<string> } | null = null;
+function indexSets() {
   if (!indexCore) {
     const demand = load<string[]>("search-demand.json", []);
-    indexCore = { core: new Set(sitemapFigures(getFigures(), getPageState()?.core).map((x) => x.jan)), demand: new Set(Array.isArray(demand) ? demand : []) };
+    const core = sitemapFigures(getFigures(), getPageState()?.core).map((x) => x.jan);
+    indexCore = { core: new Set(core), google: new Set(core.slice(0, GOOGLE_FIGURES)), demand: new Set(Array.isArray(demand) ? demand : []) };
   }
-  return asksToBeIndexed(f, indexCore.core, indexCore.demand);
+  return indexCore;
+}
+export function figureIndexed(f: Figure): boolean {
+  const { core, demand } = indexSets();
+  return asksToBeIndexed(f, core, demand);
+}
+/** Of those, the ones Google is asked to read (GOOGLE_FIGURES, lib/index-tiers.ts, 2026-12-31). */
+export function figureForGoogle(f: Figure): boolean {
+  const { google, demand } = indexSets();
+  return asksToBeIndexed(f, google, demand);
 }
