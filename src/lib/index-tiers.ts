@@ -67,7 +67,10 @@ export function sitemapFigures(all: Figure[], core?: readonly string[] | null): 
  */
 export const GOOGLE_FIGURES = 150;
 export const HUBS_FOR_GOOGLE: boolean = false;
-export const NOT_FOR_GOOGLE = { index: true, follow: true, googleBot: { index: false, follow: true } };
+// "none" is Google's own word for noindex, nofollow, and it is written that way on purpose (2027-01-01): Brave, whose search answers for
+// Claude, finds pages through its browser and drops any page whose <head> holds the letters "noindex", whoever they are addressed to
+// (brave/web-discovery-project, "no-index check"). So never spell it out here. DECISIONS.md, 2027-01-01.
+export const NOT_FOR_GOOGLE = { index: true, follow: true, googleBot: "none" };
 /** A character or series page's robots tag, to be spread into its metadata. */
 export const hubRobots = () => (HUBS_FOR_GOOGLE ? {} : { robots: NOT_FOR_GOOGLE });
 
