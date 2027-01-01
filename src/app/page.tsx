@@ -88,7 +88,8 @@ export default function Home() {
           <SearchBox big />
           <SearchTries words={heroTries()} />
         </div>
-        <div className="hidden sm:block"><RegionChips className="hero-markets" /></div>
+        {/* The region row, on phones too (owner, 2027-01-01): one line under the search, globals.css `region-strip`. */}
+        <div className="region-strip"><RegionChips className="hero-markets" /></div>
         <div className="hero-meta max-sm:!hidden">
           <span><b className="text-ink">{total.toLocaleString("en-US")}</b> figures</span>
           <span><b className="text-ink">{stores}</b> stores</span>
