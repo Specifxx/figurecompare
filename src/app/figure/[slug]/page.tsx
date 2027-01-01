@@ -1,3 +1,4 @@
+import { PremiumLine } from "@/components/plans/PremiumLine";
 import { NOT_FOR_GOOGLE } from "@/lib/index-tiers";
 import { barcodeLabel } from "@/lib/jan";
 import type { Metadata } from "next";
@@ -235,6 +236,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
               ) : null}
             </div>
           ))}
+          <PremiumLine at="item" />
           <p className="mt-3 text-xs text-soft">
             Prices are what each store showed at our last check{meta ? <> ({new Date(meta.updatedAt).toLocaleString("en-US", { timeZone: "UTC", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" })} UTC)</> : null} and exclude shipping. Compared across {storeCount(f)} store{storeCount(f) === 1 ? "" : "s"}; see <Link prefetch={false} href="/stores" className="underline">every store we check, and the ones we can&apos;t yet</Link>. Every listing here carries this figure&apos;s barcode ({bc.name} {bc.code}), so it is the same product, not a look-alike. Two stores print no barcode and are matched another way: BigBadToyStore by the Nendoroid or figma catalogue number and the character&apos;s name, only when that number belongs to one figure; Gamersheek by the figure&apos;s whole name, only when it fits exactly one figure and its price sits near the other UK stores&apos;.
           </p>
