@@ -75,7 +75,7 @@ export function RegionChips({ className = "" }: { className?: string }) {
             className={`inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold transition ${on ? "border-buy bg-buy text-white" : "border-line bg-card text-ink hover:border-pink"}`}
           >
             <Flag code={r.code} />
-            <span className="sm:hidden">{r.code === "JP" ? "Japan" : r.code}</span>
+            <span className="sm:hidden">{r.code}</span>
             <span className="hidden sm:inline">{r.code === "JP" ? "From Japan" : r.name}</span>
           </button>
         );
