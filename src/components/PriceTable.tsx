@@ -1,7 +1,6 @@
 // One region's price table. Stores are in price order (orderable first);
-// marketplaces (eBay, Amazon) are paid rows: PriceRows draws the cheapest row
-// first with a big BEST PRICE badge and the rest of them at the top of the
-// same list as ordinary rows (DexCompare mobile review, 2026-12-02; owner 2026-12-05).
+// marketplaces (eBay, then Amazon) are paid rows that open the list, always,
+// with a price or with a "Check on …" button (owner, 2027-01-02).
 import { REGION_BY_CODE, type RegionCode } from "@/site";
 import { amazonItemUrl, amazonSearchUrl, ebayAffiliateUrl, ebaySearchUrl, ebayShopHost, hljUrl, storePays, storeUrl, subId } from "@/lib/affiliate";
 import { getFx, storeName } from "@/lib/data";
@@ -29,7 +28,7 @@ function vsBest(p: number, bestP: number | undefined): string {
 /** One region's rows: eBay first, Amazon second (then HobbyLink Japan on the
  *  Japan table), then the stores in price order. Plain data, so the quick view
  *  (/q/<slug>) draws the same rows as the figure page. PriceRows renders the
- *  cheapest row first and the other pinned rows right after it, at the top. */
+ *  pinned rows first, always, then the stores. */
 const asinCache = new Map<string, AsinFile>();
 const asinsFor = (r: RegionCode) => {
   if (!asinCache.has(r)) asinCache.set(r, readAsins(r));
@@ -117,7 +116,7 @@ export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placem
   const makerName = region === "JP" ? "Good Smile Global" : "Good Smile US";
   // The cheapest row of the table carries the highlight, whichever row it is (owner, 2026-11-18, withdrawing "eBay and Amazon are never the
   // best price"): a priced eBay or Amazon row strictly under the cheapest in-stock store, but never more than 25% under it (that is a
-  // wrong product, not a deal). Not in the Japan table (converted yen). PriceRows renders that row first, with a big BEST PRICE badge.
+  // wrong product, not a deal). Not in the Japan table (converted yen). PriceRows gives that row the BEST PRICE badge, in its own place.
   const winner = best && region !== "JP" && !convert
     ? pinned
         .filter((p) => (p.event?.source === "ebay" || p.event?.source === "amazon") && p.status === "in" && (p.cart?.priceCents ?? 0) > 0)
@@ -161,8 +160,9 @@ export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placem
     const href = (asin && amazonItemUrl(asin, region, subId(region, "check_amazon", f.jan))) || amazonSearchUrl(q, region, subId(region, "check_amazon", f.jan));
     if (href)
       pinned.splice(pinned[0]?.event?.source === "ebay" ? 1 : 0, 0, {
-        name: "Check on Amazon",
-        sub: `${r.amazonHost?.replace("www.", "")} · no price shown, check the seller`,
+        name: "Amazon",
+        pin: "amazon",
+        sub: `New on ${r.amazonHost?.replace("www.", "")}`,
         price: null,
         status: null,
         href,
@@ -171,8 +171,7 @@ export function priceRows(f: Figure, region: RegionCode, ebay?: EbayPick, placem
         event: { source: "amazon", region, placement: "check_amazon", jan: f.jan },
       });
   }
-  // Owner, 2026-12-02 (DexCompare mobile review): the cheapest row first, the paid rows at the top of the same list
-  // (lib/row-order.ts, owner 2026-12-05); the stores stay cheapest first and a paid store no longer jumps the queue.
+  // The pinned rows first (lib/row-order.ts), then the stores, cheapest first; a paid store never jumps the queue.
   return { ...orderRows(pinned, stores), checkedAt };
 }
 

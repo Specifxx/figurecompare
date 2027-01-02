@@ -9,7 +9,8 @@ const read = (p: string) => readFileSync(new URL(`../${p}`, import.meta.url), "u
 test("the Amazon row uses the same button style as the other rows, never its own amber", () => {
   const rows = read("src/components/PriceRows.tsx");
   assert.doesNotMatch(rows, /btn-amazon/);
-  assert.match(rows, /highlight \? "bg-buy text-white" : "border border-line bg-card/);
+  // Owner, 2027-01-02: green for eBay and Amazon, grey for stores (lib/buy-button.ts).
+  assert.match(rows, /buyButtonClass\(pin \?\? event\.source\)/);
 });
 
 test("the quick view's full-page link is a 48px button naming price history and details", () => {

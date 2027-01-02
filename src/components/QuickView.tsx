@@ -272,7 +272,7 @@ export function EbayBlock({ tile, search, region, jan, page = false }: { tile?: 
       {!tile && search && (
         <OutLink href={search} paid event={event} className="mt-1 flex items-center gap-3 rounded-xl border border-line bg-card py-2.5 pl-4 pr-2.5 transition-colors hover:border-soft">
           <span className="min-w-0 flex-1 text-sm text-soft">New, Buy It Now listings</span>
-          <span className="inline-flex min-h-10 shrink-0 items-center rounded-lg border border-line px-4 text-sm font-bold text-ink">Search eBay</span>
+          <span className="btn-deal inline-flex min-h-10 shrink-0 items-center rounded-lg px-4 text-sm font-bold">Check on eBay</span>
         </OutLink>
       )}
       {tile && (

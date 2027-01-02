@@ -1,5 +1,5 @@
-// DexCompare mobile review (owner, 2026-12-02): the cheapest row leads with a big BEST PRICE badge, paid rows sit
-// at the top of the same list (owner, 2026-12-05; no Sponsored box), a checkout link says "Go to checkout", and stock reads "In stock
+// DexCompare mobile review (owner, 2026-12-02): the cheapest row has a big BEST PRICE badge, paid rows open
+// the list (owner, 2027-01-02; no Sponsored box), every open store says "View deal" (2027-01-02), and stock reads "In stock
 // as of X", never a bare "In stock".
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -24,25 +24,26 @@ const row = (over: Partial<RowData>): RowData => ({
 const html = (pinned: RowData[], stores: RowData[], checkedAt?: string) =>
   renderToStaticMarkup(createElement(PriceRows, { pinned, stores, checkedAt }));
 
-test("the cheapest row leads, the paid rows follow it at the top, then the stores cheapest first; no Sponsored box", () => {
+test("the paid rows open the list, then the stores cheapest first, the badge on the cheapest; no Sponsored box", () => {
   const ebay = row({ name: "eBay", pin: "ebay", paid: true, price: "$50.00", event: { source: "ebay", region: "US", placement: "table_pinned" } });
   const cheap = row({ name: "Cheap Store", price: "$30.00", highlight: true, event: { source: "cheap", region: "US", placement: "table" } });
   const dear = row({ name: "Dear Store", price: "$40.00", event: { source: "dear", region: "US", placement: "table" } });
-  const out = html([ebay], [dear, cheap]);
+  const out = html([ebay], [cheap, dear]);
   assert.match(out, /BEST PRICE/);
   assert.ok(out.indexOf("Cheap Store") < out.indexOf("Dear Store"), "cheapest store first");
   // The sort caption above the rows also names eBay ("eBay shows its delivered price"), so the paid row is found
   // by its last occurrence: it sits before the stores in the same list (owner, 2026-12-05).
   assert.doesNotMatch(out, /aria-label="Sponsored"/);
-  assert.ok(out.lastIndexOf("eBay") < out.indexOf("Dear Store"), "the paid row comes before the other stores");
+  assert.ok(out.lastIndexOf("eBay") < out.indexOf("Dear Store"), "the paid row comes before every store");
+  assert.ok(out.indexOf(">eBay<") < out.indexOf("Cheap Store"), "also before the cheapest one");
 });
 
-test("a checkout link says Go to checkout on its button; a product link still says Buy", () => {
+test("every open store's button says View deal, a checkout link too (owner, 2027-01-02)", () => {
   const checkout = row({ name: "Shopify Store", href: "https://shop.example.com/cart/44123456789012:1" });
   const product = row({ name: "Plain Store", href: "https://plain.example.com/products/x" });
   const out = html([], [checkout, product]);
-  assert.match(out, /Go to checkout/);
-  assert.match(out, />Buy </);
+  assert.doesNotMatch(out, /Go to checkout/);
+  assert.match(out, />View deal </);
 });
 
 test("stock reads In stock as of the last check, never a bare In stock", () => {
