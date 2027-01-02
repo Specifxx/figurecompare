@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "site": "figurecompare.com",
+ "at": "2027-01-02T07:16:34.683Z",
+ "overall": "warn",
+ "checks": [
+  {
+   "name": "Live site",
+   "status": "ok",
+   "detail": "HTTP 200"
+  },
+  {
+   "name": "Search index",
+   "status": "ok",
+   "detail": "3004 figures live"
+  },
+  {
+   "name": "Daily price import",
+   "status": "ok",
+   "detail": "14.1h old"
+  },
+  {
+   "name": "Store imports",
+   "status": "warn",
+   "detail": "zatu: https://zatu.com/collections/action-figures/products.json?limit=250&page=1&country=GB: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]; boardwipe: https://boardwipe.com/collections/anime-figures/products.json?limit=250&page=1&country=US: HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Typ; utopiatoys: https://utopiatoysandmodels.com/collections/all/products.json?limit=250&page=1&country=US: HTTP 401 ; loadeddice: https://www.loadeddice.uk/collections/all/products.json?limit=250&page=1&country=GB: HTTP 401 ; bigbadtoystore: https://www.bigbadtoystore.com/sitemap-index.xml: HTTP 403; hlj: only 731 products seen (expected 1000+): its paging may have changed"
+  },
+  {
+   "name": "Catalogue",
+   "status": "ok",
+   "detail": "3004 figures"
+  },
+  {
+   "name": "Data size",
+   "status": "ok",
+   "detail": "7.2 MB"
+  },
+  {
+   "name": "Family feed (sister sites)",
+   "status": "ok",
+   "detail": "14.1h old"
+  },
+  {
+   "name": "Yen exchange rates",
+   "status": "ok",
+   "detail": "ECB 2026-12-31"
+  },
+  {
+   "name": "Hype lists",
+   "status": "ok",
+   "detail": "16 stores' best-seller lists in use, 4 live seeds"
+  },
+  {
+   "name": "Premium tool files",
+   "status": "ok",
+   "detail": "450 US rows, 2027-01-01."
+  },
+  {
+   "name": "Amazon ASINs",
+   "status": "ok",
+   "detail": "US 1515 ASINs (0 waiting); UK 713 ASINs (351 waiting); CA 0 ASINs (406 waiting); EU 0 ASINs (322 waiting); AU 0 ASINs (363 waiting)"
+  },
+  {
+   "name": "eBay listings",
+   "status": "ok",
+   "detail": "off: the keyset's calls are TCG Prices' and WargameCompare's (FIGURE_EBAY not on)"
+  }
+ ]
+}
