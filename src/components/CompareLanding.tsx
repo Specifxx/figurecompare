@@ -52,7 +52,7 @@ export function CompareLanding({ page }: { page: ComparePageData }) {
   return (
     <div className="mx-auto max-w-6xl px-4">
       <Crumbs items={[{ name: def.h1, path: `/${def.slug}` }]} />
-      <PageHead
+      <PageHead region
         title={def.h1}
         sub={
           <p>

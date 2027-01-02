@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function CharactersIndex() {
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead
+      <PageHead region
         fan={fanOf(liveCharacters().flatMap((c) => figuresOfCharacter(c.slug).slice(0, 1)))}
         title="Figures by character"
         sub={

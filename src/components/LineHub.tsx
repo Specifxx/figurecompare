@@ -38,7 +38,7 @@ export function LineHub({ line, page }: { line: LineKey; page: number }) {
   return (
     <div className="mx-auto max-w-6xl px-4">
       <Crumbs items={[{ name: l.name, path: href(1) }]} />
-      <PageHead
+      <PageHead region
         fan={fanOf(all.slice(0, 24))}
         title={`${l.name} prices${page > 1 ? ` (page ${page})` : ""}`}
         sub={

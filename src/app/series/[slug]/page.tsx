@@ -45,7 +45,7 @@ export default function SeriesPage({ params }: { params: { slug: string } }) {
   return (
     <div className="mx-auto max-w-6xl px-4">
       <Crumbs items={[{ name: "Series", path: "/series" }, { name: s.name, path: `/series/${s.slug}` }]} />
-      <PageHead
+      <PageHead region
         fan={fanOf(all)}
         title={`${s.name} figures`}
         sub={

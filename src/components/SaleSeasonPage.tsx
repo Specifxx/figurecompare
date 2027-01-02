@@ -33,7 +33,7 @@ export function SaleSeasonPage({ slug }: { slug: SaleSlug }) {
   const deals = Object.fromEntries(REGIONS.map((r) => [r.code, dealsIn(r.code, 60).map((d) => d.f)])) as Record<RegionCode, Figure[]>;
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead
+      <PageHead region
         title={`Anime figure ${saleHeading(slug, y)}`}
         sub={
           <>

@@ -28,6 +28,7 @@ import { charactersOf } from "@/lib/characters";
 import { JsonLd, breadcrumbLd } from "@/lib/seo";
 import { fxNote } from "@/lib/fx-note";
 import { convertYen } from "@/lib/fx";
+import { RegionLine } from "@/components/RegionLine";
 
 // Prerendered at build, one static file per figure; a slug the release does
 // not know is a 404, never a render on request.
@@ -224,6 +225,7 @@ export default function FigurePage({ params }: { params: { slug: string } }) {
           </div>
           <div id="prices" data-item="rows" data-price-table className="order-5 min-w-0 scroll-mt-24">
           <h2 className="h-display mb-3 text-2xl">Every store&apos;s price</h2>
+          <RegionLine place="prices" className="-mt-1 mb-3" />
           {REGIONS.map((r) => (
             <div key={r.code} className={`rp rp-${r.code}`}>
               <PriceTable f={f} region={r.code} ebay={ebay[r.code]} checkedAt={checkedAt} />

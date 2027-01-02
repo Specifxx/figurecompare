@@ -27,7 +27,7 @@ export default function BlackFriday() {
   const before = new Date().toISOString().slice(0, 10) < bf;
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead
+      <PageHead region
         title={`Anime figure Black Friday deals ${y}`}
         sub={
           <>

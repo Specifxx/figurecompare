@@ -22,7 +22,7 @@ export default function Preorders() {
   const checkedAt = getMeta()?.updatedAt;
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead
+      <PageHead region
         fan={fanOf(preorders())}
         title="Figure pre-orders"
         sub={

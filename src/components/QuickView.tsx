@@ -17,6 +17,7 @@ import { ShareButton } from "./ShareButton";
 import { OutLink } from "./OutLink";
 import { money } from "@/lib/format";
 import { closeQuickViewUrl, onQuickViewHistory, openQuickViewUrl } from "@/lib/quick-view-url";
+import { RegionSelect } from "./RegionLine";
 
 interface Head {
   slug: string;
@@ -201,7 +202,12 @@ export function QuickView() {
                 )}
               </div>
             ))}
-            {got && <h3 className="mb-3 text-base font-bold">Every store&apos;s price</h3>}
+            {got && (
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <h3 className="text-base font-bold">Every store&apos;s price</h3>
+                <RegionSelect place="quickview" />
+              </div>
+            )}
             {data === "loading" ? (
               <Skeleton />
             ) : data ? (

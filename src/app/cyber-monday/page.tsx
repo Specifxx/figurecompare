@@ -27,7 +27,7 @@ export default function CyberMonday() {
   const before = new Date().toISOString().slice(0, 10) < cyberMonday(y);
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead
+      <PageHead region
         title={`Anime figure Cyber Monday deals ${y}`}
         sub={
           <>
