@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export default function NewFigures() {
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead fan={fanOf(newest(48))} title="Just spotted in stores" sub="Figures that appeared at two or more stores most recently, newest first." />
+      <PageHead region fan={fanOf(newest(48))} title="Just spotted in stores" sub="Figures that appeared at two or more stores most recently, newest first." />
       <LinePills />
       {REGIONS.map((r) => {
         const list = newestIn(r.code, 48);

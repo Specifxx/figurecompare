@@ -2,6 +2,7 @@ import Link from "next/link";
 import { LINES, SITE } from "@/site";
 import { LogoMark } from "./Logo";
 import { FeedbackAsk } from "@/components/FeedbackAsk";
+import { RegionLine } from "./RegionLine";
 
 export function Footer({ updated }: { updated?: string | null }) {
   return (
@@ -54,6 +55,7 @@ export function Footer({ updated }: { updated?: string | null }) {
         </div>
       </div>
       <div className="border-t border-line px-4 py-4 text-center text-xs text-soft">
+        <RegionLine place="footer" className="mb-4 justify-center" />
         <p>
           Some links earn us a small commission at no cost to you; they never change the order of prices. Prices and stock change fast: the store&apos;s page is always right.
         </p>

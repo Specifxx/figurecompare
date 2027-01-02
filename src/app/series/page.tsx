@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 export default function SeriesIndex() {
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead fan={fanOf(liveSeries().flatMap((s) => figuresOfSeries(s.slug).slice(0, 1)))} title="Figures by series" sub={<p>Every series with enough Nendoroid, figma and POP UP PARADE figures to compare, most figures first.</p>} />
+      <PageHead region fan={fanOf(liveSeries().flatMap((s) => figuresOfSeries(s.slug).slice(0, 1)))} title="Figures by series" sub={<p>Every series with enough Nendoroid, figma and POP UP PARADE figures to compare, most figures first.</p>} />
       <LinePills />
       <div className="line-up">
         {liveSeries().map((s) => (

@@ -25,7 +25,7 @@ export default function Deals() {
   const checkedAt = getMeta()?.updatedAt;
   return (
     <div className="mx-auto max-w-6xl px-4">
-      <PageHead
+      <PageHead region
         fan={fanOf(dealsIn("US", 48).map((d) => d.f))}
         title="Figure deals today"
         sub={
