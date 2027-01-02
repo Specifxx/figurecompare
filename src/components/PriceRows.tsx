@@ -1,9 +1,6 @@
 // The rows of a price table, shared by the figure page and the quick view.
-// DexCompare mobile review (owner, 2026-12-02): the cheapest row is first,
-// whoever it is — a store, eBay or Amazon — with a big BEST PRICE badge. Owner,
-// 2026-12-05: every other paid row (eBay, Amazon, partner links) sits at the top
-// of the same list as an ordinary row, with a small "Paid link" tag, and the
-// stores follow cheapest first. Paid rows are never counted as a store.
+// Owner, 2027-01-02: eBay and Amazon open the list, always, with a price or with "Check on eBay / Amazon"; the other paid links follow, then
+// the stores cheapest first. The BEST PRICE badge stays on the cheapest row, wherever it stands. Paid rows are never counted as a store.
 import type { Offer } from "@/lib/types";
 import { OutLink } from "./OutLink";
 import { AMAZON_PRICE_DISCLAIMER, AmazonPrice } from "./AmazonPrice";
@@ -13,6 +10,7 @@ import { BestTag } from "./BestTag";
 import { LiveAgo } from "./LiveAgo";
 import { isCheckoutLink } from "@/lib/checkout-link";
 import { ago } from "@/lib/format";
+import { buyButtonClass, checkButtonLabel, DEAL_LABEL } from "@/lib/buy-button";
 
 const STOCK: Record<Offer["st"], { label: string; cls: string }> = {
   in: { label: "In stock", cls: "bg-mint-pale text-mint" },
@@ -64,27 +62,22 @@ export interface RowsData {
 }
 
 export function PriceRows({ pinned, stores, checkedAt }: RowsData) {
-  // Owner, 2026-12-05 (every site: paid rows at the top): the cheapest row overall leads (a pinned eBay/Amazon winner first, else the
-  // cheapest store: highlight or plainBest). The other paid rows (eBay, Amazon, TCGplayer, partner codes) follow it at the top of the
-  // same list, styled like a store row, and the stores keep their own price order below. No Sponsored box, no block under the stores.
+  // eBay and Amazon first, always (owner, 2027-01-02); the badge marks the cheapest row in its own place.
   const best = pinned.find((r) => r.highlight) ?? stores.find((r) => r.highlight || r.plainBest) ?? null;
-  const restStores = stores.filter((r) => r !== best);
-  const paidRows = pinned.filter((r) => r !== best);
   return (
     <div className="space-y-2">
       {stores.length > 0 && (
         <p className="px-1 text-xs text-soft">Stores sorted by item price, cheapest first. Prices exclude shipping; eBay shows its delivered price.</p>
       )}
-      {best && <Row {...best} best checkedAt={best.checkedAt ?? checkedAt} />}
       <ol className="space-y-2">
-        {paidRows.map((r) => (
+        {pinned.map((r) => (
           <li key={`paid-${r.event.source}`}>
-            <Row {...r} checkedAt={r.checkedAt ?? checkedAt} />
+            <Row {...r} best={r === best} checkedAt={r.checkedAt ?? checkedAt} />
           </li>
         ))}
-        {restStores.map((r) => (
+        {stores.map((r) => (
           <li key={r.event.source}>
-            <Row {...r} checkedAt={r.checkedAt ?? checkedAt} />
+            <Row {...r} best={r === best} checkedAt={r.checkedAt ?? checkedAt} />
           </li>
         ))}
       </ol>
@@ -95,9 +88,9 @@ export function PriceRows({ pinned, stores, checkedAt }: RowsData) {
 
 function Row({ name, sub, price, status, href, paid, highlight = false, plainBest = false, bestHint = null, live, event, vote, cart, pin, best = false, checkedAt }: RowData & { best?: boolean; checkedAt?: string }) {
   const s = status ? STOCK[status] : null;
-  // BUG-01: a link that opens the store's checkout (a Shopify cart permalink) says so on the button, never a bare "Buy".
+  // BUG-01: a link that opens the store's checkout (a Shopify cart permalink) says so in its title; every button reads the same (owner, 2027-01-02).
   const checkout = isCheckoutLink(href);
-  const label = status === "out" ? "View" : checkout ? "Go to checkout" : price ? "Buy" : "Shop";
+  const label = status === "out" ? "View" : price ? DEAL_LABEL : checkButtonLabel(pin ?? name);
   return (
     <div
       className={`flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border bg-card px-3 py-2.5 sm:flex-nowrap ${
@@ -142,7 +135,7 @@ function Row({ name, sub, price, status, href, paid, highlight = false, plainBes
         paid={paid}
         event={event}
         title={checkout ? `Opens ${name}'s checkout with this item` : undefined}
-        className={`btn-pop ml-auto min-h-11 shrink-0 sm:ml-0 px-3 py-2.5 text-sm ${status === "out" ? "bg-card text-ink" : highlight ? "bg-buy text-white" : "border border-line bg-card text-ink hover:border-soft"}`}
+        className={`btn-pop ml-auto min-h-11 shrink-0 whitespace-nowrap px-3 py-2.5 text-sm sm:ml-0 ${buyButtonClass(pin ?? event.source)}`}
       >
         {label} <span aria-hidden>→</span>
       </OutLink>

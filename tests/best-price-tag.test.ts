@@ -25,7 +25,7 @@ const ebay = row({ name: "eBay", pin: "ebay", paid: true, price: null, event: { 
 const brandOf = (r: RowData) => ({ brand: r.event.source });
 const html = (pinned: RowData[], stores: RowData[]) => renderToStaticMarkup(createElement(PriceRows, { pinned, stores }));
 
-test("a plain cheapest store leads the list with the big BEST PRICE badge and no highlight", () => {
+test("a plain cheapest store gets the big BEST PRICE badge and no highlight", () => {
   const plain = { plainBest: true, bestHint: bestPriceHint([ebay].map(brandOf)) };
   const out = html([ebay], [row(plain)]);
   assert.match(out, /BEST PRICE/);
