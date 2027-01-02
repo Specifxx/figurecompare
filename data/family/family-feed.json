@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "figure",
- "generatedAt": "2027-01-01T17:12:08.222Z",
+ "generatedAt": "2027-01-02T14:19:15.737Z",
  "links": {
   "US": {
    "deals": "https://figurecompare.com/deals",
@@ -173,15 +173,15 @@
    "kind": "deal",
    "cluster": "hobby",
    "region": "UK",
-   "title": "Funko Pop! Animation: Chainsaw Man - Himeno",
-   "url": "https://figurecompare.com/figure/funko-pop-animation-chainsaw-man-himeno",
-   "cents": 749,
+   "title": "Funko Pop! Naruto: Shippuden - Might Guy - Vinyl",
+   "url": "https://figurecompare.com/figure/funko-pop-naruto-shippuden-might-guy-vinyl-1195",
+   "cents": 775,
    "currency": "GBP",
    "store": "Toys 'N' Geek",
-   "image": "https://cdn.shopify.com/s/files/1/0258/4782/4487/files/FUN83628--Chainsaw-Man-Himeno-Pop_-01.jpg?v=1729212490&width=600",
-   "refCents": 1600,
+   "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/naruto_shippuden_might_guy_funko_pop_vinyl.webp?v=1692753322&width=600",
+   "refCents": 1500,
    "refLabel": "dearest store",
-   "savingPct": 53
+   "savingPct": 48
   },
   {
    "kind": "preorder",
@@ -214,7 +214,7 @@
    "cents": 1299,
    "currency": "GBP",
    "store": "AJ Toys & Books",
-   "image": "https://cdn.shopify.com/s/files/1/0712/7279/2357/files/BreakingBad-GusFringPop.jpg?v=1784238687&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0275/7728/6793/files/20161202.jpg?v=1796240895&width=600"
   },
   {
    "kind": "preorder",
@@ -236,7 +236,7 @@
    "cents": 1299,
    "currency": "GBP",
    "store": "AJ Toys & Books",
-   "image": "https://cdn.shopify.com/s/files/1/0258/4782/4487/files/FUN86110--LOL-Gwen-POP-GLAM-01.png?v=1755822275&width=600"
+   "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/FUN86110--LOL-Gwen-POP-GLAM-02.jpg?v=1760515207&width=600"
   },
   {
    "kind": "preorder",
@@ -260,20 +260,6 @@
    "store": "Nabema Collectibles",
    "image": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/33656.png?v=1692751341&width=600",
    "refCents": 2499,
-   "refLabel": "dearest store",
-   "savingPct": 60
-  },
-  {
-   "kind": "deal",
-   "cluster": "hobby",
-   "region": "CA",
-   "title": "Funko Pop! Pokemon - Jolteon",
-   "url": "https://figurecompare.com/figure/funko-pop-games-pokemon-jolteon-628",
-   "cents": 1199,
-   "currency": "CAD",
-   "store": "Card Caster",
-   "image": "https://cdn.shopify.com/s/files/1/0598/2244/0600/files/Pokemon_Jolteon_Pop_Vinyl_Vault_Collectables.jpg?v=1790232283&width=600",
-   "refCents": 2999,
    "refLabel": "dearest store",
    "savingPct": 60
   },
