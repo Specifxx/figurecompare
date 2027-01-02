@@ -2,7 +2,7 @@ import { KEEP_PAGE_SCRIPT } from "@/lib/keep-page";
 import { ADS_ON } from "@/lib/traffic-gate";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { Analytics } from "@vercel/analytics/react";
+import { HumanAnalytics } from "@/components/HumanAnalytics";
 import { ShareArrival } from "@/components/ShareArrival";
 import "./globals.css";
 import "./story.css";
@@ -106,7 +106,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <SiteTakeover />
         </NoPopupsForPremium>
         <SuggestedForYou />
-        <Analytics />
+        <HumanAnalytics />
         <ShareArrival />
         {/* The phone bottom nav (components/BottomNav.tsx, lib/bottom-nav.ts): browser only, phones only, BOTTOM_NAV is its switch. */}
         {BOTTOM_NAV !== "off" && <BottomNav mode={BOTTOM_NAV} />}

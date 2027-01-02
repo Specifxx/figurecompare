@@ -152,7 +152,7 @@ test("buy_click sends exactly retailer + placement, like the sister sites (Verce
   assert.match(call, /retailer:/);
   assert.match(call, /placement:/);
   assert.equal((call.match(/^\s+\w+:/gm) ?? []).length, 2, "exactly two properties");
-  assert.match(fs.readFileSync("src/app/layout.tsx", "utf8"), /<Analytics/);
+  assert.match(fs.readFileSync("src/app/layout.tsx", "utf8"), /<HumanAnalytics/);
 });
 
 test("navigation (Bill, 2026-11-09): series and characters one tap from every page, and from each line's hub", () => {
